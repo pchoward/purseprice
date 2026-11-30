@@ -33,6 +33,13 @@ jobs:
           python-version: '3.12'
       - name: Probe retailers
         run: python -m discovery.probe
+      - name: Keep the inventory as a run artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: retailer-inventory
+          path: |
+            discovery/inventory.json
+            docs/retailer-inventory.md
       - name: Commit the inventory
         if: github.event_name != 'pull_request'
         run: |
