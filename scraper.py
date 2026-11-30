@@ -19,7 +19,6 @@ from zoneinfo import ZoneInfo
 import history
 import page
 from filters import keep
-from stores import shopify
 from stores.registry import STORES
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -46,7 +45,11 @@ def _write_json(path, data):
         fh.write("\n")
 
 
-def run(stores=STORES, scrape=shopify.scrape, now=None):
+def _scrape(store):
+    return store.scrape()
+
+
+def run(stores=STORES, scrape=_scrape, now=None):
     now = now or datetime.now(timezone.utc)
     today = now.astimezone(EASTERN).date().isoformat()
     previous = {o["key"]: o for o in _read_json(OFFERS, {}).get("offers", [])}

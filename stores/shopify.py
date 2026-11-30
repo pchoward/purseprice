@@ -63,6 +63,9 @@ class ShopifyStore:
     # map are classified from the title.
     types: dict = field(default_factory=dict)
 
+    def scrape(self):
+        return scrape(self)
+
     def feed_url(self, page):
         return f"https://{self.domain}{self.feed_path}?limit={PAGE_LIMIT}&page={page}"
 

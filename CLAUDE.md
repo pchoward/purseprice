@@ -21,6 +21,7 @@ PursePrice (purseprice.com) lists **new** handbags marked down at the stores tha
 - **Commits** end with `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`; PR bodies end with `🤖 Generated with [Claude Code](https://claude.com/claude-code)`.
 
 ## Where things are
+- Every store object has `name`, `domain` and `scrape()`; `scraper.run` calls `store.scrape()`.
 - `stores/shopify.py`: shared Shopify `products.json` reader (robots check, 1.5 s between pages, no `sort_by`). Each store is a small config module; `stores/registry.py` lists the active ones. `python -m stores.<name>` previews a live run.
 - `categories.py`: bag type (title rules, then strap/handle drop lengths from the description), material, licensed line (NFL/MLB/college).
 - `filters.py`: what gets listed. `history.py`: price history and badges (new, price drop, lowest seen).
@@ -34,6 +35,7 @@ PursePrice (purseprice.com) lists **new** handbags marked down at the stores tha
 - **ILoveDooney** (`www.ilovedooney.com`, Shopify, Dooney's outlet; the owner's favourite): whole catalog `/products.json`, since its sale collections change per event. Sells pre-loved bags, shoes and watches too; filtered out.
 - **Vera Bradley** (`verabradley.com`, Shopify): `/collections/clearance`. Its `product_type` labels decide the bag type (`stores/verabradley.py` `TYPES`); eyewear, home, sleepwear, stationery, shoes, jewelry and luggage are skipped.
 - **Brahmin** (`brahmin.com`, Shopify): whole catalog `/products.json`, since its markdowns run across the catalog (Black Friday 2026: about 414 at 30–51% off) and its `last-chance` collection is small. Its `product_type` labels decide the type except the catch-all "ACCESSORIES" (title rules); belts and home goods skipped. Its robots.txt blocks only AI crawlers.
+- **Tory Burch** (`www.toryburch.com`, Next.js, not Shopify; `stores/toryburch.py`): sale handbags and the Wallets department of sale accessories. Product data comes from the page's `self.__next_f` flight data; a page shows at most 50 tiles and ignores page parameters, so it narrows with the store's own filters (`prefn1=c_productClass&prefv1=…`, then `c_colorGroup`). About 22 requests, 3 s apart. Each color's `price` gives sale (`min`) and regular (`max`). robots.txt disallows only `?q=` and favorites.
 
 ## Other retailers
 See `docs/retailer-inventory.md`, regenerated monthly by `store-probe.yml` from GitHub Actions: each retailer's verdict (scraping / candidate / excluded / needs review), endpoints tried, product counts, pricing data, and the reason for any exclusion.
