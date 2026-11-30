@@ -1,0 +1,60 @@
+name: Scrape - Daily
+
+# 23 10 * * * is 5:23 AM EST / 6:23 AM EDT, off the top of the hour so
+# GitHub's scheduler is less likely to delay or drop it. The later crons are
+# backups: they scrape only when today's (US Eastern) run hasn't succeeded.
+# Keep PRIMARY_CRON in schedule_gate.py equal to the first cron.
+on:
+  schedule:
+    - cron: '23 10 * * *'
+    - cron: '47 14 * * *'
+    - cron: '41 19 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: scrape-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Skip a backup when today's scrape already succeeded
+        id: gate
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          EVENT_SCHEDULE: ${{ github.event.schedule }}
+        run: python schedule_gate.py
+
+      - name: Scrape stores and build the page
+        if: steps.gate.outputs.scrape == 'true'
+        run: python scraper.py
+
+      - name: Commit data and page
+        if: steps.gate.outputs.scrape == 'true'
+        run: |
+          git config user.name "purseprice-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ index.html
+          if git diff --cached --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+          git commit -m "Daily scrape $(TZ=America/New_York date +%F)"
+          for i in 1 2 3; do
+            git pull --rebase origin "${GITHUB_REF_NAME}" && git push && exit 0
+            sleep $((i * 10))
+          done
+          exit 1
