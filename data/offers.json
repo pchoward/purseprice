@@ -1,7 +1,7 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-11-30T16:46:29+00:00",
- "gone_since_last_run": 0,
+ "generated_at": "2026-11-30T16:58:28+00:00",
+ "gone_since_last_run": 2,
  "offers": [
   {
    "brand": "Dooney & Bourke",
@@ -7814,36 +7814,6 @@
    "title": "Florentine Large Sac",
    "url": "https://www.ilovedooney.com/products/florentine-large-sac-8l2282?variant=54730252288291",
    "was": 628.0
-  },
-  {
-   "brand": "Dooney & Bourke",
-   "category": "Wristlet",
-   "collection": "",
-   "colors": [
-    "Black",
-    "Caribbean Blue",
-    "Fuchsia",
-    "Marine",
-    "Multi"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     35.75
-    ]
-   ],
-   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/W0326G_OJFHPAKR.jpg?v=1778740683",
-   "in_stock": false,
-   "key": "www.ilovedooney.com:doodle-ii-coated-cotton-medium-wristlet-w2ddl0326",
-   "material": "Fabric",
-   "new": true,
-   "pct_off": 67,
-   "price": 35.75,
-   "store": "ILoveDooney",
-   "title": "Doodle II Coated Cotton Medium Wristlet",
-   "url": "https://www.ilovedooney.com/products/doodle-ii-coated-cotton-medium-wristlet-w2ddl0326?variant=55027167527203",
-   "was": 108.0
   },
   {
    "brand": "Dooney & Bourke",
@@ -40384,7 +40354,6 @@
    "collection": "",
    "colors": [
     "Black",
-    "Black Black",
     "Brown Tmoro",
     "Caramel",
     "Midnight Blue"
@@ -48045,7 +48014,6 @@
     "Jeans",
     "Olive",
     "Red",
-    "Taupe",
     "White",
     "Wine"
    ],
@@ -68496,35 +68464,6 @@
    "title": "Florentine Domed Buckle Satchel",
    "url": "https://www.dooney.com/products/florentine-domed-buckle-satchel-8l698?variant=53364807303467",
    "was": 648.0
-  },
-  {
-   "brand": "Dooney & Bourke",
-   "category": "Wristlet",
-   "collection": "",
-   "colors": [
-    "Black",
-    "Caribbean Blue",
-    "Fuchsia",
-    "Multi"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     69.0
-    ]
-   ],
-   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/W0326G_OJFHPAKR.jpg?v=1778741473",
-   "in_stock": false,
-   "key": "www.dooney.com:doodle-ii-coated-cotton-medium-wristlet-w2ddl0326",
-   "material": "Fabric",
-   "new": true,
-   "pct_off": 36,
-   "price": 69.0,
-   "store": "Dooney & Bourke",
-   "title": "Doodle II Coated Cotton Medium Wristlet",
-   "url": "https://www.dooney.com/products/doodle-ii-coated-cotton-medium-wristlet-w2ddl0326?variant=53364804485419",
-   "was": 108.0
   },
   {
    "brand": "Dooney & Bourke",
