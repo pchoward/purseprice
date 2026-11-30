@@ -36,9 +36,12 @@ WHERE = "GitHub Actions" if os.environ.get("GITHUB_ACTIONS") == "true" else "a l
 AUTOMATION = re.compile(r"robot|spider|scrap|crawl|data[- ]mining|automated (?:means|system|software|tool|process)|automatic (?:device|means)|\bbots?\b|harvest", re.I)
 PROHIBITION = re.compile(
     r"(?:you|user|users)\s+(?:agree\s+)?(?:will\s+|shall\s+|may\s+|must\s+)?not\b|agree not to|\bprohibit\w*|not (?:permitted|allowed|authorized)"
-    r"|without (?:our |the )?(?:prior |express |written |explicit )+(?:written )?(?:consent|permission|authori[sz]ation)|you may not|is forbidden",
+    r"|without (?:our |the )?(?:prior |express |written |explicit )+(?:written )?(?:consent|permission|authori[sz]ation)|you may not|is forbidden"
+    r"|(?:license|right|permission)s? (?:does|do|shall) not (?:include|extend|permit)|does not include|not to (?:use|access)|no (?:robot|spider|scraper)",
     re.I,
 )
+TERMS_PATHS = ("/terms-of-use", "/terms", "/terms-and-conditions", "/legal/terms-of-use", "/legal", "/conditions-of-use",
+               "/help/terms-of-use", "/customer-service/terms-of-use", "/info/terms-of-use.html", "/terms-of-use.html")
 REGULAR_KEYS = r"listPrice|originalPrice|regularPrice|wasPrice|compareAtPrice|compare_at_price|strikeThroughPrice|strikethroughPrice|fullPrice|retailPrice|msrp|standardPrice|basePrice|maxPrice"
 SALE_KEYS = r"salePrice|finalPrice|currentPrice|promoPrice|sellingPrice|offerPrice|clearancePrice|minPrice|price"
 REGULAR_HTML = r"strike-through|strikethrough|line-through|was-price|price--original|original-price|price-original|compare-at|<del[ >]|<s[ >]|list-price|regular-price"
@@ -57,24 +60,52 @@ EMBED_PATTERNS = (
 def sentences(text):
     text = re.sub(r"\s+", " ", re.sub(r"<script.*?</script>|<style.*?</style>", " ", text, flags=re.S | re.I))
     text = re.sub(r"<[^>]+>", " ", text)
-    return re.split(r"(?<=[.;])\s+", text)
+    return re.split(r"(?<=[.!?])\s+(?=[A-Z(“\"])", text)
 
 
-def check_terms(home_html, base, rules, get):
-    """(status, terms_url, clauses). status: prohibits | silent | unreadable."""
-    links = re.findall(r'href="([^"]*(?:terms|conditions)[^"]*)"', home_html, re.I)
-    links = [l for l in links if not re.search(r"sale|offer|promo|gift|reward|financ|credit|card|loyal|text|sms", l, re.I)]
-    if not links:
-        return "unreadable", "", ["no terms link found on the home page"]
-    url = urljoin(base, links[0])
-    if not rules.allowed(robots.path_of(url)):
-        return "unreadable", url, ["robots.txt disallows the terms page"]
-    resp = get(url)
-    if resp.protection or resp.status != 200:
-        return "unreadable", url, [f"terms page returned {resp.status} {resp.protection}".strip()]
-    clauses = [s.strip()[:400] for s in sentences(resp.body) if AUTOMATION.search(s)]
-    prohibiting = [c for c in clauses if PROHIBITION.search(c)]
-    return ("prohibits" if prohibiting else "silent"), url, (prohibiting or clauses)[:3]
+def _terms_links(home_html, base):
+    """Candidate terms-of-use URLs, best first."""
+    scored = []
+    for href, label in re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', home_html, re.S | re.I):
+        text = f"{href} {re.sub(r'<[^>]+>', ' ', label)}".lower()
+        if re.search(r"ship|sale|offer|promo|gift|reward|financ|credit|card|loyal|text|sms|return|privacy|accessib", text):
+            continue
+        if re.search(r"terms[ _-]*(?:of[ _-]*)?(?:use|service)|terms[ _&-]*(?:and|&|amp;)[ _-]*conditions|conditions[ _-]*of[ _-]*use", text):
+            scored.append((0, href))
+        elif re.search(r"\bterms\b|legal", text):
+            scored.append((1, href))
+    urls = [urljoin(base, h.replace("&amp;", "&")) for _, h in sorted(scored)]
+    return list(dict.fromkeys(urls + [base + p for p in TERMS_PATHS]))
+
+
+def check_terms(home_html, base, rules, get, max_tries=4):
+    """(status, terms_url, clauses). status: prohibits | silent | unreadable.
+
+    "silent" only when a real terms page was read (it says "terms" and has
+    some length) and no clause prohibits automated access.
+    """
+    tried = 0
+    for url in _terms_links(home_html, base):
+        if tried >= max_tries:
+            break
+        if not rules.allowed(robots.path_of(url)):
+            continue
+        tried += 1
+        resp = get(url)
+        if resp.protection or resp.status != 200:
+            continue
+        parts = sentences(resp.body)
+        text = " ".join(parts)
+        if len(text) < 4000 or not re.search(r"terms (?:of use|and conditions|of service)|conditions of use", text, re.I):
+            continue
+        clauses = []
+        for i, sentence in enumerate(parts):
+            if AUTOMATION.search(sentence):
+                window = " ".join(parts[max(0, i - 1): i + 1])
+                clauses.append((bool(PROHIBITION.search(window)), window.strip()[:500]))
+        prohibiting = [c for bad, c in clauses if bad]
+        return ("prohibits" if prohibiting else "silent"), url, (prohibiting or [c for _, c in clauses])[:3]
+    return "unreadable", "", [f"no readable terms-of-use page found ({tried} tried; it may load by script)"]
 
 
 def count_products(page, ld_products):
