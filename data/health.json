@@ -31,6 +31,22 @@
      "ok": true
     }
    }
+  },
+  {
+   "at": "2026-11-30T18:43:14+00:00",
+   "date": "2026-11-30",
+   "stores": {
+    "Dooney & Bourke": {
+     "listed": 1382,
+     "marked_down": 1382,
+     "ok": true
+    },
+    "ILoveDooney": {
+     "listed": 2605,
+     "marked_down": 2677,
+     "ok": true
+    }
+   }
   }
  ]
 }

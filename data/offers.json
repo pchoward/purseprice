@@ -1,7 +1,7 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-11-30T16:58:28+00:00",
- "gone_since_last_run": 2,
+ "generated_at": "2026-11-30T18:43:14+00:00",
+ "gone_since_last_run": 5,
  "offers": [
   {
    "brand": "Dooney & Bourke",
@@ -896,7 +896,6 @@
    "collection": "",
    "colors": [
     "Ecru",
-    "Natural",
     "Salmon"
    ],
    "first_seen": "2026-11-30",
@@ -906,7 +905,7 @@
      75.0
     ]
    ],
-   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B2341D_SCNASCNA.jpg?v=1771502247",
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B2341D_SCECSCEC.jpg?v=1771502247",
    "in_stock": true,
    "key": "www.ilovedooney.com:florentine-rosie-crossbody-8l2341",
    "material": "Leather",
@@ -915,7 +914,7 @@
    "price": 75.0,
    "store": "ILoveDooney",
    "title": "Florentine Rosie Crossbody",
-   "url": "https://www.ilovedooney.com/products/florentine-rosie-crossbody-8l2341?variant=53753608110371",
+   "url": "https://www.ilovedooney.com/products/florentine-rosie-crossbody-8l2341?variant=53753607913763",
    "was": 278.0
   },
   {
@@ -3813,7 +3812,8 @@
    "category": "Crossbody",
    "collection": "",
    "colors": [
-    "Pink"
+    "Pink",
+    "Sky Blue"
    ],
    "first_seen": "2026-11-30",
    "history": [
@@ -3822,8 +3822,8 @@
      56.99
     ]
    ],
-   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B0299G_XDPKPANA.jpg?v=1772252912",
-   "in_stock": true,
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B0299G_XDSBPANA.jpg?v=1774538706",
+   "in_stock": false,
    "key": "www.ilovedooney.com:hydrangea-basketweave-crossbody-pouchette-bhybw0299",
    "material": "Fabric",
    "new": true,
@@ -3831,7 +3831,7 @@
    "price": 56.99,
    "store": "ILoveDooney",
    "title": "Hydrangea Basketweave Crossbody Pouchette",
-   "url": "https://www.ilovedooney.com/products/hydrangea-basketweave-crossbody-pouchette-bhybw0299?variant=54776651350307",
+   "url": "https://www.ilovedooney.com/products/hydrangea-basketweave-crossbody-pouchette-bhybw0299?variant=54776651415843",
    "was": 188.0
   },
   {
@@ -5202,7 +5202,6 @@
    "category": "Crossbody",
    "collection": "",
    "colors": [
-    "Brown Tmoro",
     "Chamois"
    ],
    "first_seen": "2026-11-30",
@@ -5212,7 +5211,7 @@
      90.35
     ]
    ],
-   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B2068G_SUBMPATN.jpg?v=1781008433",
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B2068G_SUCHPATN.jpg?v=1762797745",
    "in_stock": true,
    "key": "www.ilovedooney.com:suede-small-messenger-bsued2068",
    "material": "Leather",
@@ -5221,7 +5220,7 @@
    "price": 90.35,
    "store": "ILoveDooney",
    "title": "Suede Small Messenger",
-   "url": "https://www.ilovedooney.com/products/suede-small-messenger-bsued2068?variant=55010926199075",
+   "url": "https://www.ilovedooney.com/products/suede-small-messenger-bsued2068?variant=53755578351907",
    "was": 288.0
   },
   {
@@ -5276,34 +5275,6 @@
    "title": "Gretta Hobo",
    "url": "https://www.ilovedooney.com/products/gretta-hobo-bgret2523?variant=54910970626339",
    "was": 288.0
-  },
-  {
-   "brand": "Dooney & Bourke",
-   "category": "Shoulder & Hobo",
-   "collection": "",
-   "colors": [
-    "Black",
-    "Caramel",
-    "Red"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     99.0
-    ]
-   ],
-   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B1789G_AWCAAWCA0001.jpg?v=1771732489",
-   "in_stock": false,
-   "key": "www.ilovedooney.com:pebble-grain-tassel-shoulder-bag-fa789b",
-   "material": "Leather",
-   "new": true,
-   "pct_off": 69,
-   "price": 99.0,
-   "store": "ILoveDooney",
-   "title": "Pebble Grain Tassel Shoulder Bag",
-   "url": "https://www.ilovedooney.com/products/pebble-grain-tassel-shoulder-bag-fa789b?variant=54722422735139",
-   "was": 318.0
   },
   {
    "brand": "Dooney & Bourke",
@@ -6743,7 +6714,6 @@
    "collection": "",
    "colors": [
     "Black",
-    "Black Black",
     "Brown Tmoro",
     "Caramel",
     "Midnight Blue"
@@ -9756,8 +9726,7 @@
    "colors": [
     "Black",
     "Black Black",
-    "Caramel",
-    "Marine"
+    "Caramel"
    ],
    "first_seen": "2026-11-30",
    "history": [
@@ -9766,7 +9735,7 @@
      115.0
     ]
    ],
-   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B2269G_OTMRPATN.jpg?v=1783012652",
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B2269G_OTCAPATN.jpg?v=1782995639",
    "in_stock": true,
    "key": "www.ilovedooney.com:ostrich-crossbody-hobo-bostr2269",
    "material": "Leather",
@@ -9775,7 +9744,7 @@
    "price": 115.0,
    "store": "ILoveDooney",
    "title": "Ostrich Crossbody Hobo",
-   "url": "https://www.ilovedooney.com/products/ostrich-crossbody-hobo-bostr2269?variant=55010990293283",
+   "url": "https://www.ilovedooney.com/products/ostrich-crossbody-hobo-bostr2269?variant=55295739887907",
    "was": 348.0
   },
   {
@@ -14005,7 +13974,6 @@
    "category": "Tote",
    "collection": "",
    "colors": [
-    "Brown Tmoro",
     "Chamois",
     "Navy"
    ],
@@ -16120,7 +16088,10 @@
    "category": "Crossbody",
    "collection": "",
    "colors": [
-    "Caramel"
+    "Black",
+    "Caramel",
+    "Jeans",
+    "Red"
    ],
    "first_seen": "2026-11-30",
    "history": [
@@ -16129,8 +16100,8 @@
      77.35
     ]
    ],
-   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B2524G_AWCAPATN.jpg?v=1771503337",
-   "in_stock": true,
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B2524G_AWJEPATN.jpg?v=1771503337",
+   "in_stock": false,
    "key": "www.ilovedooney.com:pebble-grain-small-east-west-crossbody-r2524",
    "material": "Leather",
    "new": true,
@@ -16138,7 +16109,7 @@
    "price": 77.35,
    "store": "ILoveDooney",
    "title": "Pebble Grain Small East West Crossbody",
-   "url": "https://www.ilovedooney.com/products/pebble-grain-small-east-west-crossbody-r2524?variant=54658494759203",
+   "url": "https://www.ilovedooney.com/products/pebble-grain-small-east-west-crossbody-r2524?variant=54658494660899",
    "was": 218.0
   },
   {
@@ -19338,8 +19309,7 @@
     "Black Black",
     "Charcoal",
     "Chestnut",
-    "Natural",
-    "Red"
+    "Natural"
    ],
    "first_seen": "2026-11-30",
    "history": [
@@ -19348,7 +19318,7 @@
      149.0
     ]
    ],
-   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B1327D_SCRDSCRD.jpg?v=1769110943",
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B1327D_SCCOSCCO.jpg?v=1778739871",
    "in_stock": true,
    "key": "www.ilovedooney.com:florentine-geena-satchel-8l1327",
    "material": "Leather",
@@ -19357,7 +19327,7 @@
    "price": 149.0,
    "store": "ILoveDooney",
    "title": "Florentine Geena Satchel",
-   "url": "https://www.ilovedooney.com/products/florentine-geena-satchel-8l1327?variant=54560780157219",
+   "url": "https://www.ilovedooney.com/products/florentine-geena-satchel-8l1327?variant=55010915942691",
    "was": 428.0
   },
   {
@@ -25491,35 +25461,6 @@
    "title": "Pebble Grain Medium Russel",
    "url": "https://www.ilovedooney.com/products/pebble-grain-medium-russel-r0569?variant=53924877795619",
    "was": 478.0
-  },
-  {
-   "brand": "Dooney & Bourke",
-   "category": "Backpack",
-   "collection": "",
-   "colors": [
-    "Chestnut",
-    "Natural",
-    "Navy",
-    "Red"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     194.35
-    ]
-   ],
-   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B1295D_SCNASCNA.jpg?v=1780502922",
-   "in_stock": false,
-   "key": "www.ilovedooney.com:florentine-miranda-backpack-8l1295",
-   "material": "Leather",
-   "new": true,
-   "pct_off": 63,
-   "price": 194.35,
-   "store": "ILoveDooney",
-   "title": "Florentine Miranda Backpack",
-   "url": "https://www.ilovedooney.com/products/florentine-miranda-backpack-8l1295?variant=55026066522403",
-   "was": 528.0
   },
   {
    "brand": "Dooney & Bourke",
@@ -31725,8 +31666,7 @@
    "colors": [
     "Black",
     "Caramel",
-    "Caribbean Blue",
-    "Red"
+    "Caribbean Blue"
    ],
    "first_seen": "2026-11-30",
    "history": [
@@ -34320,32 +34260,6 @@
    "title": "Pebble Grain Small Handle Tote",
    "url": "https://www.ilovedooney.com/products/pebble-grain-small-handle-tote-bpebc1962?variant=53962171646243",
    "was": 308.0
-  },
-  {
-   "brand": "Dooney & Bourke",
-   "category": "Satchel",
-   "collection": "",
-   "colors": [
-    "Steel Blue"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     129.0
-    ]
-   ],
-   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B1958G_9PXQPAKR.jpg?v=1765477841",
-   "in_stock": false,
-   "key": "www.ilovedooney.com:pebble-grain-satchel-bpebc1958",
-   "material": "Leather",
-   "new": true,
-   "pct_off": 59,
-   "price": 129.0,
-   "store": "ILoveDooney",
-   "title": "Pebble Grain Satchel",
-   "url": "https://www.ilovedooney.com/products/pebble-grain-satchel-bpebc1958?variant=53754082361635",
-   "was": 318.0
   },
   {
    "brand": "Dooney & Bourke",
@@ -41132,8 +41046,7 @@
     "Black Black",
     "Charcoal",
     "Chestnut",
-    "Natural",
-    "Red"
+    "Natural"
    ],
    "first_seen": "2026-11-30",
    "history": [
@@ -41142,7 +41055,7 @@
      189.0
     ]
    ],
-   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B1327D_SCRDSCRD.jpg?v=1765394849",
+   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B1327D_SCCOSCCO.jpg?v=1778740528",
    "in_stock": true,
    "key": "www.dooney.com:florentine-geena-satchel-8l1327",
    "material": "Leather",
@@ -41151,7 +41064,7 @@
    "price": 189.0,
    "store": "Dooney & Bourke",
    "title": "Florentine Geena Satchel",
-   "url": "https://www.dooney.com/products/florentine-geena-satchel-8l1327?variant=51604250493227",
+   "url": "https://www.dooney.com/products/florentine-geena-satchel-8l1327?variant=53364824670507",
    "was": 428.0
   },
   {
@@ -45180,8 +45093,7 @@
    "category": "Crossbody",
    "collection": "",
    "colors": [
-    "Crimson",
-    "Navy"
+    "Crimson"
    ],
    "first_seen": "2026-11-30",
    "history": [
@@ -46974,7 +46886,6 @@
    "category": "Crossbody",
    "collection": "",
    "colors": [
-    "Brown Tmoro",
     "Chamois"
    ],
    "first_seen": "2026-11-30",
@@ -46984,7 +46895,7 @@
      139.0
     ]
    ],
-   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B2068G_SUBMPATN.jpg?v=1778741182",
+   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B2068G_SUCHPATN.jpg?v=1753601623",
    "in_stock": true,
    "key": "www.dooney.com:suede-small-messenger-bsued2068",
    "material": "Leather",
@@ -46993,7 +46904,7 @@
    "price": 139.0,
    "store": "Dooney & Bourke",
    "title": "Suede Small Messenger",
-   "url": "https://www.dooney.com/products/suede-small-messenger-bsued2068?variant=53364816150827",
+   "url": "https://www.dooney.com/products/suede-small-messenger-bsued2068?variant=51073976369451",
    "was": 288.0
   },
   {
@@ -47232,7 +47143,6 @@
    "category": "Satchel",
    "collection": "",
    "colors": [
-    "Brown Tmoro",
     "Desert"
    ],
    "first_seen": "2026-11-30",
@@ -51815,7 +51725,6 @@
    "collection": "",
    "colors": [
     "Black Black",
-    "Chestnut",
     "Ecru",
     "Natural",
     "Navy",
@@ -52197,6 +52106,38 @@
    "store": "Dooney & Bourke",
    "title": "Pebble Grain Crossbody Barrel Satchel 20",
    "url": "https://www.dooney.com/products/pebble-grain-crossbody-barrel-satchel-20-r2628?variant=51701795356971",
+   "was": 228.0
+  },
+  {
+   "brand": "Dooney & Bourke",
+   "category": "Crossbody",
+   "collection": "",
+   "colors": [
+    "Black",
+    "Caramel",
+    "Coral",
+    "Hot Pink",
+    "Red",
+    "Taupe",
+    "White"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     119.0
+    ]
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B2414G_AWCRPATN.jpg?v=1753419978",
+   "in_stock": false,
+   "key": "www.dooney.com:pebble-grain-loni-crossbody-r2414",
+   "material": "Leather",
+   "new": true,
+   "pct_off": 48,
+   "price": 119.0,
+   "store": "Dooney & Bourke",
+   "title": "Pebble Grain Loni Crossbody",
+   "url": "https://www.dooney.com/products/pebble-grain-loni-crossbody-r2414?variant=51073833664811",
    "was": 228.0
   },
   {
@@ -53394,66 +53335,6 @@
   },
   {
    "brand": "Dooney & Bourke",
-   "category": "Satchel",
-   "collection": "",
-   "colors": [
-    "Azure",
-    "Bark",
-    "Black",
-    "Blush",
-    "Bone",
-    "Bordeaux",
-    "Brown Tmoro",
-    "Caramel",
-    "Caribbean Blue",
-    "Clementine",
-    "Coral",
-    "Dandelion",
-    "Elephant",
-    "Forest",
-    "French Caramel",
-    "Geranium",
-    "Glacier Blue",
-    "Hot Pink",
-    "Jeans",
-    "Midnight Blue",
-    "Mustard",
-    "Olive",
-    "Oyster",
-    "Pale Blue",
-    "Pale Pink",
-    "Red",
-    "Sky Blue",
-    "Slate",
-    "Spearmint",
-    "Steel Blue",
-    "Taupe",
-    "Teal",
-    "Terracotta",
-    "White",
-    "Wine"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     169.0
-    ]
-   ],
-   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B1958G_9PSLPAKR.jpg?v=1765465081",
-   "in_stock": false,
-   "key": "www.dooney.com:pebble-grain-satchel-bpebc1958",
-   "material": "Leather",
-   "new": true,
-   "pct_off": 47,
-   "price": 169.0,
-   "store": "Dooney & Bourke",
-   "title": "Pebble Grain Satchel",
-   "url": "https://www.dooney.com/products/pebble-grain-satchel-bpebc1958?variant=51604247675179",
-   "was": 318.0
-  },
-  {
-   "brand": "Dooney & Bourke",
    "category": "Crossbody",
    "collection": "",
    "colors": [
@@ -53694,7 +53575,6 @@
    "category": "Tote",
    "collection": "",
    "colors": [
-    "Brown Tmoro",
     "Chamois",
     "Navy"
    ],
@@ -53829,35 +53709,6 @@
    "title": "Executive Cabriolet Hunter Messenger",
    "url": "https://www.ilovedooney.com/products/executive-cabriolet-hunter-messenger-bcabr1762?variant=53753793544483",
    "was": 448.0
-  },
-  {
-   "brand": "Dooney & Bourke",
-   "category": "Backpack",
-   "collection": "",
-   "colors": [
-    "Chestnut",
-    "Natural",
-    "Navy",
-    "Red"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     279.0
-    ]
-   ],
-   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B1295D_SCNASCNA.jpg?v=1778805581",
-   "in_stock": false,
-   "key": "www.dooney.com:florentine-miranda-backpack-8l1295",
-   "material": "Leather",
-   "new": true,
-   "pct_off": 47,
-   "price": 279.0,
-   "store": "Dooney & Bourke",
-   "title": "Florentine Miranda Backpack",
-   "url": "https://www.dooney.com/products/florentine-miranda-backpack-8l1295?variant=53364800913707",
-   "was": 528.0
   },
   {
    "brand": "Dooney & Bourke",
@@ -54284,7 +54135,6 @@
    "collection": "",
    "colors": [
     "Black Black",
-    "Bordeaux",
     "Charcoal",
     "Chestnut",
     "Ecru",
@@ -56528,6 +56378,41 @@
   },
   {
    "brand": "Dooney & Bourke",
+   "category": "Shoulder & Hobo",
+   "collection": "",
+   "colors": [
+    "Azure",
+    "Black",
+    "Black Black",
+    "Bone",
+    "Caramel",
+    "Hot Pink",
+    "Jeans",
+    "Midnight Blue",
+    "Red",
+    "White"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     199.0
+    ]
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B2400G_AWCAPATN.jpg?v=1790800162",
+   "in_stock": false,
+   "key": "www.dooney.com:pebble-grain-bryce-hobo-r2400",
+   "material": "Leather",
+   "new": true,
+   "pct_off": 43,
+   "price": 199.0,
+   "store": "Dooney & Bourke",
+   "title": "Pebble Grain Bryce Hobo",
+   "url": "https://www.dooney.com/products/pebble-grain-bryce-hobo-r2400?variant=55054779220267",
+   "was": 348.0
+  },
+  {
+   "brand": "Dooney & Bourke",
    "category": "Tote",
    "collection": "",
    "colors": [
@@ -58247,7 +58132,6 @@
    "colors": [
     "Black",
     "Grey",
-    "Midnight Blue",
     "Strawberry",
     "Tan"
    ],
@@ -58258,7 +58142,7 @@
      179.0
     ]
    ],
-   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B1884G_PAMDPAMD.jpg?v=1753600941",
+   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B1884G_PATNPATN.jpg?v=1753600946",
    "in_stock": true,
    "key": "www.dooney.com:belmar-janine-30-bblmr1884",
    "material": "Leather",
@@ -58267,7 +58151,7 @@
    "price": 179.0,
    "store": "Dooney & Bourke",
    "title": "Belmar Janine 30",
-   "url": "https://www.dooney.com/products/belmar-janine-30-bblmr1884?variant=51073885536555",
+   "url": "https://www.dooney.com/products/belmar-janine-30-bblmr1884?variant=51073885569323",
    "was": 308.0
   },
   {
@@ -59579,8 +59463,7 @@
    "category": "Crossbody",
    "collection": "",
    "colors": [
-    "Crimson",
-    "Navy"
+    "Crimson"
    ],
    "first_seen": "2026-11-30",
    "history": [
@@ -61018,8 +60901,7 @@
    "colors": [
     "Black",
     "Caramel",
-    "Caribbean Blue",
-    "Red"
+    "Caribbean Blue"
    ],
    "first_seen": "2026-11-30",
    "history": [
@@ -82605,7 +82487,6 @@
    "colors": [
     "Black",
     "Blush",
-    "Brown Tmoro",
     "Caramel",
     "Cranberry",
     "Desert",
@@ -108227,6 +108108,677 @@
    "title": "Botanical Small Flap Wallet",
    "url": "https://www.ilovedooney.com/products/botanical-small-flap-wallet-wbota1106?variant=54517297185059",
    "was": 138.0
+  },
+  {
+   "brand": "Dooney & Bourke",
+   "category": "Satchel",
+   "collection": "",
+   "colors": [
+    "Jeans",
+    "Red"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     389.0
+    ]
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B7474G_TVRDTVRD.jpg?v=1771876412",
+   "in_stock": false,
+   "key": "www.ilovedooney.com:alto-angela-mb7474",
+   "material": "Leather",
+   "new": true,
+   "pct_off": 19,
+   "price": 389.0,
+   "store": "ILoveDooney",
+   "title": "Alto Angela",
+   "url": "https://www.ilovedooney.com/products/alto-angela-mb7474?variant=53924774707491",
+   "was": 480.0
+  },
+  {
+   "brand": "Dooney & Bourke",
+   "category": "Satchel",
+   "collection": "",
+   "colors": [
+    "Black"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     269.0
+    ]
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B1885G_SIBLSIBL.jpg?v=1765394924",
+   "in_stock": true,
+   "key": "www.ilovedooney.com:saffiano-janine-35-b6saf1885",
+   "material": "Leather",
+   "new": true,
+   "pct_off": 18,
+   "price": 269.0,
+   "store": "ILoveDooney",
+   "title": "Saffiano Janine 35",
+   "url": "https://www.ilovedooney.com/products/saffiano-janine-35-b6saf1885?variant=54558002676003",
+   "was": 328.0
+  },
+  {
+   "brand": "Dooney & Bourke",
+   "category": "Other",
+   "collection": "",
+   "colors": [
+    "Red"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     569.0
+    ]
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B7489G_TVRDTVRD.jpg?v=1750868039",
+   "in_stock": true,
+   "key": "www.ilovedooney.com:alto-callista-mb7489",
+   "material": "Leather",
+   "new": true,
+   "pct_off": 18,
+   "price": 569.0,
+   "store": "ILoveDooney",
+   "title": "Alto Callista",
+   "url": "https://www.ilovedooney.com/products/alto-callista-mb7489?variant=53924666999075",
+   "was": 695.0
+  },
+  {
+   "brand": "Dooney & Bourke",
+   "category": "Shoulder & Hobo",
+   "collection": "",
+   "colors": [
+    "Black",
+    "Saddle"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     289.99
+    ]
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B7588G_TVSATVSA.jpg?v=1750869624",
+   "in_stock": false,
+   "key": "www.ilovedooney.com:alto-vivienne-mb7588",
+   "material": "Leather",
+   "new": true,
+   "pct_off": 17,
+   "price": 289.99,
+   "store": "ILoveDooney",
+   "title": "Alto Vivienne",
+   "url": "https://www.ilovedooney.com/products/alto-vivienne-mb7588?variant=53924367630627",
+   "was": 350.0
+  },
+  {
+   "brand": "Dooney & Bourke",
+   "category": "Other",
+   "collection": "",
+   "colors": [
+    "Saddle Tan"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     379.0
+    ]
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/G1003G_TVSTTVST.jpg?v=1792606641",
+   "in_stock": true,
+   "key": "www.ilovedooney.com:alto-stadium-blanket-mb7239",
+   "material": "Leather",
+   "new": true,
+   "pct_off": 16,
+   "price": 379.0,
+   "store": "ILoveDooney",
+   "title": "Alto Stadium Blanket",
+   "url": "https://www.ilovedooney.com/products/alto-stadium-blanket-mb7239?variant=53924377821475",
+   "was": 450.0
+  },
+  {
+   "brand": "Dooney & Bourke",
+   "category": "Other",
+   "collection": "",
+   "colors": [
+    "Saddle"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     115.0
+    ]
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/G04300_TVSATVSA.jpg?v=1750869255",
+   "in_stock": true,
+   "key": "www.ilovedooney.com:alto-wine-carrier-mb0430",
+   "material": "Leather",
+   "new": true,
+   "pct_off": 15,
+   "price": 115.0,
+   "store": "ILoveDooney",
+   "title": "Alto Wine Carrier",
+   "url": "https://www.ilovedooney.com/products/alto-wine-carrier-mb0430?variant=53924617158947",
+   "was": 135.0
+  },
+  {
+   "brand": "Dooney & Bourke",
+   "category": "Satchel",
+   "collection": "",
+   "colors": [
+    "Black",
+    "Caramel",
+    "Jeans",
+    "Red"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     348.0
+    ]
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B1955G_9PBLPAKR.jpg?v=1752260818",
+   "in_stock": true,
+   "key": "www.ilovedooney.com:pebble-grain-large-domed-satchel-bpebc1955",
+   "material": "Leather",
+   "new": true,
+   "pct_off": 15,
+   "price": 348.0,
+   "store": "ILoveDooney",
+   "title": "Pebble Grain Large Domed Satchel",
+   "url": "https://www.ilovedooney.com/products/pebble-grain-large-domed-satchel-bpebc1955?variant=53753688097059",
+   "was": 408.0
+  },
+  {
+   "brand": "Dooney & Bourke",
+   "category": "Shoulder & Hobo",
+   "collection": "",
+   "colors": [
+    "Crimson"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     188.0
+    ]
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B2283G_OTCUPACM.jpg?v=1769619030",
+   "in_stock": true,
+   "key": "www.ilovedooney.com:ostrich-hobo-25-bostb2283",
+   "material": "Leather",
+   "new": true,
+   "pct_off": 14,
+   "price": 188.0,
+   "store": "ILoveDooney",
+   "title": "Ostrich Hobo 25",
+   "url": "https://www.ilovedooney.com/products/ostrich-hobo-25-bostb2283?variant=54689480376611",
+   "was": 218.0
+  },
+  {
+   "brand": "Dooney & Bourke",
+   "category": "Crossbody",
+   "collection": "",
+   "colors": [
+    "Black",
+    "Marine",
+    "Red"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     195.0
+    ]
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B2317G_6LMR6LMR.jpg?v=1770261544",
+   "in_stock": true,
+   "key": "www.ilovedooney.com:lucca-leather-crossbody-bluca2317",
+   "material": "Leather",
+   "new": true,
+   "pct_off": 14,
+   "price": 195.0,
+   "store": "ILoveDooney",
+   "title": "Lucca Leather Crossbody",
+   "url": "https://www.ilovedooney.com/products/lucca-leather-crossbody-bluca2317?variant=53753509445923",
+   "was": 228.0
+  },
+  {
+   "brand": "Dooney & Bourke",
+   "category": "Satchel",
+   "collection": "",
+   "colors": [
+    "Black"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     229.0
+    ]
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B1883G_SIBLSIBL.jpg?v=1765514186",
+   "in_stock": true,
+   "key": "www.ilovedooney.com:saffiano-janine-25-b6saf1883",
+   "material": "Leather",
+   "new": true,
+   "pct_off": 14,
+   "price": 229.0,
+   "store": "ILoveDooney",
+   "title": "Saffiano Janine 25",
+   "url": "https://www.ilovedooney.com/products/saffiano-janine-25-b6saf1883?variant=54561283375395",
+   "was": 265.0
+  },
+  {
+   "brand": "Dooney & Bourke",
+   "category": "Crossbody",
+   "collection": "",
+   "colors": [
+    "Black",
+    "Elephant",
+    "Grass",
+    "Marine",
+    "Red"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     155.0
+    ]
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B0018G_6LEL6LEL.jpg?v=1757616343",
+   "in_stock": true,
+   "key": "www.ilovedooney.com:lucca-leather-ginger-crossbody-bluca0018",
+   "material": "Leather",
+   "new": true,
+   "pct_off": 13,
+   "price": 155.0,
+   "store": "ILoveDooney",
+   "title": "Lucca Leather Ginger Crossbody",
+   "url": "https://www.ilovedooney.com/products/lucca-leather-ginger-crossbody-bluca0018?variant=53962141597987",
+   "was": 178.0
+  },
+  {
+   "brand": "Dooney & Bourke",
+   "category": "Wallet",
+   "collection": "",
+   "colors": [
+    "Black Black",
+    "Chestnut",
+    "Natural"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     155.0
+    ]
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/W1072V_SCBLSCBL0001.jpg?v=1750869321",
+   "in_stock": false,
+   "key": "www.ilovedooney.com:florentine-dopp-kit-wflra1072",
+   "material": "Leather",
+   "new": true,
+   "pct_off": 13,
+   "price": 155.0,
+   "store": "ILoveDooney",
+   "title": "Florentine Dopp Kit",
+   "url": "https://www.ilovedooney.com/products/florentine-dopp-kit-wflra1072?variant=53924876681507",
+   "was": 178.0
+  },
+  {
+   "brand": "Dooney & Bourke",
+   "category": "Crossbody",
+   "collection": "",
+   "colors": [
+    "Black",
+    "Khaki",
+    "Navy"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     198.0
+    ]
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B1693G_INBLPATN.jpg?v=1771870840",
+   "in_stock": true,
+   "key": "www.ilovedooney.com:nylon-robin-crossbody-in1693",
+   "material": "Fabric",
+   "new": true,
+   "pct_off": 13,
+   "price": 198.0,
+   "store": "ILoveDooney",
+   "title": "Nylon Robin Crossbody",
+   "url": "https://www.ilovedooney.com/products/nylon-robin-crossbody-in1693?variant=53924279419171",
+   "was": 228.0
+  },
+  {
+   "brand": "Dooney & Bourke",
+   "category": "Shoulder & Hobo",
+   "collection": "",
+   "colors": [
+    "Aqua",
+    "Black",
+    "Saddle"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     314.99
+    ]
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B7590G_TVBLTVBL.jpg?v=1759764784",
+   "in_stock": false,
+   "key": "www.ilovedooney.com:alto-large-liana-mb7590",
+   "material": "Leather",
+   "new": true,
+   "pct_off": 13,
+   "price": 314.99,
+   "store": "ILoveDooney",
+   "title": "Alto Large Liana",
+   "url": "https://www.ilovedooney.com/products/alto-large-liana-mb7590?variant=53924127146275",
+   "was": 360.0
+  },
+  {
+   "brand": "Dooney & Bourke",
+   "category": "Tote",
+   "collection": "",
+   "colors": [
+    "Caramel",
+    "Jeans",
+    "Red"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     338.0
+    ]
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B1964G_9PCAPAKR.jpg?v=1752260821",
+   "in_stock": true,
+   "key": "www.ilovedooney.com:pebble-grain-tote-bpebc1964",
+   "material": "Leather",
+   "new": true,
+   "pct_off": 13,
+   "price": 338.0,
+   "store": "ILoveDooney",
+   "title": "Pebble Grain Tote",
+   "url": "https://www.ilovedooney.com/products/pebble-grain-tote-bpebc1964?variant=53753514426659",
+   "was": 388.0
+  },
+  {
+   "brand": "Dooney & Bourke",
+   "category": "Other",
+   "collection": "",
+   "colors": [
+    "Saddle"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     519.0
+    ]
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/G1002G_TVSATVSA.jpg?v=1750865414",
+   "in_stock": true,
+   "key": "www.ilovedooney.com:alto-firewood-carrier-mb0571",
+   "material": "Leather",
+   "new": true,
+   "pct_off": 13,
+   "price": 519.0,
+   "store": "ILoveDooney",
+   "title": "Alto Firewood Carrier",
+   "url": "https://www.ilovedooney.com/products/alto-firewood-carrier-mb0571?variant=53924161224995",
+   "was": 595.0
+  },
+  {
+   "brand": "Dooney & Bourke",
+   "category": "Crossbody",
+   "collection": "",
+   "colors": [
+    "Aqua",
+    "Black",
+    "Saddle"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     264.99
+    ]
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B7586G_TVSATVSA.jpg?v=1765831910",
+   "in_stock": false,
+   "key": "www.ilovedooney.com:alto-marsha-mb7586",
+   "material": "Leather",
+   "new": true,
+   "pct_off": 12,
+   "price": 264.99,
+   "store": "ILoveDooney",
+   "title": "Alto Marsha",
+   "url": "https://www.ilovedooney.com/products/alto-marsha-mb7586?variant=53924882940195",
+   "was": 300.0
+  },
+  {
+   "brand": "Dooney & Bourke",
+   "category": "Satchel",
+   "collection": "",
+   "colors": [
+    "Taupe"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     449.0
+    ]
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B2196A_XFTPTLXZ.jpg?v=1748775021",
+   "in_stock": true,
+   "key": "www.ilovedooney.com:all-weather-leather-3-0-domed-satchel-30-b3awl2196",
+   "material": "Leather",
+   "new": true,
+   "pct_off": 12,
+   "price": 449.0,
+   "store": "ILoveDooney",
+   "title": "All Weather Leather 3.0 Domed Satchel 30",
+   "url": "https://www.ilovedooney.com/products/all-weather-leather-3-0-domed-satchel-30-b3awl2196?variant=53913126306083",
+   "was": 508.0
+  },
+  {
+   "brand": "Dooney & Bourke",
+   "category": "Crossbody",
+   "collection": "",
+   "colors": [
+    "Black",
+    "Black Black",
+    "Khaki",
+    "Navy",
+    "Red"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     168.0
+    ]
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B2518G_INRDPATN.jpg?v=1757367279",
+   "in_stock": true,
+   "key": "www.ilovedooney.com:nylon-pouchette-in2518",
+   "material": "Fabric",
+   "new": true,
+   "pct_off": 11,
+   "price": 168.0,
+   "store": "ILoveDooney",
+   "title": "Nylon Pouchette",
+   "url": "https://www.ilovedooney.com/products/nylon-pouchette-in2518?variant=53924774084899",
+   "was": 188.0
+  },
+  {
+   "brand": "Dooney & Bourke",
+   "category": "Wallet",
+   "collection": "",
+   "colors": [
+    "Black",
+    "Brown Tmoro",
+    "Caramel",
+    "Jeans",
+    "Red",
+    "Taupe",
+    "White"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     178.0
+    ]
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/W0507G_9PCAPAKR.jpg?v=1750868763",
+   "in_stock": true,
+   "key": "www.ilovedooney.com:pebble-grain-continental-clutch-wpebc0507",
+   "material": "Leather",
+   "new": true,
+   "pct_off": 10,
+   "price": 178.0,
+   "store": "ILoveDooney",
+   "title": "Pebble Grain Continental Clutch",
+   "url": "https://www.ilovedooney.com/products/pebble-grain-continental-clutch-wpebc0507?variant=53924671521059",
+   "was": 198.0
+  },
+  {
+   "brand": "Dooney & Bourke",
+   "category": "Wallet",
+   "collection": "",
+   "colors": [
+    "Caramel",
+    "Ecru",
+    "Elephant",
+    "Marine",
+    "Red"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     178.0
+    ]
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/W0507G_6LMR6LMR.jpg?v=1771950935",
+   "in_stock": true,
+   "key": "www.ilovedooney.com:lucca-leather-continental-clutch-wluca0507",
+   "material": "Leather",
+   "new": true,
+   "pct_off": 10,
+   "price": 178.0,
+   "store": "ILoveDooney",
+   "title": "Lucca Leather Continental Clutch",
+   "url": "https://www.ilovedooney.com/products/lucca-leather-continental-clutch-wluca0507?variant=53924292067619",
+   "was": 198.0
+  },
+  {
+   "brand": "Dooney & Bourke",
+   "category": "Wallet",
+   "collection": "",
+   "colors": [
+    "Black Black",
+    "Chestnut",
+    "Ecru",
+    "Natural",
+    "Navy",
+    "Red"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     178.0
+    ]
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/W0195D_SCNASCNA.jpg?v=1752260821",
+   "in_stock": true,
+   "key": "www.ilovedooney.com:florentine-flap-wallet-9y0195",
+   "material": "Leather",
+   "new": true,
+   "pct_off": 10,
+   "price": 178.0,
+   "store": "ILoveDooney",
+   "title": "Florentine Flap Wallet",
+   "url": "https://www.ilovedooney.com/products/florentine-flap-wallet-9y0195?variant=53753511182627",
+   "was": 198.0
+  },
+  {
+   "brand": "Dooney & Bourke",
+   "category": "Wallet",
+   "collection": "",
+   "colors": [
+    "Black",
+    "Brown Tmoro",
+    "Caramel",
+    "Jeans",
+    "Red",
+    "Taupe",
+    "White"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     188.0
+    ]
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/W0126G_9PTPPAKR.jpg?v=1752260823",
+   "in_stock": true,
+   "key": "www.ilovedooney.com:pebble-grain-large-zip-around-wristlet-wpebc0126",
+   "material": "Leather",
+   "new": true,
+   "pct_off": 10,
+   "price": 188.0,
+   "store": "ILoveDooney",
+   "title": "Pebble Grain Large Zip Around Wristlet",
+   "url": "https://www.ilovedooney.com/products/pebble-grain-large-zip-around-wristlet-wpebc0126?variant=53924447486243",
+   "was": 208.0
+  },
+  {
+   "brand": "Dooney & Bourke",
+   "category": "Crossbody",
+   "collection": "",
+   "colors": [
+    "Black",
+    "Saddle"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     269.99
+    ]
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B7589G_TVSATVSA.jpg?v=1750871908",
+   "in_stock": false,
+   "key": "www.ilovedooney.com:alto-liana-mb7589",
+   "material": "Leather",
+   "new": true,
+   "pct_off": 10,
+   "price": 269.99,
+   "store": "ILoveDooney",
+   "title": "Alto Liana",
+   "url": "https://www.ilovedooney.com/products/alto-liana-mb7589?variant=53924821532963",
+   "was": 300.0
   }
  ]
 }
