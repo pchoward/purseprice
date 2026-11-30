@@ -9,7 +9,7 @@ Probed 2026-11-30 20:19 (UTC) from GitHub Actions as `PursePriceBot/1.0 (+https:
 | Store | Terms on automated access | Technical access | Verdict |
 |---|---|---|---|
 | Coach, Coach Outlet, Kate Spade | not readable (home page blocked) | Akamai bot protection | Excluded; affiliate feed is the only route |
-| Michael Kors | "The framing, mirroring, scraping or data-mining of the Sites … is strictly prohibited." | open (Cloudflare, no challenge); 734 sale items; / paging disallowed by robots.txt | Excluded by terms; affiliate feed or permission |
+| Michael Kors | "The framing, mirroring, scraping or data-mining of the Sites … is strictly prohibited." | open (Cloudflare, no challenge); 734 sale items; `start`/`sz` paging disallowed by robots.txt | Excluded by terms; affiliate feed or permission |
 | 6pm | licence "does not include … any collection or use of any product listings, descriptions, images, or prices" | open; rich embedded JSON | Excluded by terms |
 | Nordstrom, Nordstrom Rack, Dillard's, Belk | no readable terms page found (likely loaded by script) | open, no protection seen | Unknown: owner to read the terms by hand before any request |
 | **Dooney & Bourke, ILoveDooney** (live) | "(i) to spam, phish, pharm, pretext, spider, crawl, or scrape" is prohibited (confirmed by hand) | open | **Terms prohibit what PursePrice does today** |
