@@ -33,6 +33,7 @@ PursePrice (purseprice.com) lists **new** handbags marked down at the stores tha
 - **Dooney & Bourke** (`www.dooney.com`, Shopify): `/collections/sale`, about 1,400 marked down.
 - **ILoveDooney** (`www.ilovedooney.com`, Shopify, Dooney's outlet; the owner's favourite): whole catalog `/products.json`, since its sale collections change per event. Sells pre-loved bags, shoes and watches too; filtered out.
 - **Vera Bradley** (`verabradley.com`, Shopify): `/collections/clearance`. Its `product_type` labels decide the bag type (`stores/verabradley.py` `TYPES`); eyewear, home, sleepwear, stationery, shoes, jewelry and luggage are skipped.
+- **Brahmin** (`brahmin.com`, Shopify): whole catalog `/products.json`, since its markdowns run across the catalog (Black Friday 2026: about 414 at 30–51% off) and its `last-chance` collection is small. Its `product_type` labels decide the type except the catch-all "ACCESSORIES" (title rules); belts and home goods skipped. Its robots.txt blocks only AI crawlers.
 
 ## Other retailers
 See `docs/retailer-inventory.md`, regenerated monthly by `store-probe.yml` from GitHub Actions: each retailer's verdict (scraping / candidate / excluded / needs review), endpoints tried, product counts, pricing data, and the reason for any exclusion.
