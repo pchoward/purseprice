@@ -8,7 +8,7 @@ import re
 
 from categories import is_bag
 
-MIN_PERCENT_OFF = 20  # placeholder until the owner sets it
+MIN_PERCENT_OFF = 10  # owner, 2026-11-30: the page offers a 10%+ step
 MIN_DOLLARS_OFF = 2.0
 MIN_PRICE = 10.0  # drops gift tags, swatches and similar
 

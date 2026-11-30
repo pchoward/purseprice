@@ -72,6 +72,10 @@ def render(result, run_health):
     {note}
     <div class="toolbar">
       <p id="count" aria-live="polite"></p>
+      <div class="controls">
+      <label class="sort">% off
+        <select id="off"></select>
+      </label>
       <label class="sort">Sort
         <select id="sort">
           <option value="off">Biggest % off</option>
@@ -81,6 +85,7 @@ def render(result, run_health):
           <option value="new">Newest</option>
         </select>
       </label>
+      </div>
     </div>
     <ul class="grid" id="grid"></ul>
     <button class="more" id="more" type="button" hidden>Show more</button>

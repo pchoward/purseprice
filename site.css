@@ -71,6 +71,7 @@ a { color: inherit; }
 .notice { background: var(--warn-soft); color: var(--warn); padding: 10px 14px; border-radius: 8px; margin: 0 0 14px; }
 .toolbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 14px; }
 .toolbar p { margin: 0; color: var(--muted); }
+.controls { display: flex; gap: 12px; flex-wrap: wrap; }
 .sort { display: flex; gap: 8px; align-items: center; color: var(--muted); font-size: 14px; }
 .sort select { padding: 7px 9px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); font: inherit; }
 

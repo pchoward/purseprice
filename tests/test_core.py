@@ -121,6 +121,7 @@ class CategoryTest(unittest.TestCase):
 class FilterTest(unittest.TestCase):
     def test_minimum_discount(self):
         self.assertTrue(filters.keep(offer(price=150, was=200)))  # 25%
+        self.assertTrue(filters.keep(offer(price=176, was=200)))  # 12%
         self.assertFalse(filters.keep(offer(price=190, was=200)))  # 5%
 
     def test_new_bags_only(self):
