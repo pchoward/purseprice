@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PursePriceBot</title>
+<meta name="robots" content="noindex">
+<style>
+  :root { --bg: #faf7f4; --ink: #241c1f; --muted: #6e6266; --accent: #7a2e4d; color-scheme: light; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #17131a; --ink: #f2ecef; --muted: #b3a7ad; --accent: #e39bbb; color-scheme: dark; } }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 16px 48px; }
+  h1 { font-family: Georgia, serif; margin: 0 0 4px; }
+  a { color: var(--accent); }
+  code { font-size: 14px; }
+  .muted { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>PursePriceBot</h1>
+  <p class="muted"><code>PursePriceBot/1.0 (+https://purseprice.com/bot.html)</code></p>
+  <p>PursePriceBot is the price checker behind <a href="https://purseprice.com/">PursePrice</a>, a site that lists new handbags marked down at the stores that sell them, with a link back to each store's own product page.</p>
+  <h2>What it does</h2>
+  <ul>
+    <li>Reads public product listings, mostly a store's sale or clearance section, about once a day.</li>
+    <li>Follows the robots.txt rules for <code>PursePriceBot</code>, or the <code>*</code> rules when none name it.</li>
+    <li>Pauses between requests and never works around blocks, logins, CAPTCHAs or bot protection.</li>
+    <li>Doesn't collect personal data and isn't used to train AI models.</li>
+  </ul>
+  <h2>Opting out</h2>
+  <p>To stop PursePriceBot, add this to your robots.txt; it's honoured on the next run:</p>
+  <pre><code>User-agent: PursePriceBot
+Disallow: /</code></pre>
+  <p>Questions or requests: <a href="https://github.com/pchoward/purseprice/issues">open an issue on GitHub</a>.</p>
+</main>
+</body>
+</html>

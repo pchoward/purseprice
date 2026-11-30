@@ -1,0 +1,25 @@
+{
+  "_about": "Retailers the probe checks. 'pages' are sale or listing pages to test (guesses are fine: a 404 is recorded). 'affiliate' and 'terms' are notes for the owner to verify; nothing here signs up for anything.",
+  "retailers": [
+    {"name": "Dooney & Bourke", "domain": "www.dooney.com", "pages": ["/collections/sale"], "terms": "not reviewed", "affiliate": "not checked"},
+    {"name": "ILoveDooney", "domain": "www.ilovedooney.com", "pages": ["/collections/clearance"], "terms": "not reviewed", "affiliate": "not checked"},
+    {"name": "Vera Bradley", "domain": "verabradley.com", "pages": ["/collections/clearance"], "terms": "not reviewed", "affiliate": "not checked"},
+    {"name": "Rebecca Minkoff", "domain": "www.rebeccaminkoff.com", "pages": ["/collections/sale"], "terms": "not reviewed", "affiliate": "not checked"},
+    {"name": "Brahmin", "domain": "brahmin.com", "pages": ["/collections/sale"], "terms": "not reviewed", "affiliate": "not checked"},
+    {"name": "Coach", "domain": "www.coach.com", "pages": ["/shop/women/sale"], "terms": "not reviewed", "affiliate": "Coach is believed to have an affiliate program with a product feed (not verified); joining needs owner approval"},
+    {"name": "Coach Outlet", "domain": "www.coachoutlet.com", "pages": ["/"], "terms": "not reviewed", "affiliate": "not checked"},
+    {"name": "Kate Spade", "domain": "www.katespade.com", "pages": ["/shop/sale/view-all"], "terms": "not reviewed", "affiliate": "Kate Spade is believed to have an affiliate program with a product feed (not verified); joining needs owner approval"},
+    {"name": "Kate Spade Outlet", "domain": "www.katespadeoutlet.com", "pages": ["/shop/handbags/view-all"], "terms": "not reviewed", "affiliate": "not checked"},
+    {"name": "Michael Kors", "domain": "www.michaelkors.com", "pages": ["/"], "terms": "not reviewed", "affiliate": "Michael Kors is believed to have an affiliate program with a product feed (not verified); joining needs owner approval"},
+    {"name": "Tory Burch", "domain": "www.toryburch.com", "pages": ["/en-us/sale/handbags/"], "terms": "not reviewed", "affiliate": "not checked"},
+    {"name": "Longchamp", "domain": "www.longchamp.com", "pages": ["/us/en/"], "terms": "not reviewed", "affiliate": "not checked"},
+    {"name": "Marc Jacobs", "domain": "www.marcjacobs.com", "pages": ["/"], "terms": "not reviewed", "affiliate": "not checked"},
+    {"name": "Furla", "domain": "www.furla.com", "pages": ["/us/en/eshop/sale/"], "terms": "not reviewed", "affiliate": "not checked"},
+    {"name": "Fossil", "domain": "www.fossil.com", "pages": ["/en-us/sale/"], "terms": "not reviewed", "affiliate": "not checked"},
+    {"name": "Nordstrom Rack", "domain": "www.nordstromrack.com", "pages": ["/c/women/handbags"], "terms": "not reviewed", "affiliate": "Nordstrom is believed to have an affiliate program with a product feed (not verified); joining needs owner approval"},
+    {"name": "Saks Off 5th", "domain": "www.saksoff5th.com", "pages": ["/c/handbags"], "terms": "not reviewed", "affiliate": "not checked"},
+    {"name": "Neiman Marcus", "domain": "www.neimanmarcus.com", "pages": ["/c/sale-handbags-cat48090735"], "terms": "not reviewed", "affiliate": "not checked"},
+    {"name": "Bloomingdale's", "domain": "www.bloomingdales.com", "pages": ["/"], "terms": "not reviewed", "affiliate": "Bloomingdale's is believed to have an affiliate program with a product feed (not verified); joining needs owner approval"},
+    {"name": "Macy's", "domain": "www.macys.com", "pages": ["/shop/handbags-accessories/handbags-on-sale"], "terms": "not reviewed", "affiliate": "Macy's is believed to have an affiliate program with a product feed (not verified); joining needs owner approval"}
+  ]
+}
