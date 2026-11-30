@@ -20,7 +20,7 @@ import logging
 import re
 import time
 import urllib.request
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from urllib import robotparser
 
 from categories import classify, licensed_collection, material_of
@@ -41,6 +41,9 @@ USER_AGENT = (
 )
 
 
+SKIP = "skip"
+
+
 class StoreBlocked(Exception):
     """robots.txt disallows the feed, or the store refused the request."""
 
@@ -56,6 +59,10 @@ class ShopifyStore:
     # shown as ``default_brand`` instead.
     store_vendors: tuple = ()
     default_brand: str = ""
+    # The store's own ``product_type`` labels (lowercase) mapped to a bag
+    # category, or to SKIP for goods the site doesn't list. Types not in the
+    # map are classified from the title.
+    types: dict = field(default_factory=dict)
 
     def feed_url(self, page):
         return f"https://{self.domain}{self.feed_path}?limit={PAGE_LIMIT}&page={page}"
@@ -128,6 +135,9 @@ def to_offer(store, product):
     vendor = (product.get("vendor") or "").strip()
     if store.vendors and vendor.lower() not in store.vendors:
         return None
+    store_type = store.types.get((product.get("product_type") or "").strip().lower())
+    if store_type == SKIP:
+        return None
     marked = []
     for v in product.get("variants") or []:
         price, was = _money(v.get("price")), _money(v.get("compare_at_price"))
@@ -151,7 +161,7 @@ def to_offer(store, product):
         title=title,
         url=store.product_url(product.get("handle", ""), best.get("id")),
         image=_image(product, best),
-        category=classify(title, product.get("product_type") or "", tags, _plain(product.get("body_html"))),
+        category=store_type or classify(title, product.get("product_type") or "", tags, _plain(product.get("body_html"))),
         material=material_of(title, tags),
         collection=licensed_collection(title, tags),
         price=price,

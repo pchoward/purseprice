@@ -26,8 +26,8 @@ CATEGORIES = (
 _RULES = (
     ("Wallet", r"continental clutch|wallet|card ?case|card holder|credit card|zip around|checkbook|coin purse|key ?(ring|chain|case)|passport"),
     ("Wristlet", r"wristlet"),
-    ("Belt Bag", r"belt bag|sling|fanny|waist ?pack"),
     ("Backpack", r"backpack|back pack"),
+    ("Belt Bag", r"belt bag|sling|fanny|waist ?pack"),
     ("Travel", r"weekender|gym bag|duffle|duffel|carry ?all|travel|luggage|garment"),
     ("Crossbody", r"crossbody|cross body|camera bag|pouchette|messenger|saddle"),
     ("Satchel", r"satchel|doctor bag|barrel|bowler|speedy"),
