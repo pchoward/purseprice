@@ -64,6 +64,21 @@ class ToOfferTest(unittest.TestCase):
         self.assertEqual(o.brand, "Dooney & Bourke")
 
 
+class StoreTypesTest(unittest.TestCase):
+    def test_store_types_decide_category_and_skip(self):
+        from stores.verabradley import STORE as VB
+
+        bag = product(title="Miller Bag")
+        bag["product_type"] = "Crossbodies"
+        self.assertEqual(shopify.to_offer(VB, bag).category, "Crossbody")
+        glasses = product(title="Sunglasses")
+        glasses["product_type"] = "Eyewear"
+        self.assertIsNone(shopify.to_offer(VB, glasses))
+        unknown = product(title="Florentine Domed Satchel")
+        unknown["product_type"] = "Something New"
+        self.assertEqual(shopify.to_offer(VB, unknown).category, "Satchel")
+
+
 class FetchTest(unittest.TestCase):
     def test_pages_until_short_page_and_respects_robots(self):
         calls = []

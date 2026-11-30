@@ -24,7 +24,13 @@ PursePrice (purseprice.com) lists **new** handbags marked down at the stores tha
 ## Stores (2026-11-30)
 - **Dooney & Bourke** (`www.dooney.com`, Shopify): `/collections/sale`, about 1,400 marked down.
 - **ILoveDooney** (`www.ilovedooney.com`, Shopify, Dooney's outlet; the owner's favourite): whole catalog `/products.json`, since its sale collections change per event. Sells pre-loved bags, shoes and watches too; filtered out.
+- **Vera Bradley** (`verabradley.com`, Shopify): `/collections/clearance`. Its `product_type` labels decide the bag type (`stores/verabradley.py` `TYPES`); eyewear, home, sleepwear, stationery, shoes, jewelry and luggage are skipped.
+
+## Checked and not scraped (2026-11-30)
+- **Bot wall ("Access Denied", Akamai):** Coach, Coach Outlet, Kate Spade, Kate Spade Outlet, Michael Kors, Marc Jacobs, Bloomingdale's, Macy's.
+- **robots.txt disallows Anthropic's crawlers (`ClaudeBot`):** Rebecca Minkoff, Brahmin. Treated as a block.
+- **Open but not Shopify (need their own HTML scrapers, not started):** Tory Burch, Longchamp, Fossil, Furla, Nordstrom Rack, Saks Off 5th.
 
 ## Ideas, not started
-- More stores: Kate Spade, Michael Kors, Tory Burch, Longchamp, Marc Jacobs, Furla, Rebecca Minkoff, Fossil, plus department stores (Nordstrom Rack, Saks Off 5th, Neiman Marcus, Bloomingdale's). Check robots.txt and bot walls first.
+- More stores: the open non-Shopify ones above, and Neiman Marcus. Check robots.txt and bot walls first.
 - Matching the same bag across Dooney and ILoveDooney ("cheapest at").
