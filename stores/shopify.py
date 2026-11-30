@@ -6,7 +6,8 @@ A store is a ``ShopifyStore``: a name, a domain, and the feed path to read
 * The feed is read one page at a time (``limit=250&page=N``), with a pause
   between pages, until a page is empty or short. Pages never use
   ``sort_by`` or filter parameters, which Shopify's robots.txt disallows.
-* robots.txt is read once per run and every feed URL is checked against it.
+* robots.txt is read once per run and every feed URL is checked against
+  the rules for PursePriceBot (``robots.py``).
 * A variant counts as marked down only when ``compare_at_price`` is above
   ``price``. Each product becomes one offer: its cheapest marked-down
   variant, plus the list of colors at that markdown.
@@ -21,8 +22,8 @@ import re
 import time
 import urllib.request
 from dataclasses import dataclass, field
-from urllib import robotparser
 
+import robots
 from categories import classify, licensed_collection, material_of
 from stores.base import Offer
 
@@ -35,10 +36,8 @@ LAST_PAGE_UNDER = PAGE_LIMIT * 4 // 5
 MAX_PAGES = 40
 PAGE_DELAY = 1.5  # seconds between page requests
 TIMEOUT = 30
-USER_AGENT = (
-    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
-    "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-)
+# An honest, identifiable agent; bot.html explains it (owner, 2026-11-30).
+USER_AGENT = robots.USER_AGENT
 
 
 SKIP = "skip"
@@ -79,18 +78,16 @@ def _get(url):
 
 
 def _robots(store, fetch=_get):
-    parser = robotparser.RobotFileParser()
-    parser.parse(fetch(f"https://{store.domain}/robots.txt").splitlines())
-    return parser
+    return robots.Robots(fetch(f"https://{store.domain}/robots.txt"))
 
 
 def fetch_products(store, fetch=_get, sleep=time.sleep):
     """Every product in the store's feed, page by page."""
-    robots = _robots(store, fetch)
+    rules = _robots(store, fetch)
     products = []
     for page in range(1, MAX_PAGES + 1):
         url = store.feed_url(page)
-        if not robots.can_fetch(USER_AGENT, url):
+        if not rules.allowed(robots.path_of(url)):
             raise StoreBlocked(f"robots.txt disallows {url}")
         batch = json.loads(fetch(url)).get("products", [])
         products.extend(batch)
