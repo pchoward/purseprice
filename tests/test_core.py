@@ -79,6 +79,27 @@ class StoreTypesTest(unittest.TestCase):
         self.assertEqual(shopify.to_offer(VB, unknown).category, "Satchel")
 
 
+class BrahminTest(unittest.TestCase):
+    def setUp(self):
+        from stores.brahmin import STORE
+        self.store = STORE
+
+    def make(self, title, ptype, body=""):
+        p = product(title=title, vendor="BRAHMIN", tags=("Collection Name:Melbourne",), body=body)
+        p["product_type"] = ptype
+        return shopify.to_offer(self.store, p)
+
+    def test_types(self):
+        self.assertEqual(self.make("Mona", "TOTE").category, "Tote")
+        self.assertEqual(self.make("Ady Wallet", "ACCESSORIES").category, "Wallet")
+        self.assertEqual(self.make("Snow Owl Hangoff", "ACCESSORIES").category, "Accessory")
+        self.assertIsNone(self.make("Medium Gold Buckle Belt", "BELTS"))
+
+    def test_material_from_description(self):
+        self.assertEqual(self.make("Mona", "TOTE", "<p>Featured in Anchor Alba, a flat croc in navy.</p>").material, "Leather")
+        self.assertEqual(self.make("Mona", "TOTE", "Quilted nylon with leather trim.").material, "Fabric")
+
+
 class FetchTest(unittest.TestCase):
     def test_pages_until_short_page_and_respects_robots(self):
         calls = []

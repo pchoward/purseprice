@@ -34,7 +34,7 @@ _RULES = (
     ("Tote", r"\btote\b|shopper|carryall|bucket"),
     ("Shoulder & Hobo", r"hobo|shoulder|baguette|drawstring|\bsac\b|bag\b.*shoulder"),
     ("Clutch & Evening", r"clutch|evening|pouch|framed purse|minaudi"),
-    ("Accessory", r"replacement strap|strap for|\bstraps?$|bag strap|charm|scarf|umbrella|cosmetic|organizer|insert|gift card|\bhat\b|glove|phone case|airpod|key fob|tassel$"),
+    ("Accessory", r"replacement strap|strap for|\bstraps?$|bag strap|charm|scarf|umbrella|cosmetic|organizer|insert|gift card|\bhat\b|glove|phone case|airpod|key fob|tassel$|hangoff|hang-off"),
     # Dooney models whose names don't say the bag type.
     ("Crossbody", r"letter carrier|bailey bag|izzy bag"),
     ("Satchel", r"\bbarlow\b|\bjanine\b|\bpresley\b|\brussel\b|\bbrenna\b"),
@@ -97,18 +97,28 @@ def classify(title, product_type="", tags=(), description=""):
     return by_straps(description) or "Other"
 
 
-def material_of(title, tags=()):
+_LEATHER = r"leather|pebble|florentine|saffiano|calf|suede|croc|ostrich|patent|lambskin|nappa"
+_FABRIC = r"canvas|nylon|cotton|coated|signature|jacquard|denim|fabric|straw|raffia|quilted|polyester|recycled"
+
+
+def material_of(title, tags=(), description=""):
+    """Leather, Fabric or "": store tags, then the title, then whichever
+    material the description names first ("flat croc" -> Leather)."""
     lowered = {t.strip().lower() for t in tags}
     if "leather" in lowered:
         return "Leather"
     if "fabric" in lowered:
         return "Fabric"
     text = title.lower()
-    if re.search(r"leather|pebble|florentine|saffiano|calf|suede|croco|ostrich|patent", text):
+    if re.search(_LEATHER, text):
         return "Leather"
-    if re.search(r"canvas|nylon|cotton|coated|signature|jacquard|denim|fabric|straw|raffia", text):
+    if re.search(_FABRIC, text):
         return "Fabric"
+    m = re.search(f"({_LEATHER})|({_FABRIC})", (description or "").lower())
+    if m:
+        return "Leather" if m.group(1) else "Fabric"
     return ""
+
 
 
 def licensed_collection(title, tags=()):

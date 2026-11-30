@@ -63,6 +63,9 @@ class ShopifyStore:
     # map are classified from the title.
     types: dict = field(default_factory=dict)
 
+    def scrape(self):
+        return scrape(self)
+
     def feed_url(self, page):
         return f"https://{self.domain}{self.feed_path}?limit={PAGE_LIMIT}&page={page}"
 
@@ -152,14 +155,15 @@ def to_offer(store, product):
     if isinstance(tags, str):
         tags = [t.strip() for t in tags.split(",")]
     brand = store.default_brand if vendor.lower() in store.store_vendors else vendor
+    description = _plain(product.get("body_html"))
     return Offer(
         store=store.name,
         brand=brand or vendor,
         title=title,
         url=store.product_url(product.get("handle", ""), best.get("id")),
         image=_image(product, best),
-        category=store_type or classify(title, product.get("product_type") or "", tags, _plain(product.get("body_html"))),
-        material=material_of(title, tags),
+        category=store_type or classify(title, product.get("product_type") or "", tags, description),
+        material=material_of(title, tags, description),
         collection=licensed_collection(title, tags),
         price=price,
         was=was,
