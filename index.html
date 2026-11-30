@@ -79,6 +79,7 @@ a { color: inherit; }
 .notice { background: var(--warn-soft); color: var(--warn); padding: 10px 14px; border-radius: 8px; margin: 0 0 14px; }
 .toolbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 14px; }
 .toolbar p { margin: 0; color: var(--muted); }
+.controls { display: flex; gap: 12px; flex-wrap: wrap; }
 .sort { display: flex; gap: 8px; align-items: center; color: var(--muted); font-size: 14px; }
 .sort select { padding: 7px 9px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); font: inherit; }
 
@@ -129,6 +130,10 @@ a { color: inherit; }
     
     <div class="toolbar">
       <p id="count" aria-live="polite"></p>
+      <div class="controls">
+      <label class="sort">% off
+        <select id="off"></select>
+      </label>
       <label class="sort">Sort
         <select id="sort">
           <option value="off">Biggest % off</option>
@@ -138,6 +143,7 @@ a { color: inherit; }
           <option value="new">Newest</option>
         </select>
       </label>
+      </div>
     </div>
     <ul class="grid" id="grid"></ul>
     <button class="more" id="more" type="button" hidden>Show more</button>
@@ -153,6 +159,9 @@ a { color: inherit; }
   var DATA = JSON.parse(document.getElementById("data").textContent);
   var OFFERS = DATA.offers;
   var PAGE = 48;
+  // Discount steps shared by the toolbar dropdown and the filter panel.
+  var OFF_STEPS = ["", "10", "20", "30", "40", "50"];
+  var offLabel = function (v) { return v ? v + "%+ off" : "Any"; };
   var shown = PAGE;
   var money = function (n) { return "$" + (Math.round(n * 100) / 100).toFixed(n % 1 ? 2 : 0); };
   var esc = function (s) {
@@ -234,8 +243,8 @@ a { color: inherit; }
       '<input type="number" id="min" inputmode="numeric" min="0" placeholder="Min $" value="' + esc(state.min) + '" aria-label="Minimum price">' +
       '<span>–</span><input type="number" id="max" inputmode="numeric" min="0" placeholder="Max $" value="' + esc(state.max) + '" aria-label="Maximum price"></div></div>';
     html += '<div class="fgroup"><h2>Discount</h2><div class="chips">';
-    ["", "30", "40", "50", "60"].forEach(function (v) {
-      html += '<button type="button" class="chip" data-off="' + v + '" aria-pressed="' + (state.off === v) + '">' + (v ? v + "%+ off" : "Any") + "</button>";
+    OFF_STEPS.forEach(function (v) {
+      html += '<button type="button" class="chip" data-off="' + v + '" aria-pressed="' + (state.off === v) + '">' + offLabel(v) + "</button>";
     });
     html += "</div></div>";
     html += '<div class="fgroup"><h2>Show</h2><div class="chips">';
@@ -278,6 +287,16 @@ a { color: inherit; }
     if (e.target.id === "teams") state.teams = e.target.checked ? "hide" : "";
     update(true);
   });
+  var offEl = document.getElementById("off");
+  function renderOff() {
+    // An older link may carry a step no longer offered (?off=60): keep it selectable.
+    var steps = OFF_STEPS.indexOf(state.off) >= 0 ? OFF_STEPS : OFF_STEPS.concat([state.off]);
+    offEl.innerHTML = steps.map(function (v) {
+      return '<option value="' + esc(v) + '">' + offLabel(v) + "</option>";
+    }).join("");
+    offEl.value = state.off;
+  }
+  offEl.addEventListener("change", function () { state.off = offEl.value; update(true); });
   var sortEl = document.getElementById("sort");
   sortEl.value = SORTS[state.sort] ? state.sort : "off";
   sortEl.addEventListener("change", function () { state.sort = sortEl.value; update(true); });
@@ -326,6 +345,7 @@ a { color: inherit; }
     grid.innerHTML = current.length ? current.slice(0, shown).map(card).join("") : '<li class="empty">No bags match these filters.</li>';
     more.hidden = current.length <= shown;
     renderPanel();
+    renderOff();
     writeState();
   }
   more.addEventListener("click", function () { shown += PAGE; update(false); });
