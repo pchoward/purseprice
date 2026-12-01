@@ -1,0 +1,26 @@
+/* Shared styles for PursePrice's info pages (about, privacy, disclosure). */
+:root {
+  --bg: #faf7f4; --surface: #ffffff; --ink: #241c1f; --muted: #6e6266; --line: #e8e0dc; --accent: #7a2e4d;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #17131a; --surface: #211b24; --ink: #f2ecef; --muted: #b3a7ad; --line: #362d39; --accent: #e39bbb; color-scheme: dark; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+header { background: var(--surface); border-bottom: 1px solid var(--line); }
+.wrap { max-width: 720px; margin: 0 auto; padding: 0 16px; }
+header .wrap { padding-top: 16px; padding-bottom: 14px; }
+.brand { font-family: Georgia, "Times New Roman", serif; font-size: 26px; font-weight: 700; text-decoration: none; color: var(--ink); }
+.brand span { color: var(--accent); }
+main { padding-top: 24px; padding-bottom: 40px; }
+h1 { font-family: Georgia, "Times New Roman", serif; font-size: 30px; line-height: 1.2; margin: 0 0 6px; }
+h2 { font-size: 18px; margin: 28px 0 6px; }
+.updated { color: var(--muted); font-size: 14px; margin: 0 0 20px; }
+a { color: var(--accent); }
+li { margin: 4px 0; }
+code { font-size: 14px; }
+pre { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; overflow-x: auto; }
+footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+footer .wrap { padding-top: 14px; padding-bottom: 28px; }
+footer nav a { margin-right: 14px; display: inline-block; }
