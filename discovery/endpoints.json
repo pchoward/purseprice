@@ -1,0 +1,69 @@
+{
+  "_about": "Endpoints for the feasibility probe (python -m discovery.endpoints). Owner's list, 2026-11-30.",
+  "endpoints": [
+    {
+      "store": "Coach (sale)",
+      "url": "https://www.coach.com/shop/sale/womens-sale/bags"
+    },
+    {
+      "store": "Coach Outlet (clearance)",
+      "url": "https://www.coach.com/shop/outlet/clearance/view-all"
+    },
+    {
+      "store": "Coach Outlet (bags)",
+      "url": "https://www.coach.com/shop/outlet/bags/view-all"
+    },
+    {
+      "store": "Kate Spade (sale)",
+      "url": "https://www.katespade.com/shop/sale/view-all"
+    },
+    {
+      "store": "Michael Kors (sale handbags)",
+      "url": "https://www.michaelkors.com/sale/handbags/"
+    },
+    {
+      "store": "Nordstrom Rack (clearance handbags)",
+      "url": "https://www.nordstromrack.com/clearance/women/handbags"
+    },
+    {
+      "store": "Nordstrom (sale handbags)",
+      "url": "https://www.nordstrom.com/browse/sale/women/handbags"
+    },
+    {
+      "store": "Dillard's (sale handbags)",
+      "url": "https://www.dillards.com/c/sale-clearance/handbags"
+    },
+    {
+      "store": "6pm (handbags on sale)",
+      "url": "https://www.6pm.com/bags/handbags/on-sale/COjWARCS1wHgAQHiAgMBAhw.zso"
+    },
+    {
+      "store": "Belk (Michael Kors clearance)",
+      "url": "https://www.belk.com/shop-by-brand/michael-kors/michael-michael-kors/handbags-purses/?pmid=BelkClearancePricing"
+    },
+    {
+      "store": "Dooney & Bourke (live)",
+      "url": "https://www.dooney.com/collections/sale"
+    },
+    {
+      "store": "ILoveDooney (live)",
+      "url": "https://www.ilovedooney.com/collections/clearance"
+    },
+    {
+      "store": "Vera Bradley (live)",
+      "url": "https://verabradley.com/collections/clearance"
+    },
+    {
+      "store": "Brahmin (live)",
+      "url": "https://brahmin.com/collections/last-chance"
+    },
+    {
+      "store": "Tory Burch (live)",
+      "url": "https://www.toryburch.com/en-us/sale/handbags/"
+    },
+    {
+      "store": "Longchamp (built, not live)",
+      "url": "https://www.longchamp.com/us/en/sale/sales-us/women/sales_002_us/bags/sales_002xsa_us/"
+    }
+  ]
+}
