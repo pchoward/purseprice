@@ -1,0 +1,1208 @@
+{
+ "generated_at": "2026-12-04 09:04",
+ "probed_from": "GitHub Actions",
+ "user_agent": "PursePriceBot/1.0 (+https://purseprice.com/bot.html)",
+ "retailers": [
+  {
+   "name": "Dooney & Bourke",
+   "domain": "www.dooney.com",
+   "scraping": true,
+   "terms": "not reviewed",
+   "affiliate": "not checked",
+   "checked": [
+    {
+     "kind": "home page",
+     "url": "https://www.dooney.com/",
+     "status": 200
+    },
+    {
+     "kind": "Shopify products feed",
+     "url": "https://www.dooney.com/products.json?limit=1",
+     "status": 200
+    },
+    {
+     "kind": "Shopify collections",
+     "url": "https://www.dooney.com/collections.json?limit=250",
+     "status": 200
+    },
+    {
+     "kind": "listing page",
+     "url": "https://www.dooney.com/collections/sale",
+     "status": 200,
+     "jsonld_products": 0,
+     "jsonld_priced": 0
+    },
+    {
+     "kind": "sitemap",
+     "url": "https://www.dooney.com/sitemap.xml",
+     "status": 200
+    },
+    {
+     "kind": "product sitemap",
+     "url": "https://www.dooney.com/sitemap_products_1.xml?from=10037080031531&amp;to=10037152350507",
+     "status": 200
+    },
+    {
+     "kind": "product page",
+     "url": "https://www.dooney.com/products/nylon-juliette-bag-in1646",
+     "status": 200,
+     "jsonld_products": 6,
+     "jsonld_priced": 6
+    }
+   ],
+   "protection": "",
+   "platform": "Shopify",
+   "robots_status": 200,
+   "ai_crawler_rules": {
+    "GPTBot": "partial",
+    "Google-Extended": "partial",
+    "PerplexityBot": "partial",
+    "OAI-SearchBot": "partial",
+    "ClaudeBot": "partial"
+   },
+   "sitemaps_listed": [],
+   "shopify_feed": true,
+   "sale_collections": [
+    [
+     "now-on-sale",
+     2733
+    ],
+    [
+     "cyber-monday-sale",
+     1684
+    ],
+    [
+     "black-friday-sale",
+     1664
+    ],
+    [
+     "fall-sale",
+     1617
+    ],
+    [
+     "labor-day-sale",
+     1540
+    ],
+    [
+     "last-chance-styles",
+     1386
+    ],
+    [
+     "mothers-day-sale",
+     1380
+    ],
+    [
+     "black-friday-daily-deals",
+     20
+    ]
+   ],
+   "sitemap_children": 9,
+   "sitemap_product_urls": 1000,
+   "verdict": "scraping",
+   "reason": "Listed on the site. robots.txt also has rules for AI crawlers, which don't apply to PursePriceBot."
+  },
+  {
+   "name": "ILoveDooney",
+   "domain": "www.ilovedooney.com",
+   "scraping": true,
+   "terms": "not reviewed",
+   "affiliate": "not checked",
+   "checked": [
+    {
+     "kind": "home page",
+     "url": "https://www.ilovedooney.com/",
+     "status": 200
+    },
+    {
+     "kind": "Shopify products feed",
+     "url": "https://www.ilovedooney.com/products.json?limit=1",
+     "status": 200
+    },
+    {
+     "kind": "Shopify collections",
+     "url": "https://www.ilovedooney.com/collections.json?limit=250",
+     "status": 200
+    },
+    {
+     "kind": "listing page",
+     "url": "https://www.ilovedooney.com/collections/clearance",
+     "status": 200,
+     "jsonld_products": 0,
+     "jsonld_priced": 0
+    },
+    {
+     "kind": "sitemap",
+     "url": "https://www.ilovedooney.com/sitemap.xml",
+     "status": 200
+    },
+    {
+     "kind": "product sitemap",
+     "url": "https://www.ilovedooney.com/sitemap_products_1.xml?from=9905857200419&amp;to=9906147098915",
+     "status": 200
+    },
+    {
+     "kind": "product page",
+     "url": "https://www.ilovedooney.com/products/monogram-large-sac-bmono1967",
+     "status": 200,
+     "jsonld_products": 1,
+     "jsonld_priced": 0
+    }
+   ],
+   "protection": "",
+   "platform": "Shopify",
+   "robots_status": 200,
+   "ai_crawler_rules": {
+    "GPTBot": "partial",
+    "Google-Extended": "partial",
+    "PerplexityBot": "partial",
+    "OAI-SearchBot": "partial",
+    "ClaudeBot": "partial"
+   },
+   "sitemaps_listed": [],
+   "shopify_feed": true,
+   "sale_collections": [
+    [
+     "memorial-day-sale",
+     1414
+    ],
+    [
+     "customer-picks-sale",
+     1092
+    ],
+    [
+     "holiday-sale",
+     992
+    ],
+    [
+     "cyber-monday-sale",
+     982
+    ],
+    [
+     "autumn-sale",
+     955
+    ],
+    [
+     "labor-day-sale",
+     795
+    ],
+    [
+     "red-white-blue-sale",
+     740
+    ],
+    [
+     "hot-deals",
+     249
+    ]
+   ],
+   "sitemap_children": 10,
+   "sitemap_product_urls": 1001,
+   "verdict": "scraping",
+   "reason": "Listed on the site. robots.txt also has rules for AI crawlers, which don't apply to PursePriceBot."
+  },
+  {
+   "name": "Vera Bradley",
+   "domain": "verabradley.com",
+   "scraping": true,
+   "terms": "not reviewed",
+   "affiliate": "not checked",
+   "checked": [
+    {
+     "kind": "home page",
+     "url": "https://verabradley.com/",
+     "status": 200
+    },
+    {
+     "kind": "Shopify products feed",
+     "url": "https://verabradley.com/products.json?limit=1",
+     "status": 200
+    },
+    {
+     "kind": "Shopify collections",
+     "url": "https://verabradley.com/collections.json?limit=250",
+     "status": 200
+    },
+    {
+     "kind": "listing page",
+     "url": "https://verabradley.com/collections/clearance",
+     "status": 200,
+     "jsonld_products": 33,
+     "jsonld_priced": 33
+    },
+    {
+     "kind": "sitemap",
+     "url": "https://verabradley.com/sitemap.xml",
+     "status": 200
+    },
+    {
+     "kind": "product sitemap",
+     "url": "https://verabradley.com/sitemap_products_1.xml?from=5300671119404&amp;to=8220082405420",
+     "status": 200
+    },
+    {
+     "kind": "product page",
+     "url": "https://verabradley.com/products/e-gift-card-1005192",
+     "status": 200,
+     "jsonld_products": 6,
+     "jsonld_priced": 6
+    }
+   ],
+   "protection": "",
+   "platform": "Shopify",
+   "robots_status": 200,
+   "ai_crawler_rules": {},
+   "sitemaps_listed": [
+    "https://verabradley.com/sitemap.xml"
+   ],
+   "shopify_feed": true,
+   "sale_collections": [
+    [
+     "clearance",
+     4429
+    ],
+    [
+     "exclusive-birthday-offer",
+     2160
+    ],
+    [
+     "half-birthday-offer",
+     2160
+    ],
+    [
+     "new-to-clearance",
+     156
+    ],
+    [
+     "holiday-deals",
+     147
+    ],
+    [
+     "deals-of-the-season",
+     1
+    ]
+   ],
+   "sitemap_children": 7,
+   "sitemap_product_urls": 995,
+   "verdict": "scraping",
+   "reason": "Listed on the site."
+  },
+  {
+   "name": "Rebecca Minkoff",
+   "domain": "www.rebeccaminkoff.com",
+   "scraping": false,
+   "terms": "not reviewed",
+   "affiliate": "not checked",
+   "checked": [
+    {
+     "kind": "home page",
+     "url": "https://www.rebeccaminkoff.com/",
+     "status": 403,
+     "note": "bot protection (Cloudflare challenge)"
+    },
+    {
+     "kind": "Shopify products feed",
+     "url": "https://www.rebeccaminkoff.com/products.json?limit=1",
+     "status": 403,
+     "note": "bot protection (Cloudflare challenge)"
+    },
+    {
+     "kind": "listing page",
+     "url": "https://www.rebeccaminkoff.com/collections/sale",
+     "status": 403,
+     "note": "bot protection (Cloudflare challenge)"
+    },
+    {
+     "kind": "sitemap",
+     "url": "https://www.rebeccaminkoff.com/sitemap.xml",
+     "status": 403,
+     "note": "bot protection (Cloudflare challenge)"
+    }
+   ],
+   "protection": "Cloudflare challenge",
+   "platform": "",
+   "robots_status": 200,
+   "ai_crawler_rules": {
+    "Amazonbot": "blocks everything",
+    "Applebot-Extended": "blocks everything",
+    "Bytespider": "blocks everything",
+    "CCBot": "blocks everything",
+    "ClaudeBot": "blocks everything",
+    "Diffbot": "blocks everything",
+    "Google-Extended": "blocks everything",
+    "GPTBot": "blocks everything",
+    "omgili": "blocks everything",
+    "anthropic-ai": "blocks everything",
+    "Claude-Web": "blocks everything",
+    "cohere-ai": "blocks everything",
+    "meta-externalagent": "blocks everything"
+   },
+   "sitemaps_listed": [],
+   "shopify_feed": false,
+   "verdict": "excluded",
+   "reason": "Active bot protection (Cloudflare challenge) refuses automated requests from GitHub Actions; not worked around. An affiliate or partner feed may be the route. robots.txt also has rules for AI crawlers, which don't apply to PursePriceBot."
+  },
+  {
+   "name": "Brahmin",
+   "domain": "brahmin.com",
+   "scraping": true,
+   "terms": "not reviewed",
+   "affiliate": "not checked",
+   "checked": [
+    {
+     "kind": "home page",
+     "url": "https://brahmin.com/",
+     "status": 200
+    },
+    {
+     "kind": "Shopify products feed",
+     "url": "https://brahmin.com/products.json?limit=1",
+     "status": 200
+    },
+    {
+     "kind": "Shopify collections",
+     "url": "https://brahmin.com/collections.json?limit=250",
+     "status": 200
+    },
+    {
+     "kind": "listing page",
+     "url": "https://brahmin.com/collections/sale",
+     "status": 404
+    },
+    {
+     "kind": "sitemap",
+     "url": "https://brahmin.com/sitemap.xml",
+     "status": 200
+    },
+    {
+     "kind": "product sitemap",
+     "url": "https://brahmin.com/sitemap_products_1.xml?from=8589282803949&amp;to=10228991656173",
+     "status": 200
+    },
+    {
+     "kind": "product page",
+     "url": "https://brahmin.com/products/duxbury-weekender-pecan-melbourne-v5315100004",
+     "status": 200,
+     "jsonld_products": 1,
+     "jsonld_priced": 1
+    }
+   ],
+   "protection": "",
+   "platform": "Shopify",
+   "robots_status": 200,
+   "ai_crawler_rules": {
+    "GPTBot": "blocks everything",
+    "ClaudeBot": "blocks everything"
+   },
+   "sitemaps_listed": [
+    "https://brahmin.com/sitemap.xml"
+   ],
+   "shopify_feed": true,
+   "sale_collections": [
+    [
+     "last-chance",
+     124
+    ]
+   ],
+   "sitemap_children": 7,
+   "sitemap_product_urls": 667,
+   "verdict": "scraping",
+   "reason": "Listed on the site. robots.txt also has rules for AI crawlers, which don't apply to PursePriceBot."
+  },
+  {
+   "name": "Coach",
+   "domain": "www.coach.com",
+   "scraping": false,
+   "terms": "not reviewed",
+   "affiliate": "Coach is believed to have an affiliate program with a product feed (not verified); joining needs owner approval",
+   "checked": [
+    {
+     "kind": "home page",
+     "url": "https://www.coach.com/",
+     "status": 403,
+     "note": "bot protection (Akamai)"
+    },
+    {
+     "kind": "Shopify products feed",
+     "url": "https://www.coach.com/products.json?limit=1",
+     "status": 403,
+     "note": "bot protection (Akamai)"
+    },
+    {
+     "kind": "listing page",
+     "url": "https://www.coach.com/shop/women/sale",
+     "status": 403,
+     "note": "bot protection (Akamai)"
+    },
+    {
+     "kind": "sitemap",
+     "url": "https://www.coach.com/sitemap_index.xml",
+     "status": 200
+    },
+    {
+     "kind": "product sitemap",
+     "url": "https://www.coach.com/sitemap_0-product.xml",
+     "status": 200
+    },
+    {
+     "kind": "product page",
+     "url": "https://www.coach.com/products/coach-leather-cleaner/223.html",
+     "status": 403,
+     "note": "bot protection (Akamai)"
+    }
+   ],
+   "protection": "Akamai",
+   "platform": "",
+   "robots_status": 200,
+   "ai_crawler_rules": {
+    "ChatGPT-User": "partial",
+    "GPTBot": "partial",
+    "PerplexityBot": "partial",
+    "Claude-User": "partial",
+    "ClaudeBot": "partial",
+    "OAI-SearchBot": "partial",
+    "Google-Extended": "partial"
+   },
+   "sitemaps_listed": [
+    "https://www.coach.com/sitemap_index.xml",
+    "https://www.coach.com/stores/sitemap.xml",
+    "https://www.coach.com/sitemap-hreflang-sitemap-coach-www.coach.com.xml"
+   ],
+   "shopify_feed": false,
+   "sitemap_children": 6,
+   "sitemap_product_urls": 2981,
+   "verdict": "excluded",
+   "reason": "Active bot protection (Akamai) refuses automated requests from GitHub Actions; not worked around. An affiliate or partner feed may be the route. robots.txt also has rules for AI crawlers, which don't apply to PursePriceBot."
+  },
+  {
+   "name": "Coach Outlet",
+   "domain": "www.coachoutlet.com",
+   "scraping": false,
+   "terms": "not reviewed",
+   "affiliate": "not checked",
+   "checked": [
+    {
+     "kind": "home page",
+     "url": "https://www.coachoutlet.com/",
+     "status": 403,
+     "note": "bot protection (Akamai)"
+    },
+    {
+     "kind": "Shopify products feed",
+     "url": "https://www.coachoutlet.com/products.json?limit=1",
+     "status": 403,
+     "note": "bot protection (Akamai)"
+    },
+    {
+     "kind": "listing page",
+     "url": "https://www.coachoutlet.com/",
+     "status": 403,
+     "note": "bot protection (Akamai)"
+    },
+    {
+     "kind": "sitemap",
+     "url": "https://www.coach.com/sitemap_index.xml",
+     "status": 200
+    },
+    {
+     "kind": "product sitemap",
+     "url": "https://www.coach.com/sitemap_0-product.xml",
+     "status": 200
+    },
+    {
+     "kind": "product page",
+     "url": "https://www.coach.com/products/coach-leather-cleaner/223.html",
+     "status": 403,
+     "note": "bot protection (Akamai)"
+    }
+   ],
+   "protection": "Akamai",
+   "platform": "",
+   "robots_status": 200,
+   "ai_crawler_rules": {
+    "ChatGPT-User": "partial",
+    "GPTBot": "partial",
+    "PerplexityBot": "partial",
+    "Claude-User": "partial",
+    "ClaudeBot": "partial",
+    "OAI-SearchBot": "partial",
+    "Google-Extended": "partial"
+   },
+   "sitemaps_listed": [
+    "https://www.coach.com/sitemap_index.xml",
+    "https://www.coach.com/stores/sitemap.xml",
+    "https://www.coach.com/sitemap-hreflang-sitemap-coach-www.coach.com.xml"
+   ],
+   "shopify_feed": false,
+   "sitemap_children": 6,
+   "sitemap_product_urls": 2981,
+   "verdict": "excluded",
+   "reason": "Active bot protection (Akamai) refuses automated requests from GitHub Actions; not worked around. An affiliate or partner feed may be the route. robots.txt also has rules for AI crawlers, which don't apply to PursePriceBot."
+  },
+  {
+   "name": "Kate Spade",
+   "domain": "www.katespade.com",
+   "scraping": false,
+   "terms": "not reviewed",
+   "affiliate": "Kate Spade is believed to have an affiliate program with a product feed (not verified); joining needs owner approval",
+   "checked": [
+    {
+     "kind": "home page",
+     "url": "https://www.katespade.com/",
+     "status": 403,
+     "note": "bot protection (Akamai)"
+    },
+    {
+     "kind": "Shopify products feed",
+     "url": "https://www.katespade.com/products.json?limit=1",
+     "status": 403,
+     "note": "bot protection (Akamai)"
+    },
+    {
+     "kind": "listing page",
+     "url": "https://www.katespade.com/shop/sale/view-all",
+     "status": 403,
+     "note": "bot protection (Akamai)"
+    },
+    {
+     "kind": "sitemap",
+     "url": "https://www.katespade.com/sitemap_index.xml",
+     "status": 200
+    },
+    {
+     "kind": "product sitemap",
+     "url": "https://www.katespade.com/sitemap_0-product.xml",
+     "status": 200
+    },
+    {
+     "kind": "product page",
+     "url": "https://www.katespade.com/products/on-a-roll-zip-cardholder/K4568.html",
+     "status": 403,
+     "note": "bot protection (Akamai)"
+    }
+   ],
+   "protection": "Akamai",
+   "platform": "",
+   "robots_status": 200,
+   "ai_crawler_rules": {
+    "ChatGPT-User": "partial",
+    "GPTBot": "partial",
+    "PerplexityBot": "partial",
+    "Claude-User": "partial",
+    "ClaudeBot": "partial",
+    "OAI-SearchBot": "partial",
+    "Google-Extended": "partial"
+   },
+   "sitemaps_listed": [
+    "https://www.katespade.com/sitemap_index.xml",
+    "https://www.katespade.com/stores/sitemap.xml"
+   ],
+   "shopify_feed": false,
+   "sitemap_children": 6,
+   "sitemap_product_urls": 1266,
+   "verdict": "excluded",
+   "reason": "Active bot protection (Akamai) refuses automated requests from GitHub Actions; not worked around. An affiliate or partner feed may be the route. robots.txt also has rules for AI crawlers, which don't apply to PursePriceBot."
+  },
+  {
+   "name": "Kate Spade Outlet",
+   "domain": "www.katespadeoutlet.com",
+   "scraping": false,
+   "terms": "not reviewed",
+   "affiliate": "not checked",
+   "checked": [
+    {
+     "kind": "home page",
+     "url": "https://www.katespadeoutlet.com/",
+     "status": 403,
+     "note": "bot protection (Akamai)"
+    },
+    {
+     "kind": "Shopify products feed",
+     "url": "https://www.katespadeoutlet.com/products.json?limit=1",
+     "status": 403,
+     "note": "bot protection (Akamai)"
+    },
+    {
+     "kind": "listing page",
+     "url": "https://www.katespadeoutlet.com/shop/handbags/view-all",
+     "status": 403,
+     "note": "bot protection (Akamai)"
+    },
+    {
+     "kind": "sitemap",
+     "url": "https://www.katespadeoutlet.com/sitemap_index.xml",
+     "status": 200
+    },
+    {
+     "kind": "product sitemap",
+     "url": "https://www.katespadeoutlet.com/sitemap_0-product.xml",
+     "status": 200
+    },
+    {
+     "kind": "product page",
+     "url": "https://www.katespadeoutlet.com/products/pava-readers/PAVA.html",
+     "status": 403,
+     "note": "bot protection (Akamai)"
+    }
+   ],
+   "protection": "Akamai",
+   "platform": "",
+   "robots_status": 200,
+   "ai_crawler_rules": {
+    "ChatGPT-User": "partial",
+    "GPTBot": "partial",
+    "Claude-User": "partial",
+    "ClaudeBot": "partial",
+    "OAI-SearchBot": "partial",
+    "Google-Extended": "partial"
+   },
+   "sitemaps_listed": [
+    "https://www.katespadeoutlet.com/sitemap_index.xml",
+    "https://www.katespadeoutlet.com/stores/sitemap.xml"
+   ],
+   "shopify_feed": false,
+   "sitemap_children": 6,
+   "sitemap_product_urls": 1685,
+   "verdict": "excluded",
+   "reason": "Active bot protection (Akamai) refuses automated requests from GitHub Actions; not worked around. An affiliate or partner feed may be the route. robots.txt also has rules for AI crawlers, which don't apply to PursePriceBot."
+  },
+  {
+   "name": "Michael Kors",
+   "domain": "www.michaelkors.com",
+   "scraping": false,
+   "terms": "not reviewed",
+   "affiliate": "Michael Kors is believed to have an affiliate program with a product feed (not verified); joining needs owner approval",
+   "checked": [
+    {
+     "kind": "home page",
+     "url": "https://www.michaelkors.com/",
+     "status": 200
+    },
+    {
+     "kind": "Shopify products feed",
+     "url": "https://www.michaelkors.com/products.json?limit=1",
+     "status": 404
+    },
+    {
+     "kind": "listing page",
+     "url": "https://www.michaelkors.com/",
+     "status": 200,
+     "jsonld_products": 0,
+     "jsonld_priced": 0
+    },
+    {
+     "kind": "sitemap",
+     "url": "https://www.michaelkors.com/sitemap_index.xml",
+     "status": 200
+    },
+    {
+     "kind": "product sitemap",
+     "url": "https://www.michaelkors.com/sitemap_0-product.xml",
+     "status": 200
+    },
+    {
+     "kind": "product page",
+     "url": "https://www.michaelkors.com/us/es/eau-de-parfum-para-hombre--1.7-oz./450308.html",
+     "status": 200,
+     "jsonld_products": 1,
+     "jsonld_priced": 1
+    }
+   ],
+   "protection": "",
+   "platform": "",
+   "robots_status": 200,
+   "ai_crawler_rules": {},
+   "sitemaps_listed": [
+    "https://www.michaelkors.com/sitemap_index.xml",
+    "https://www.michaelkors.com/ca/en/sitemap_index.xml",
+    "https://www.michaelkors.com/ca/fr/sitemap_index.xml",
+    "https://www.michaelkors.com/us/es/sitemap_index.xml"
+   ],
+   "shopify_feed": false,
+   "sitemap_children": 5,
+   "sitemap_product_urls": 1530,
+   "verdict": "candidate",
+   "reason": "Pages allowed for PursePriceBot carry JSON-LD prices; needs its own page scraper."
+  },
+  {
+   "name": "Tory Burch",
+   "domain": "www.toryburch.com",
+   "scraping": true,
+   "terms": "not reviewed",
+   "affiliate": "not checked",
+   "checked": [
+    {
+     "kind": "home page",
+     "url": "https://www.toryburch.com/",
+     "status": 200
+    },
+    {
+     "kind": "Shopify products feed",
+     "url": "https://www.toryburch.com/products.json?limit=1",
+     "status": 404
+    },
+    {
+     "kind": "listing page",
+     "url": "https://www.toryburch.com/en-us/sale/handbags/",
+     "status": 200,
+     "jsonld_products": 48,
+     "jsonld_priced": 48
+    },
+    {
+     "kind": "sitemap",
+     "url": "https://www.toryburch.com/sitemap_index.xml",
+     "status": 200
+    },
+    {
+     "kind": "product sitemap",
+     "url": "https://www.toryburch.com/en-us/sitemap-product.xml",
+     "status": 200
+    },
+    {
+     "kind": "product page",
+     "url": "https://www.toryburch.com/en-us/home/tabletop-drinkware/spring-meadow-champagne-flute-set-of-2/11147304.html",
+     "status": 200,
+     "jsonld_products": 2,
+     "jsonld_priced": 2
+    }
+   ],
+   "protection": "",
+   "platform": "",
+   "robots_status": 200,
+   "ai_crawler_rules": {},
+   "sitemaps_listed": [
+    "https://www.toryburch.com/sitemap_index.xml"
+   ],
+   "shopify_feed": false,
+   "sitemap_children": 46,
+   "sitemap_product_urls": 4124,
+   "verdict": "scraping",
+   "reason": "Listed on the site."
+  },
+  {
+   "name": "Longchamp",
+   "domain": "www.longchamp.com",
+   "scraping": false,
+   "terms": "not reviewed",
+   "affiliate": "not checked",
+   "checked": [
+    {
+     "kind": "home page",
+     "url": "https://www.longchamp.com/",
+     "status": 200
+    },
+    {
+     "kind": "Shopify products feed",
+     "url": "https://www.longchamp.com/products.json?limit=1",
+     "status": 404
+    },
+    {
+     "kind": "listing page",
+     "url": "https://www.longchamp.com/us/en/",
+     "status": 200,
+     "jsonld_products": 0,
+     "jsonld_priced": 0
+    },
+    {
+     "kind": "sitemap",
+     "url": "https://www.longchamp.com/at/de/sitemap-stmp_de_AT_index.xml",
+     "status": 200
+    },
+    {
+     "kind": "product sitemap",
+     "url": "https://www.longchamp.com/on/demandware.static/-/Library-Sites-sitemaps/default/dw1b46ffac/AT/sitemap_de_AT_product_0.xml",
+     "status": 200
+    },
+    {
+     "kind": "product page",
+     "url": "https://www.longchamp.com/at/de/products/pochette-34205461IT.html",
+     "status": 200,
+     "jsonld_products": 0,
+     "jsonld_priced": 0
+    }
+   ],
+   "protection": "",
+   "platform": "",
+   "robots_status": 200,
+   "ai_crawler_rules": {
+    "Google-Extended": "partial",
+    "GPTBot": "partial",
+    "ChatGPT-User": "partial",
+    "OpenAI": "partial",
+    "OAI-SearchBot": "partial",
+    "ClaudeBot": "partial",
+    "Claude-Web": "partial",
+    "Claude-SearchBot": "partial",
+    "AnthropicAI": "partial",
+    "anthropic-ai": "partial",
+    "PerplexityBot": "partial",
+    "Applebot-Extended": "partial"
+   },
+   "sitemaps_listed": [
+    "https://www.longchamp.com/at/de/sitemap-stmp_de_AT_index.xml",
+    "https://www.longchamp.com/be/nl/sitemap-stmp_nl_BE_index.xml",
+    "https://www.longchamp.com/be/fr/sitemap-stmp_fr_BE_index.xml",
+    "https://www.longchamp.com/bg/en/sitemap-stmp_en_BG_index.xml",
+    "https://www.longchamp.com/hr/en/sitemap-stmp_en_HR_index.xml",
+    "https://www.longchamp.com/cz/en/sitemap-stmp_en_CZ_index.xml",
+    "https://www.longchamp.com/dk/en/sitemap-stmp_en_DK_index.xml",
+    "https://www.longchamp.com/de/de/sitemap-stmp_de_DE_index.xml",
+    "https://www.longchamp.com/es/es/sitemap-stmp_es_ES_index.xml",
+    "https://www.longchamp.com/ee/en/sitemap-stmp_en_EE_index.xml"
+   ],
+   "shopify_feed": false,
+   "sitemap_children": 13,
+   "sitemap_product_urls": 1000,
+   "verdict": "needs review",
+   "reason": "Reachable, but no feed or JSON-LD prices found on the pages tried; needs a look by hand. robots.txt also has rules for AI crawlers, which don't apply to PursePriceBot."
+  },
+  {
+   "name": "Marc Jacobs",
+   "domain": "www.marcjacobs.com",
+   "scraping": false,
+   "terms": "not reviewed",
+   "affiliate": "not checked",
+   "checked": [
+    {
+     "kind": "home page",
+     "url": "https://www.marcjacobs.com/",
+     "result": "not requested: robots.txt disallows it for PursePriceBot"
+    },
+    {
+     "kind": "Shopify products feed",
+     "url": "https://www.marcjacobs.com/products.json?limit=1",
+     "result": "not requested: robots.txt disallows it for PursePriceBot"
+    },
+    {
+     "kind": "listing page",
+     "url": "https://www.marcjacobs.com/",
+     "result": "not requested: robots.txt disallows it for PursePriceBot"
+    },
+    {
+     "kind": "sitemap",
+     "url": "https://www.marcjacobs.com/sitemap_index.xml",
+     "result": "not requested: robots.txt disallows it for PursePriceBot"
+    }
+   ],
+   "protection": "",
+   "platform": "",
+   "robots_status": 200,
+   "ai_crawler_rules": {},
+   "sitemaps_listed": [
+    "https://www.marcjacobs.com/sitemap_index.xml"
+   ],
+   "robots_blocks": [
+    "/",
+    "/products.json?limit=1",
+    "/",
+    "/sitemap_index.xml"
+   ],
+   "shopify_feed": false,
+   "verdict": "excluded",
+   "reason": "robots.txt disallows the needed paths for all crawlers: /, /products.json?limit=1, /."
+  },
+  {
+   "name": "Furla",
+   "domain": "www.furla.com",
+   "scraping": false,
+   "terms": "not reviewed",
+   "affiliate": "not checked",
+   "checked": [
+    {
+     "kind": "home page",
+     "url": "https://www.furla.com/",
+     "status": 403,
+     "note": "bot protection (Akamai)"
+    },
+    {
+     "kind": "Shopify products feed",
+     "url": "https://www.furla.com/products.json?limit=1",
+     "status": 403,
+     "note": "bot protection (Akamai)"
+    },
+    {
+     "kind": "listing page",
+     "url": "https://www.furla.com/us/en/eshop/sale/",
+     "status": 403,
+     "note": "bot protection (Akamai)"
+    },
+    {
+     "kind": "sitemap",
+     "url": "https://www.furla.com/sitemap.xml",
+     "status": 403,
+     "note": "bot protection (Akamai)"
+    }
+   ],
+   "protection": "Akamai",
+   "platform": "",
+   "robots_status": 403,
+   "ai_crawler_rules": {},
+   "sitemaps_listed": [],
+   "shopify_feed": false,
+   "verdict": "excluded",
+   "reason": "Active bot protection (Akamai) refuses automated requests from GitHub Actions; not worked around. An affiliate or partner feed may be the route."
+  },
+  {
+   "name": "Fossil",
+   "domain": "www.fossil.com",
+   "scraping": false,
+   "terms": "not reviewed",
+   "affiliate": "not checked",
+   "checked": [
+    {
+     "kind": "home page",
+     "url": "https://www.fossil.com/",
+     "status": 403,
+     "note": "bot protection (Cloudflare challenge)"
+    },
+    {
+     "kind": "Shopify products feed",
+     "url": "https://www.fossil.com/products.json?limit=1",
+     "status": 403,
+     "note": "bot protection (Cloudflare challenge)"
+    },
+    {
+     "kind": "listing page",
+     "url": "https://www.fossil.com/en-us/sale/",
+     "status": 403,
+     "note": "bot protection (Cloudflare challenge)"
+    },
+    {
+     "kind": "sitemap",
+     "url": "https://www.fossil.com/en-us/sitemap_index.xml",
+     "status": 403,
+     "note": "bot protection (Cloudflare challenge)"
+    }
+   ],
+   "protection": "Cloudflare challenge",
+   "platform": "",
+   "robots_status": 200,
+   "ai_crawler_rules": {},
+   "sitemaps_listed": [
+    "https://www.fossil.com/en-us/sitemap_index.xml",
+    "https://www.fossil.com/en-ca/sitemap_index.xml",
+    "https://www.fossil.com/fr-ca/sitemap_index.xml",
+    "https://www.fossil.com/de-de/sitemap_index.xml",
+    "https://www.fossil.com/fr-fr/sitemap_index.xml",
+    "https://www.fossil.com/it-it/sitemap_index.xml",
+    "https://www.fossil.com/en-gb/sitemap_index.xml",
+    "https://www.fossil.com/ja-jp/sitemap_index.xml",
+    "https://www.fossil.com/en-au/sitemap_index.xml",
+    "https://www.fossil.com/es-es/sitemap_index.xml"
+   ],
+   "shopify_feed": false,
+   "verdict": "excluded",
+   "reason": "Active bot protection (Cloudflare challenge) refuses automated requests from GitHub Actions; not worked around. An affiliate or partner feed may be the route."
+  },
+  {
+   "name": "Nordstrom Rack",
+   "domain": "www.nordstromrack.com",
+   "scraping": false,
+   "terms": "not reviewed",
+   "affiliate": "Nordstrom is believed to have an affiliate program with a product feed (not verified); joining needs owner approval",
+   "checked": [
+    {
+     "kind": "home page",
+     "url": "https://www.nordstromrack.com/",
+     "status": 200
+    },
+    {
+     "kind": "Shopify products feed",
+     "url": "https://www.nordstromrack.com/products.json?limit=1",
+     "status": 404
+    },
+    {
+     "kind": "listing page",
+     "url": "https://www.nordstromrack.com/c/women/handbags",
+     "status": 200,
+     "jsonld_products": 0,
+     "jsonld_priced": 0
+    },
+    {
+     "kind": "sitemap",
+     "url": "https://www.nordstromrack.com/sitemap.xml",
+     "status": 200
+    },
+    {
+     "kind": "product sitemap",
+     "url": "https://www.nordstromrack.com/product-sitemap-1.xml",
+     "status": 200
+    }
+   ],
+   "protection": "",
+   "platform": "",
+   "robots_status": 200,
+   "ai_crawler_rules": {
+    "meta-externalagent/1.1": "partial"
+   },
+   "sitemaps_listed": [
+    "https://www.nordstromrack.com/sitemap.xml"
+   ],
+   "shopify_feed": false,
+   "sitemap_children": 26,
+   "sitemap_product_urls": 10000,
+   "verdict": "needs review",
+   "reason": "Reachable, but no feed or JSON-LD prices found on the pages tried; needs a look by hand. robots.txt also has rules for AI crawlers, which don't apply to PursePriceBot."
+  },
+  {
+   "name": "Saks Off 5th",
+   "domain": "www.saksoff5th.com",
+   "scraping": false,
+   "terms": "not reviewed",
+   "affiliate": "not checked",
+   "checked": [
+    {
+     "kind": "home page",
+     "url": "https://www.saksoff5th.com/",
+     "status": 200
+    },
+    {
+     "kind": "Shopify products feed",
+     "url": "https://www.saksoff5th.com/products.json?limit=1",
+     "status": 200
+    },
+    {
+     "kind": "listing page",
+     "url": "https://www.saksoff5th.com/c/handbags",
+     "status": 200,
+     "jsonld_products": 0,
+     "jsonld_priced": 0
+    },
+    {
+     "kind": "sitemap",
+     "url": "https://www.saksoff5th.com/sitemap.xml",
+     "status": 200
+    }
+   ],
+   "protection": "",
+   "platform": "",
+   "robots_status": 200,
+   "ai_crawler_rules": {},
+   "sitemaps_listed": [],
+   "shopify_feed": false,
+   "verdict": "needs review",
+   "reason": "Reachable, but no feed or JSON-LD prices found on the pages tried; needs a look by hand."
+  },
+  {
+   "name": "Neiman Marcus",
+   "domain": "www.neimanmarcus.com",
+   "scraping": false,
+   "terms": "not reviewed",
+   "affiliate": "not checked",
+   "checked": [
+    {
+     "kind": "home page",
+     "url": "https://www.neimanmarcus.com/",
+     "status": 403,
+     "note": "bot protection (DataDome)"
+    },
+    {
+     "kind": "Shopify products feed",
+     "url": "https://www.neimanmarcus.com/products.json?limit=1",
+     "status": 403,
+     "note": "bot protection (DataDome)"
+    },
+    {
+     "kind": "listing page",
+     "url": "https://www.neimanmarcus.com/c/sale-handbags-cat48090735",
+     "status": 403,
+     "note": "bot protection (DataDome)"
+    },
+    {
+     "kind": "sitemap",
+     "url": "https://www.neimanmarcus.com/sitemap.xml",
+     "status": 403,
+     "note": "bot protection (DataDome)"
+    }
+   ],
+   "protection": "DataDome",
+   "platform": "",
+   "robots_status": 403,
+   "ai_crawler_rules": {},
+   "sitemaps_listed": [],
+   "shopify_feed": false,
+   "verdict": "excluded",
+   "reason": "Active bot protection (DataDome) refuses automated requests from GitHub Actions; not worked around. An affiliate or partner feed may be the route."
+  },
+  {
+   "name": "Bloomingdale's",
+   "domain": "www.bloomingdales.com",
+   "scraping": false,
+   "terms": "not reviewed",
+   "affiliate": "Bloomingdale's is believed to have an affiliate program with a product feed (not verified); joining needs owner approval",
+   "checked": [
+    {
+     "kind": "home page",
+     "url": "https://www.bloomingdales.com/",
+     "status": 403,
+     "note": "bot protection (HTTP 403)"
+    },
+    {
+     "kind": "Shopify products feed",
+     "url": "https://www.bloomingdales.com/products.json?limit=1",
+     "status": 403,
+     "note": "bot protection (HTTP 403)"
+    },
+    {
+     "kind": "listing page",
+     "url": "https://www.bloomingdales.com/",
+     "status": 403,
+     "note": "bot protection (HTTP 403)"
+    },
+    {
+     "kind": "sitemap",
+     "url": "https://www.bloomingdales.com/sitemap.xml",
+     "status": 403,
+     "note": "bot protection (HTTP 403)"
+    }
+   ],
+   "protection": "HTTP 403",
+   "platform": "",
+   "robots_status": 403,
+   "ai_crawler_rules": {},
+   "sitemaps_listed": [],
+   "shopify_feed": false,
+   "verdict": "excluded",
+   "reason": "Active bot protection (HTTP 403) refuses automated requests from GitHub Actions; not worked around. An affiliate or partner feed may be the route."
+  },
+  {
+   "name": "Macy's",
+   "domain": "www.macys.com",
+   "scraping": false,
+   "terms": "not reviewed",
+   "affiliate": "Macy's is believed to have an affiliate program with a product feed (not verified); joining needs owner approval",
+   "checked": [
+    {
+     "kind": "home page",
+     "url": "https://www.macys.com/",
+     "status": 403,
+     "note": "bot protection (Akamai)"
+    },
+    {
+     "kind": "Shopify products feed",
+     "url": "https://www.macys.com/products.json?limit=1",
+     "status": 403,
+     "note": "bot protection (Akamai)"
+    },
+    {
+     "kind": "listing page",
+     "url": "https://www.macys.com/shop/handbags-accessories/handbags-on-sale",
+     "status": 403,
+     "note": "bot protection (Akamai)"
+    },
+    {
+     "kind": "sitemap",
+     "url": "https://www.macys.com/sitemap.xml",
+     "status": 403,
+     "note": "bot protection (Akamai)"
+    }
+   ],
+   "protection": "Akamai",
+   "platform": "",
+   "robots_status": 403,
+   "ai_crawler_rules": {},
+   "sitemaps_listed": [],
+   "shopify_feed": false,
+   "verdict": "excluded",
+   "reason": "Active bot protection (Akamai) refuses automated requests from GitHub Actions; not worked around. An affiliate or partner feed may be the route."
+  }
+ ]
+}
