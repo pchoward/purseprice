@@ -605,6 +605,37 @@
      "ok": true
     }
    }
+  },
+  {
+   "at": "2026-12-14T01:59:59+00:00",
+   "date": "2026-12-13",
+   "stores": {
+    "Brahmin": {
+     "listed": 0,
+     "marked_down": 0,
+     "ok": true
+    },
+    "Dooney & Bourke": {
+     "listed": 1605,
+     "marked_down": 1605,
+     "ok": true
+    },
+    "ILoveDooney": {
+     "listed": 2593,
+     "marked_down": 2666,
+     "ok": true
+    },
+    "Tory Burch": {
+     "listed": 178,
+     "marked_down": 178,
+     "ok": true
+    },
+    "Vera Bradley": {
+     "listed": 469,
+     "marked_down": 474,
+     "ok": true
+    }
+   }
   }
  ]
 }

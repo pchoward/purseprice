@@ -1,7 +1,7 @@
 {
  "date": "2026-12-13",
- "generated_at": "2026-12-13T05:44:44+00:00",
- "gone_since_last_run": 7,
+ "generated_at": "2026-12-14T01:59:59+00:00",
+ "gone_since_last_run": 33,
  "offers": [
   {
    "brand": "Dooney & Bourke",
@@ -2626,8 +2626,7 @@
    "collection": "",
    "colors": [
     "Blue",
-    "Geranium",
-    "Sky Blue"
+    "Geranium"
    ],
    "first_seen": "2026-11-30",
    "history": [
@@ -3942,7 +3941,6 @@
    "category": "Crossbody",
    "collection": "",
    "colors": [
-    "Ecru",
     "Salmon"
    ],
    "first_seen": "2026-11-30",
@@ -4004,7 +4002,7 @@
      75.0
     ]
    ],
-   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B2341D_SCECSCEC.jpg?v=1771502247",
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B2341D_SCSISCSI.jpg?v=1772195544",
    "in_stock": true,
    "key": "www.ilovedooney.com:florentine-rosie-crossbody-8l2341",
    "material": "Leather",
@@ -4013,7 +4011,7 @@
    "price": 75.0,
    "store": "ILoveDooney",
    "title": "Florentine Rosie Crossbody",
-   "url": "https://www.ilovedooney.com/products/florentine-rosie-crossbody-8l2341?variant=53753607913763",
+   "url": "https://www.ilovedooney.com/products/florentine-rosie-crossbody-8l2341?variant=54776652529955",
    "was": 278.0
   },
   {
@@ -4101,7 +4099,6 @@
    "colors": [
     "Blush",
     "Caribbean Blue",
-    "Dandelion",
     "Hot Pink"
    ],
    "first_seen": "2026-11-30",
@@ -4163,7 +4160,7 @@
      79.0
     ]
    ],
-   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B1479G_NFZJPATN.jpg?v=1776370024",
+   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B1479G_NFYTPATN.jpg?v=1776370020",
    "in_stock": true,
    "key": "www.dooney.com:eastham-large-erica-bestm1479",
    "lowest": true,
@@ -4173,7 +4170,7 @@
    "price": 79.0,
    "store": "Dooney & Bourke",
    "title": "Eastham Large Erica",
-   "url": "https://www.dooney.com/products/eastham-large-erica-bestm1479?variant=53298556043563",
+   "url": "https://www.dooney.com/products/eastham-large-erica-bestm1479?variant=53298556010795",
    "was": 288.0
   },
   {
@@ -9200,10 +9197,8 @@
    "category": "Wallet",
    "collection": "",
    "colors": [
-    "Bordeaux",
     "Charcoal",
     "Chestnut",
-    "Ivy",
     "Natural",
     "Navy",
     "Teal"
@@ -9267,7 +9262,7 @@
      49.0
     ]
    ],
-   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/W0329D_SCIVSCIV_ALT1.jpg?v=1752255099",
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/W0329D_SCNASCNA.jpg?v=1752255099",
    "in_stock": true,
    "key": "www.ilovedooney.com:florentine-small-zip-around-wallet-9y329",
    "material": "Leather",
@@ -9276,7 +9271,7 @@
    "price": 49.0,
    "store": "ILoveDooney",
    "title": "Florentine Small Zip Around Wallet",
-   "url": "https://www.ilovedooney.com/products/florentine-small-zip-around-wallet-9y329?variant=53753547489571",
+   "url": "https://www.ilovedooney.com/products/florentine-small-zip-around-wallet-9y329?variant=53753547424035",
    "was": 168.0
   },
   {
@@ -16986,84 +16981,6 @@
    "category": "Wristlet",
    "collection": "NFL",
    "colors": [
-    "New Orleans Saints Bandana"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     19.5
-    ],
-    [
-     "2026-12-01",
-     19.5
-    ],
-    [
-     "2026-12-02",
-     19.5
-    ],
-    [
-     "2026-12-03",
-     19.5
-    ],
-    [
-     "2026-12-04",
-     19.5
-    ],
-    [
-     "2026-12-05",
-     19.5
-    ],
-    [
-     "2026-12-06",
-     19.5
-    ],
-    [
-     "2026-12-07",
-     19.5
-    ],
-    [
-     "2026-12-08",
-     19.5
-    ],
-    [
-     "2026-12-09",
-     19.5
-    ],
-    [
-     "2026-12-10",
-     19.5
-    ],
-    [
-     "2026-12-11",
-     19.5
-    ],
-    [
-     "2026-12-12",
-     19.5
-    ],
-    [
-     "2026-12-13",
-     19.5
-    ]
-   ],
-   "image": "https://cdn.shopify.com/s/files/1/0334/6579/4604/files/3889217689-V1.jpg?v=1776745613",
-   "in_stock": true,
-   "key": "verabradley.com:nfl-rfid-front-zip-wristlet-3889217689",
-   "material": "",
-   "new": false,
-   "pct_off": 70,
-   "price": 19.5,
-   "store": "Vera Bradley",
-   "title": "NFL RFID Front Zip Wristlet",
-   "url": "https://verabradley.com/products/nfl-rfid-front-zip-wristlet-3889217689?variant=43135856705580",
-   "was": 65.0
-  },
-  {
-   "brand": "Vera Bradley",
-   "category": "Wristlet",
-   "collection": "NFL",
-   "colors": [
     "Seattle Seahawks Bandana"
    ],
    "first_seen": "2026-11-30",
@@ -17135,6 +17052,84 @@
    "store": "Vera Bradley",
    "title": "NFL RFID Front Zip Wristlet",
    "url": "https://verabradley.com/products/nfl-rfid-front-zip-wristlet-3889218786?variant=43135855919148",
+   "was": 65.0
+  },
+  {
+   "brand": "Vera Bradley",
+   "category": "Wristlet",
+   "collection": "NFL",
+   "colors": [
+    "New Orleans Saints Bandana"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     19.5
+    ],
+    [
+     "2026-12-01",
+     19.5
+    ],
+    [
+     "2026-12-02",
+     19.5
+    ],
+    [
+     "2026-12-03",
+     19.5
+    ],
+    [
+     "2026-12-04",
+     19.5
+    ],
+    [
+     "2026-12-05",
+     19.5
+    ],
+    [
+     "2026-12-06",
+     19.5
+    ],
+    [
+     "2026-12-07",
+     19.5
+    ],
+    [
+     "2026-12-08",
+     19.5
+    ],
+    [
+     "2026-12-09",
+     19.5
+    ],
+    [
+     "2026-12-10",
+     19.5
+    ],
+    [
+     "2026-12-11",
+     19.5
+    ],
+    [
+     "2026-12-12",
+     19.5
+    ],
+    [
+     "2026-12-13",
+     19.5
+    ]
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0334/6579/4604/files/3889217689-V1.jpg?v=1776745613",
+   "in_stock": true,
+   "key": "verabradley.com:nfl-rfid-front-zip-wristlet-3889217689",
+   "material": "",
+   "new": false,
+   "pct_off": 70,
+   "price": 19.5,
+   "store": "Vera Bradley",
+   "title": "NFL RFID Front Zip Wristlet",
+   "url": "https://verabradley.com/products/nfl-rfid-front-zip-wristlet-3889217689?variant=43135856705580",
    "was": 65.0
   },
   {
@@ -19880,7 +19875,6 @@
     "Bone",
     "Brown Tmoro",
     "Caramel",
-    "Elephant",
     "Fog",
     "Glacier Blue",
     "Midnight Blue",
@@ -20593,84 +20587,6 @@
    "category": "Backpack",
    "collection": "NFL",
    "colors": [
-    "Houston Texans Bandana"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     31.5
-    ],
-    [
-     "2026-12-01",
-     31.5
-    ],
-    [
-     "2026-12-02",
-     31.5
-    ],
-    [
-     "2026-12-03",
-     31.5
-    ],
-    [
-     "2026-12-04",
-     31.5
-    ],
-    [
-     "2026-12-05",
-     31.5
-    ],
-    [
-     "2026-12-06",
-     31.5
-    ],
-    [
-     "2026-12-07",
-     31.5
-    ],
-    [
-     "2026-12-08",
-     31.5
-    ],
-    [
-     "2026-12-09",
-     31.5
-    ],
-    [
-     "2026-12-10",
-     31.5
-    ],
-    [
-     "2026-12-11",
-     31.5
-    ],
-    [
-     "2026-12-12",
-     31.5
-    ],
-    [
-     "2026-12-13",
-     31.5
-    ]
-   ],
-   "image": "https://cdn.shopify.com/s/files/1/0334/6579/4604/files/3888917686-V1.jpg?v=1776745475",
-   "in_stock": true,
-   "key": "verabradley.com:nfl-small-backpack-3888917686",
-   "material": "",
-   "new": false,
-   "pct_off": 70,
-   "price": 31.5,
-   "store": "Vera Bradley",
-   "title": "NFL Small Backpack",
-   "url": "https://verabradley.com/products/nfl-small-backpack-3888917686?variant=41569589657644",
-   "was": 105.0
-  },
-  {
-   "brand": "Vera Bradley",
-   "category": "Backpack",
-   "collection": "NFL",
-   "colors": [
     "Cleveland Browns Bandana"
    ],
    "first_seen": "2026-11-30",
@@ -20742,6 +20658,84 @@
    "store": "Vera Bradley",
    "title": "NFL Small Backpack",
    "url": "https://verabradley.com/products/nfl-small-backpack-3888917684?variant=41569589133356",
+   "was": 105.0
+  },
+  {
+   "brand": "Vera Bradley",
+   "category": "Backpack",
+   "collection": "NFL",
+   "colors": [
+    "Houston Texans Bandana"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     31.5
+    ],
+    [
+     "2026-12-01",
+     31.5
+    ],
+    [
+     "2026-12-02",
+     31.5
+    ],
+    [
+     "2026-12-03",
+     31.5
+    ],
+    [
+     "2026-12-04",
+     31.5
+    ],
+    [
+     "2026-12-05",
+     31.5
+    ],
+    [
+     "2026-12-06",
+     31.5
+    ],
+    [
+     "2026-12-07",
+     31.5
+    ],
+    [
+     "2026-12-08",
+     31.5
+    ],
+    [
+     "2026-12-09",
+     31.5
+    ],
+    [
+     "2026-12-10",
+     31.5
+    ],
+    [
+     "2026-12-11",
+     31.5
+    ],
+    [
+     "2026-12-12",
+     31.5
+    ],
+    [
+     "2026-12-13",
+     31.5
+    ]
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0334/6579/4604/files/3888917686-V1.jpg?v=1776745475",
+   "in_stock": true,
+   "key": "verabradley.com:nfl-small-backpack-3888917686",
+   "material": "",
+   "new": false,
+   "pct_off": 70,
+   "price": 31.5,
+   "store": "Vera Bradley",
+   "title": "NFL Small Backpack",
+   "url": "https://verabradley.com/products/nfl-small-backpack-3888917686?variant=41569589657644",
    "was": 105.0
   },
   {
@@ -21139,84 +21133,6 @@
    "category": "Backpack",
    "collection": "NFL",
    "colors": [
-    "Las Vegas Raiders Bandana"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     31.5
-    ],
-    [
-     "2026-12-01",
-     31.5
-    ],
-    [
-     "2026-12-02",
-     31.5
-    ],
-    [
-     "2026-12-03",
-     31.5
-    ],
-    [
-     "2026-12-04",
-     31.5
-    ],
-    [
-     "2026-12-05",
-     31.5
-    ],
-    [
-     "2026-12-06",
-     31.5
-    ],
-    [
-     "2026-12-07",
-     31.5
-    ],
-    [
-     "2026-12-08",
-     31.5
-    ],
-    [
-     "2026-12-09",
-     31.5
-    ],
-    [
-     "2026-12-10",
-     31.5
-    ],
-    [
-     "2026-12-11",
-     31.5
-    ],
-    [
-     "2026-12-12",
-     31.5
-    ],
-    [
-     "2026-12-13",
-     31.5
-    ]
-   ],
-   "image": "https://cdn.shopify.com/s/files/1/0334/6579/4604/files/5130918782-V1.jpg?v=1776745570",
-   "in_stock": true,
-   "key": "verabradley.com:nfl-clear-small-backpack-5130918782",
-   "material": "",
-   "new": false,
-   "pct_off": 70,
-   "price": 31.5,
-   "store": "Vera Bradley",
-   "title": "NFL Clear Small Backpack",
-   "url": "https://verabradley.com/products/nfl-clear-small-backpack-5130918782?variant=43216072048684",
-   "was": 105.0
-  },
-  {
-   "brand": "Vera Bradley",
-   "category": "Backpack",
-   "collection": "NFL",
-   "colors": [
     "Tennessee Titans Bandana"
    ],
    "first_seen": "2026-11-30",
@@ -21288,6 +21204,84 @@
    "store": "Vera Bradley",
    "title": "NFL Small Backpack",
    "url": "https://verabradley.com/products/nfl-small-backpack-3888917685?variant=41569589428268",
+   "was": 105.0
+  },
+  {
+   "brand": "Vera Bradley",
+   "category": "Backpack",
+   "collection": "NFL",
+   "colors": [
+    "Las Vegas Raiders Bandana"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     31.5
+    ],
+    [
+     "2026-12-01",
+     31.5
+    ],
+    [
+     "2026-12-02",
+     31.5
+    ],
+    [
+     "2026-12-03",
+     31.5
+    ],
+    [
+     "2026-12-04",
+     31.5
+    ],
+    [
+     "2026-12-05",
+     31.5
+    ],
+    [
+     "2026-12-06",
+     31.5
+    ],
+    [
+     "2026-12-07",
+     31.5
+    ],
+    [
+     "2026-12-08",
+     31.5
+    ],
+    [
+     "2026-12-09",
+     31.5
+    ],
+    [
+     "2026-12-10",
+     31.5
+    ],
+    [
+     "2026-12-11",
+     31.5
+    ],
+    [
+     "2026-12-12",
+     31.5
+    ],
+    [
+     "2026-12-13",
+     31.5
+    ]
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0334/6579/4604/files/5130918782-V1.jpg?v=1776745570",
+   "in_stock": true,
+   "key": "verabradley.com:nfl-clear-small-backpack-5130918782",
+   "material": "",
+   "new": false,
+   "pct_off": 70,
+   "price": 31.5,
+   "store": "Vera Bradley",
+   "title": "NFL Clear Small Backpack",
+   "url": "https://verabradley.com/products/nfl-clear-small-backpack-5130918782?variant=43216072048684",
    "was": 105.0
   },
   {
@@ -24694,7 +24688,6 @@
    "collection": "",
    "colors": [
     "Bark",
-    "Black",
     "Fog",
     "Midnight Blue",
     "Red",
@@ -28944,6 +28937,7 @@
    "category": "Tote",
    "collection": "",
    "colors": [
+    "Brown Tmoro",
     "Coral",
     "Navy"
    ],
@@ -29006,7 +29000,7 @@
      75.0
     ]
    ],
-   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B1868G_NGNVPATN.jpg?v=1784656017",
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B1868G_NGBMPATN.jpg?v=1784656009",
    "in_stock": true,
    "key": "www.ilovedooney.com:gretta-small-handle-tote-bgret1868",
    "lowest": true,
@@ -29016,7 +29010,7 @@
    "price": 75.0,
    "store": "ILoveDooney",
    "title": "Gretta Small Handle Tote",
-   "url": "https://www.ilovedooney.com/products/gretta-small-handle-tote-bgret1868?variant=55010922594595",
+   "url": "https://www.ilovedooney.com/products/gretta-small-handle-tote-bgret1868?variant=55010922529059",
    "was": 248.0
   },
   {
@@ -30462,85 +30456,6 @@
    "category": "Crossbody",
    "collection": "",
    "colors": [
-    "Hot Pink"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     109.99
-    ],
-    [
-     "2026-12-01",
-     109.99
-    ],
-    [
-     "2026-12-02",
-     80.99
-    ],
-    [
-     "2026-12-03",
-     80.99
-    ],
-    [
-     "2026-12-04",
-     80.99
-    ],
-    [
-     "2026-12-05",
-     80.99
-    ],
-    [
-     "2026-12-06",
-     80.99
-    ],
-    [
-     "2026-12-07",
-     80.99
-    ],
-    [
-     "2026-12-08",
-     80.99
-    ],
-    [
-     "2026-12-09",
-     80.99
-    ],
-    [
-     "2026-12-10",
-     80.99
-    ],
-    [
-     "2026-12-11",
-     80.99
-    ],
-    [
-     "2026-12-12",
-     80.99
-    ],
-    [
-     "2026-12-13",
-     80.99
-    ]
-   ],
-   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B1104G_PTHPPANA.jpg?v=1776369065",
-   "in_stock": true,
-   "key": "www.ilovedooney.com:patent-allison-crossbody-b2pat1104",
-   "lowest": true,
-   "material": "Leather",
-   "new": false,
-   "pct_off": 70,
-   "price": 80.99,
-   "store": "ILoveDooney",
-   "title": "Patent Allison Crossbody",
-   "url": "https://www.ilovedooney.com/products/patent-allison-crossbody-b2pat1104?variant=54935240933667",
-   "was": 268.0
-  },
-  {
-   "brand": "Dooney & Bourke",
-   "category": "Crossbody",
-   "collection": "",
-   "colors": [
     "Pink",
     "Sky Blue",
     "White"
@@ -31098,7 +31013,6 @@
    "colors": [
     "Blush",
     "Caribbean Blue",
-    "Dandelion",
     "Hot Pink"
    ],
    "first_seen": "2026-11-30",
@@ -38646,7 +38560,6 @@
    "colors": [
     "Bone",
     "Caramel",
-    "Jeans",
     "Midnight Blue",
     "Olive",
     "Red",
@@ -38729,8 +38642,7 @@
    "category": "Satchel",
    "collection": "",
    "colors": [
-    "Black",
-    "Brown Tmoro"
+    "Black"
    ],
    "first_seen": "2026-11-30",
    "history": [
@@ -38791,7 +38703,7 @@
      149.0
     ]
    ],
-   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B2507G_OTBMPATN.jpg?v=1783013019",
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B2507G_OTBLPATN.jpg?v=1783013019",
    "in_stock": true,
    "key": "www.ilovedooney.com:ostrich-satchel-with-pocket-bostr2507",
    "lowest": true,
@@ -38801,7 +38713,7 @@
    "price": 149.0,
    "store": "ILoveDooney",
    "title": "Ostrich Satchel With Pocket",
-   "url": "https://www.ilovedooney.com/products/ostrich-satchel-with-pocket-bostr2507?variant=55295765348643",
+   "url": "https://www.ilovedooney.com/products/ostrich-satchel-with-pocket-bostr2507?variant=55571394789667",
    "was": 498.0
   },
   {
@@ -39184,8 +39096,7 @@
    "category": "Shoulder & Hobo",
    "collection": "",
    "colors": [
-    "Ecru",
-    "Light Taupe"
+    "Ecru"
    ],
    "first_seen": "2026-11-30",
    "history": [
@@ -40536,85 +40447,6 @@
   },
   {
    "brand": "Dooney & Bourke",
-   "category": "Belt Bag",
-   "collection": "",
-   "colors": [
-    "Multi"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     61.75
-    ],
-    [
-     "2026-12-01",
-     61.75
-    ],
-    [
-     "2026-12-02",
-     59.0
-    ],
-    [
-     "2026-12-03",
-     59.0
-    ],
-    [
-     "2026-12-04",
-     59.0
-    ],
-    [
-     "2026-12-05",
-     59.0
-    ],
-    [
-     "2026-12-06",
-     59.0
-    ],
-    [
-     "2026-12-07",
-     59.0
-    ],
-    [
-     "2026-12-08",
-     59.0
-    ],
-    [
-     "2026-12-09",
-     59.0
-    ],
-    [
-     "2026-12-10",
-     59.0
-    ],
-    [
-     "2026-12-11",
-     59.0
-    ],
-    [
-     "2026-12-12",
-     59.0
-    ],
-    [
-     "2026-12-13",
-     59.0
-    ]
-   ],
-   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B2304G_OJMUPAKR.jpg?v=1782389724",
-   "in_stock": true,
-   "key": "www.ilovedooney.com:doodle-ii-coated-cotton-belt-bag-b2ddl2304",
-   "lowest": true,
-   "material": "Fabric",
-   "new": false,
-   "pct_off": 69,
-   "price": 59.0,
-   "store": "ILoveDooney",
-   "title": "Doodle II Coated Cotton Belt Bag",
-   "url": "https://www.ilovedooney.com/products/doodle-ii-coated-cotton-belt-bag-b2ddl2304?variant=55026066948387",
-   "was": 188.0
-  },
-  {
-   "brand": "Dooney & Bourke",
    "category": "Crossbody",
    "collection": "",
    "colors": [
@@ -41097,7 +40929,6 @@
    "category": "Crossbody",
    "collection": "",
    "colors": [
-    "Khaki",
     "Light Blue"
    ],
    "first_seen": "2026-11-30",
@@ -42936,6 +42767,7 @@
    "collection": "",
    "colors": [
     "Black Black",
+    "Brown Tmoro",
     "Olive"
    ],
    "first_seen": "2026-11-30",
@@ -43099,7 +42931,6 @@
     "Bone",
     "Brown Tmoro",
     "Midnight Blue",
-    "Olive",
     "Red"
    ],
    "first_seen": "2026-11-30",
@@ -43745,8 +43576,8 @@
    "category": "Clutch & Evening",
    "collection": "",
    "colors": [
-    "Lemon",
-    "Navy"
+    "Navy",
+    "Ocean"
    ],
    "first_seen": "2026-11-30",
    "history": [
@@ -43904,85 +43735,6 @@
    "title": "Pebble Grain Medium Wristlet",
    "url": "https://www.ilovedooney.com/products/pebble-grain-medium-wristlet-zr08b?variant=55512245272867",
    "was": 108.0
-  },
-  {
-   "brand": "Dooney & Bourke",
-   "category": "Wallet",
-   "collection": "",
-   "colors": [
-    "Bordeaux"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     70.85
-    ],
-    [
-     "2026-12-01",
-     70.85
-    ],
-    [
-     "2026-12-02",
-     69.0
-    ],
-    [
-     "2026-12-03",
-     69.0
-    ],
-    [
-     "2026-12-04",
-     69.0
-    ],
-    [
-     "2026-12-05",
-     69.0
-    ],
-    [
-     "2026-12-06",
-     69.0
-    ],
-    [
-     "2026-12-07",
-     69.0
-    ],
-    [
-     "2026-12-08",
-     69.0
-    ],
-    [
-     "2026-12-09",
-     69.0
-    ],
-    [
-     "2026-12-10",
-     69.0
-    ],
-    [
-     "2026-12-11",
-     69.0
-    ],
-    [
-     "2026-12-12",
-     69.0
-    ],
-    [
-     "2026-12-13",
-     69.0
-    ]
-   ],
-   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/W0507D_SCBXSCBX.jpg?v=1770916010",
-   "in_stock": true,
-   "key": "www.ilovedooney.com:florentine-continental-clutch-9y507",
-   "lowest": true,
-   "material": "Leather",
-   "new": false,
-   "pct_off": 68,
-   "price": 69.0,
-   "store": "ILoveDooney",
-   "title": "Florentine Continental Clutch",
-   "url": "https://www.ilovedooney.com/products/florentine-continental-clutch-9y507?variant=53753761628451",
-   "was": 218.0
   },
   {
    "brand": "Dooney & Bourke",
@@ -50553,52 +50305,6 @@
    "title": "Tartan Lani Crossbody",
    "url": "https://www.ilovedooney.com/products/tartan-lani-crossbody-btart0836?variant=55010929836323",
    "was": 318.0
-  },
-  {
-   "brand": "Dooney & Bourke",
-   "category": "Crossbody",
-   "collection": "",
-   "colors": [
-    "Caramel"
-   ],
-   "first_seen": "2026-12-08",
-   "history": [
-    [
-     "2026-12-08",
-     109.0
-    ],
-    [
-     "2026-12-09",
-     109.0
-    ],
-    [
-     "2026-12-10",
-     109.0
-    ],
-    [
-     "2026-12-11",
-     109.0
-    ],
-    [
-     "2026-12-12",
-     109.0
-    ],
-    [
-     "2026-12-13",
-     109.0
-    ]
-   ],
-   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B2086G_OTCAPATN.jpg?v=1782995619",
-   "in_stock": true,
-   "key": "www.ilovedooney.com:ostrich-crossbody-hobo-bostr2086",
-   "material": "Leather",
-   "new": false,
-   "pct_off": 67,
-   "price": 109.0,
-   "store": "ILoveDooney",
-   "title": "Ostrich Crossbody Hobo",
-   "url": "https://www.ilovedooney.com/products/ostrich-crossbody-hobo-bostr2086?variant=55295739756835",
-   "was": 328.0
   },
   {
    "brand": "Dooney & Bourke",
@@ -57546,11 +57252,9 @@
     "Caramel",
     "Elephant",
     "Fog",
-    "French Caramel",
     "Jeans",
     "Mediterranean Blue",
     "Midnight Blue",
-    "Olive",
     "Red",
     "Smoke",
     "Stone",
@@ -60272,65 +59976,6 @@
   },
   {
    "brand": "Dooney & Bourke",
-   "category": "Tote",
-   "collection": "",
-   "colors": [
-    "Chamois"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     129.35
-    ],
-    [
-     "2026-12-02",
-     129.0
-    ],
-    [
-     "2026-12-04",
-     129.0
-    ],
-    [
-     "2026-12-08",
-     129.0
-    ],
-    [
-     "2026-12-09",
-     129.0
-    ],
-    [
-     "2026-12-10",
-     129.0
-    ],
-    [
-     "2026-12-11",
-     129.0
-    ],
-    [
-     "2026-12-12",
-     129.0
-    ],
-    [
-     "2026-12-13",
-     129.0
-    ]
-   ],
-   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B1521G_SUCHPATN.jpg?v=1781659468",
-   "in_stock": true,
-   "key": "www.ilovedooney.com:suede-tote-bsued1521",
-   "lowest": true,
-   "material": "Leather",
-   "new": false,
-   "pct_off": 66,
-   "price": 129.0,
-   "store": "ILoveDooney",
-   "title": "Suede Tote",
-   "url": "https://www.ilovedooney.com/products/suede-tote-bsued1521?variant=55010925838627",
-   "was": 378.0
-  },
-  {
-   "brand": "Dooney & Bourke",
    "category": "Crossbody",
    "collection": "",
    "colors": [
@@ -60579,40 +60224,6 @@
    "store": "ILoveDooney",
    "title": "Florentine Handle Tote",
    "url": "https://www.ilovedooney.com/products/florentine-handle-tote-8l1869?variant=53755229536547",
-   "was": 468.0
-  },
-  {
-   "brand": "Dooney & Bourke",
-   "category": "Tote",
-   "collection": "",
-   "colors": [
-    "Cognac"
-   ],
-   "first_seen": "2026-12-11",
-   "history": [
-    [
-     "2026-12-11",
-     159.99
-    ],
-    [
-     "2026-12-12",
-     159.99
-    ],
-    [
-     "2026-12-13",
-     159.99
-    ]
-   ],
-   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B2328G_8DCGPABM.jpg?v=1764099403",
-   "in_stock": true,
-   "key": "www.ilovedooney.com:denison-editors-tote-b2den2328",
-   "material": "Leather",
-   "new": false,
-   "pct_off": 66,
-   "price": 159.99,
-   "store": "ILoveDooney",
-   "title": "Denison Editor's Tote",
-   "url": "https://www.ilovedooney.com/products/denison-editors-tote-b2den2328?variant=53753777029411",
    "was": 468.0
   },
   {
@@ -64147,6 +63758,71 @@
    "store": "ILoveDooney",
    "title": "Tartan Baguette",
    "url": "https://www.ilovedooney.com/products/tartan-baguette-btart2324?variant=54517295120675",
+   "was": 228.0
+  },
+  {
+   "brand": "Dooney & Bourke",
+   "category": "Shoulder & Hobo",
+   "collection": "",
+   "colors": [
+    "Stone"
+   ],
+   "drop": true,
+   "first_seen": "2026-12-04",
+   "history": [
+    [
+     "2026-12-04",
+     125.0
+    ],
+    [
+     "2026-12-05",
+     125.0
+    ],
+    [
+     "2026-12-06",
+     125.0
+    ],
+    [
+     "2026-12-07",
+     125.0
+    ],
+    [
+     "2026-12-08",
+     125.0
+    ],
+    [
+     "2026-12-09",
+     125.0
+    ],
+    [
+     "2026-12-10",
+     125.0
+    ],
+    [
+     "2026-12-11",
+     125.0
+    ],
+    [
+     "2026-12-12",
+     125.0
+    ],
+    [
+     "2026-12-13",
+     79.99
+    ]
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B2620G_SUSOPACM.jpg?v=1766593232",
+   "in_stock": false,
+   "key": "www.ilovedooney.com:suede-clara-25-bsued2620",
+   "lowest": true,
+   "material": "Leather",
+   "new": false,
+   "pct_off": 65,
+   "prev": 125.0,
+   "price": 79.99,
+   "store": "ILoveDooney",
+   "title": "Suede Clara 25",
+   "url": "https://www.ilovedooney.com/products/suede-clara-25-bsued2620?variant=54601411690787",
    "was": 228.0
   },
   {
@@ -69885,40 +69561,6 @@
   },
   {
    "brand": "Dooney & Bourke",
-   "category": "Tote",
-   "collection": "",
-   "colors": [
-    "Azure"
-   ],
-   "first_seen": "2026-12-10",
-   "history": [
-    [
-     "2026-12-10",
-     134.99
-    ],
-    [
-     "2026-12-11",
-     134.99
-    ],
-    [
-     "2026-12-13",
-     134.99
-    ]
-   ],
-   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B1965G_9PXUPAKR.jpg?v=1775685412",
-   "in_stock": false,
-   "key": "www.ilovedooney.com:pebble-grain-large-tote-bpebc1965",
-   "material": "Leather",
-   "new": false,
-   "pct_off": 65,
-   "price": 134.99,
-   "store": "ILoveDooney",
-   "title": "Pebble Grain Large Tote",
-   "url": "https://www.ilovedooney.com/products/pebble-grain-large-tote-bpebc1965?variant=54911468142883",
-   "was": 388.0
-  },
-  {
-   "brand": "Dooney & Bourke",
    "category": "Satchel",
    "collection": "",
    "colors": [
@@ -71187,7 +70829,6 @@
    "collection": "",
    "colors": [
     "Black Black",
-    "Charcoal",
     "Chestnut",
     "Natural"
    ],
@@ -72652,6 +72293,7 @@
    "collection": "",
    "colors": [
     "Blue",
+    "Bone",
     "Clementine",
     "Fog",
     "Orchid",
@@ -78484,6 +78126,9 @@
    "category": "Belt Bag",
    "collection": "",
    "colors": [
+    "Black",
+    "Caribbean Blue",
+    "Fuchsia",
     "Multi"
    ],
    "first_seen": "2026-11-30",
@@ -78545,8 +78190,8 @@
      69.0
     ]
    ],
-   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B2304G_OJMUPAKR.jpg?v=1782389511",
-   "in_stock": true,
+   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B2304G_OJBLPABL.jpg?v=1782389511",
+   "in_stock": false,
    "key": "www.dooney.com:doodle-ii-coated-cotton-belt-bag-b2ddl2304",
    "lowest": true,
    "material": "Fabric",
@@ -78555,7 +78200,7 @@
    "price": 69.0,
    "store": "Dooney & Bourke",
    "title": "Doodle II Coated Cotton Belt Bag",
-   "url": "https://www.dooney.com/products/doodle-ii-coated-cotton-belt-bag-b2ddl2304?variant=53364805075243",
+   "url": "https://www.dooney.com/products/doodle-ii-coated-cotton-belt-bag-b2ddl2304?variant=53364805009707",
    "was": 188.0
   },
   {
@@ -78643,7 +78288,6 @@
    "category": "Wallet",
    "collection": "",
    "colors": [
-    "Brown Tmoro",
     "Olive",
     "Wine"
    ],
@@ -78706,7 +78350,7 @@
      69.0
     ]
    ],
-   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/W0507G_AWBMPATN.jpg?v=1752260829",
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/W0507G_AWOLPATN.jpg?v=1787933588",
    "in_stock": true,
    "key": "www.ilovedooney.com:pebble-grain-continental-clutch-zr507",
    "lowest": true,
@@ -78716,7 +78360,7 @@
    "price": 69.0,
    "store": "ILoveDooney",
    "title": "Pebble Grain Continental Clutch",
-   "url": "https://www.ilovedooney.com/products/pebble-grain-continental-clutch-zr507?variant=53924595400995",
+   "url": "https://www.ilovedooney.com/products/pebble-grain-continental-clutch-zr507?variant=55512245502243",
    "was": 188.0
   },
   {
@@ -79440,85 +79084,6 @@
    "category": "Crossbody",
    "collection": "",
    "colors": [
-    "Khaki"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     89.0
-    ],
-    [
-     "2026-12-01",
-     89.0
-    ],
-    [
-     "2026-12-02",
-     99.0
-    ],
-    [
-     "2026-12-03",
-     99.0
-    ],
-    [
-     "2026-12-04",
-     89.0
-    ],
-    [
-     "2026-12-05",
-     89.0
-    ],
-    [
-     "2026-12-06",
-     89.0
-    ],
-    [
-     "2026-12-07",
-     89.0
-    ],
-    [
-     "2026-12-08",
-     89.0
-    ],
-    [
-     "2026-12-09",
-     129.0
-    ],
-    [
-     "2026-12-10",
-     129.0
-    ],
-    [
-     "2026-12-11",
-     89.0
-    ],
-    [
-     "2026-12-12",
-     89.0
-    ],
-    [
-     "2026-12-13",
-     89.0
-    ]
-   ],
-   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B2519G_INKHPATN.jpg?v=1753422718",
-   "in_stock": true,
-   "key": "www.dooney.com:nylon-small-kimberly-crossbody-in2519",
-   "lowest": true,
-   "material": "Fabric",
-   "new": false,
-   "pct_off": 63,
-   "price": 89.0,
-   "store": "Dooney & Bourke",
-   "title": "Nylon Small Kimberly Crossbody",
-   "url": "https://www.dooney.com/products/nylon-small-kimberly-crossbody-in2519?variant=51073822982443",
-   "was": 238.0
-  },
-  {
-   "brand": "Dooney & Bourke",
-   "category": "Crossbody",
-   "collection": "",
-   "colors": [
     "White Black"
    ],
    "first_seen": "2026-11-30",
@@ -80169,8 +79734,7 @@
    "colors": [
     "Ash",
     "Black",
-    "Midnight Blue",
-    "White"
+    "Midnight Blue"
    ],
    "first_seen": "2026-11-30",
    "history": [
@@ -80242,84 +79806,6 @@
    "store": "Dooney & Bourke",
    "title": "Penrose Allison Crossbody",
    "url": "https://www.dooney.com/products/penrose-allison-crossbody-bpen21104?variant=55217120149803",
-   "was": 268.0
-  },
-  {
-   "brand": "Dooney & Bourke",
-   "category": "Crossbody",
-   "collection": "",
-   "colors": [
-    "Hot Pink"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     99.0
-    ],
-    [
-     "2026-12-01",
-     99.0
-    ],
-    [
-     "2026-12-02",
-     99.0
-    ],
-    [
-     "2026-12-03",
-     99.0
-    ],
-    [
-     "2026-12-04",
-     99.0
-    ],
-    [
-     "2026-12-05",
-     99.0
-    ],
-    [
-     "2026-12-06",
-     99.0
-    ],
-    [
-     "2026-12-07",
-     99.0
-    ],
-    [
-     "2026-12-08",
-     99.0
-    ],
-    [
-     "2026-12-09",
-     99.0
-    ],
-    [
-     "2026-12-10",
-     99.0
-    ],
-    [
-     "2026-12-11",
-     99.0
-    ],
-    [
-     "2026-12-12",
-     99.0
-    ],
-    [
-     "2026-12-13",
-     99.0
-    ]
-   ],
-   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B1104G_PTHPPANA.jpg?v=1776369865",
-   "in_stock": true,
-   "key": "www.dooney.com:patent-allison-crossbody-b2pat1104",
-   "material": "Leather",
-   "new": false,
-   "pct_off": 63,
-   "price": 99.0,
-   "store": "Dooney & Bourke",
-   "title": "Patent Allison Crossbody",
-   "url": "https://www.dooney.com/products/patent-allison-crossbody-b2pat1104?variant=53298556272939",
    "was": 268.0
   },
   {
@@ -80777,8 +80263,7 @@
     "Ash",
     "Black",
     "Cream",
-    "Midnight Blue",
-    "White"
+    "Midnight Blue"
    ],
    "first_seen": "2026-11-30",
    "history": [
@@ -80943,7 +80428,6 @@
     "Black Black",
     "Blush",
     "Khaki",
-    "Navy",
     "Red",
     "Turquoise"
    ],
@@ -81292,8 +80776,7 @@
    "category": "Crossbody",
    "collection": "",
    "colors": [
-    "Ecru",
-    "Navy"
+    "Ecru"
    ],
    "first_seen": "2026-11-30",
    "history": [
@@ -83233,7 +82716,6 @@
    "collection": "",
    "colors": [
     "Black Black",
-    "Bordeaux",
     "Charcoal",
     "Chestnut",
     "Natural",
@@ -83960,7 +83442,6 @@
    "category": "Wallet",
    "collection": "",
    "colors": [
-    "Burgundy",
     "Geranium"
    ],
    "first_seen": "2026-11-30",
@@ -84127,8 +83608,7 @@
    "category": "Wristlet",
    "collection": "",
    "colors": [
-    "Red",
-    "Smoke"
+    "Red"
    ],
    "first_seen": "2026-11-30",
    "history": [
@@ -85884,8 +85364,7 @@
    "collection": "",
    "colors": [
     "Blue",
-    "Geranium",
-    "Sky Blue"
+    "Geranium"
    ],
    "first_seen": "2026-11-30",
    "history": [
@@ -87766,7 +87245,6 @@
    "collection": "",
    "colors": [
     "Black",
-    "Black Black",
     "Bone",
     "Caramel",
     "Midnight Blue"
@@ -90357,7 +89835,6 @@
    "collection": "",
    "colors": [
     "Fog",
-    "French Caramel",
     "Mediterranean Blue",
     "Stone"
    ],
@@ -90420,7 +89897,7 @@
      109.0
     ]
    ],
-   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B1936G_AWFCPATN.jpg?v=1791959365",
+   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B1936G_AWSOPATN.jpg?v=1791959365",
    "in_stock": true,
    "key": "www.dooney.com:pebble-grain-camera-zip-crossbody-r1936",
    "material": "Leather",
@@ -90429,7 +89906,7 @@
    "price": 109.0,
    "store": "Dooney & Bourke",
    "title": "Pebble Grain Camera Zip Crossbody",
-   "url": "https://www.dooney.com/products/pebble-grain-camera-zip-crossbody-r1936?variant=54141828333867",
+   "url": "https://www.dooney.com/products/pebble-grain-camera-zip-crossbody-r1936?variant=54141828366635",
    "was": 278.0
   },
   {
@@ -92454,97 +91931,6 @@
    "title": "Pebble Grain Small Hobo",
    "url": "https://www.ilovedooney.com/products/pebble-grain-small-hobo-r2172?variant=53924293345571",
    "was": 368.0
-  },
-  {
-   "brand": "Dooney & Bourke",
-   "category": "Tote",
-   "collection": "",
-   "colors": [
-    "Black",
-    "Black Black",
-    "Bone",
-    "Brown Tmoro",
-    "Caramel",
-    "Caribbean Blue",
-    "Hot Pink",
-    "Jeans",
-    "Midnight Blue",
-    "Red",
-    "Smoke",
-    "Taupe",
-    "White"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     169.0
-    ],
-    [
-     "2026-12-01",
-     169.0
-    ],
-    [
-     "2026-12-02",
-     169.0
-    ],
-    [
-     "2026-12-03",
-     169.0
-    ],
-    [
-     "2026-12-04",
-     169.0
-    ],
-    [
-     "2026-12-05",
-     169.0
-    ],
-    [
-     "2026-12-06",
-     169.0
-    ],
-    [
-     "2026-12-07",
-     169.0
-    ],
-    [
-     "2026-12-08",
-     149.0
-    ],
-    [
-     "2026-12-09",
-     149.0
-    ],
-    [
-     "2026-12-10",
-     149.0
-    ],
-    [
-     "2026-12-11",
-     149.0
-    ],
-    [
-     "2026-12-12",
-     149.0
-    ],
-    [
-     "2026-12-13",
-     149.0
-    ]
-   ],
-   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B2437G_AWCAPATN.jpg?v=1779131564",
-   "in_stock": false,
-   "key": "www.dooney.com:pebble-grain-shopper-r2437",
-   "lowest": true,
-   "material": "Leather",
-   "new": false,
-   "pct_off": 61,
-   "price": 149.0,
-   "store": "Dooney & Bourke",
-   "title": "Pebble Grain Shopper",
-   "url": "https://www.dooney.com/products/pebble-grain-shopper-r2437?variant=53364806091051",
-   "was": 378.0
   },
   {
    "brand": "Dooney & Bourke",
@@ -98059,8 +97445,7 @@
     "Chestnut",
     "Ecru",
     "Natural",
-    "Navy",
-    "Red"
+    "Navy"
    ],
    "first_seen": "2026-11-30",
    "history": [
@@ -99009,7 +98394,6 @@
    "colors": [
     "Caramel",
     "Elephant",
-    "Kelly Green",
     "Marine"
    ],
    "first_seen": "2026-11-30",
@@ -101932,7 +101316,6 @@
     "Elephant",
     "Jeans",
     "Midnight Blue",
-    "Olive",
     "Red"
    ],
    "first_seen": "2026-11-30",
@@ -109983,7 +109366,6 @@
     "Black",
     "Black Black",
     "Caramel",
-    "Caribbean Blue",
     "Jeans",
     "Midnight Blue",
     "Red"
@@ -113834,8 +113216,7 @@
    "colors": [
     "Black",
     "Black Black",
-    "Caramel",
-    "Marine"
+    "Caramel"
    ],
    "first_seen": "2026-11-30",
    "history": [
@@ -115198,7 +114579,6 @@
    "collection": "",
    "colors": [
     "Black Black",
-    "Charcoal",
     "Chestnut",
     "Natural"
    ],
@@ -115261,7 +114641,7 @@
      189.0
     ]
    ],
-   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B1327D_SCCOSCCO.jpg?v=1778740528",
+   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B1327D_SCBLSCBL.jpg?v=1753603243",
    "in_stock": true,
    "key": "www.dooney.com:florentine-geena-satchel-8l1327",
    "material": "Leather",
@@ -115270,7 +114650,7 @@
    "price": 189.0,
    "store": "Dooney & Bourke",
    "title": "Florentine Geena Satchel",
-   "url": "https://www.dooney.com/products/florentine-geena-satchel-8l1327?variant=53364824670507",
+   "url": "https://www.dooney.com/products/florentine-geena-satchel-8l1327?variant=51073982202155",
    "was": 428.0
   },
   {
@@ -124644,8 +124024,7 @@
    "category": "Shoulder & Hobo",
    "collection": "",
    "colors": [
-    "Jade",
-    "Jeans"
+    "Jade"
    ],
    "first_seen": "2026-11-30",
    "history": [
@@ -124725,7 +124104,6 @@
    "colors": [
     "Brown Tmoro",
     "Jade",
-    "Jeans",
     "Olive",
     "Plum Wine",
     "Slate",
@@ -127695,7 +127073,6 @@
    "category": "Satchel",
    "collection": "",
    "colors": [
-    "Black",
     "Caramel",
     "Jeans",
     "Red"
@@ -127759,7 +127136,7 @@
      189.0
     ]
    ],
-   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B1955G_9PBLPAKR.jpg?v=1753420486",
+   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B1955G_9PRDPAKR.jpg?v=1753420503",
    "in_stock": true,
    "key": "www.dooney.com:pebble-grain-large-domed-satchel-bpebc1955",
    "material": "Leather",
@@ -127768,7 +127145,7 @@
    "price": 189.0,
    "store": "Dooney & Bourke",
    "title": "Pebble Grain Large Domed Satchel",
-   "url": "https://www.dooney.com/products/pebble-grain-large-domed-satchel-bpebc1955?variant=51073760166187",
+   "url": "https://www.dooney.com/products/pebble-grain-large-domed-satchel-bpebc1955?variant=51073760297259",
    "was": 408.0
   },
   {
@@ -131097,7 +130474,6 @@
    "category": "Satchel",
    "collection": "",
    "colors": [
-    "Cranberry",
     "Desert"
    ],
    "first_seen": "2026-11-30",
@@ -131301,7 +130677,7 @@
     ]
    ],
    "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B1319G_3NBUPATNBILL.jpg?v=1773856935",
-   "in_stock": true,
+   "in_stock": false,
    "key": "www.dooney.com:nfl-bills-bailey-bag-bsnbi1319",
    "material": "Fabric",
    "new": false,
@@ -131461,84 +130837,6 @@
    "store": "Dooney & Bourke",
    "title": "Florentine Small Cassidy Crossbody",
    "url": "https://www.dooney.com/products/florentine-small-cassidy-crossbody-8l1071?variant=51073729233195",
-   "was": 398.0
-  },
-  {
-   "brand": "Dooney & Bourke",
-   "category": "Satchel",
-   "collection": "",
-   "colors": [
-    "Pink"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     189.0
-    ],
-    [
-     "2026-12-01",
-     189.0
-    ],
-    [
-     "2026-12-02",
-     189.0
-    ],
-    [
-     "2026-12-03",
-     189.0
-    ],
-    [
-     "2026-12-04",
-     189.0
-    ],
-    [
-     "2026-12-05",
-     189.0
-    ],
-    [
-     "2026-12-06",
-     189.0
-    ],
-    [
-     "2026-12-07",
-     189.0
-    ],
-    [
-     "2026-12-08",
-     189.0
-    ],
-    [
-     "2026-12-09",
-     189.0
-    ],
-    [
-     "2026-12-10",
-     189.0
-    ],
-    [
-     "2026-12-11",
-     189.0
-    ],
-    [
-     "2026-12-12",
-     189.0
-    ],
-    [
-     "2026-12-13",
-     189.0
-    ]
-   ],
-   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B1930G_XDPKPANA_ALT3.jpg?v=1764888484",
-   "in_stock": true,
-   "key": "www.dooney.com:hydrangea-basketweave-zip-satchel-bhybw1930",
-   "material": "Fabric",
-   "new": false,
-   "pct_off": 53,
-   "price": 189.0,
-   "store": "Dooney & Bourke",
-   "title": "Hydrangea Basketweave Zip Satchel",
-   "url": "https://www.dooney.com/products/hydrangea-basketweave-zip-satchel-bhybw1930?variant=51073917518123",
    "was": 398.0
   },
   {
@@ -132245,8 +131543,7 @@
     "Aqua",
     "Black",
     "Hot Pink",
-    "Off White",
-    "Tangerine"
+    "Off White"
    ],
    "first_seen": "2026-11-30",
    "history": [
@@ -132307,7 +131604,7 @@
      99.0
     ]
    ],
-   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B2395G_9STG9STG.jpg?v=1753420634",
+   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B2395G_9SOW9SOW.jpg?v=1755628889",
    "in_stock": true,
    "key": "www.dooney.com:sweety-leather-crossbody-hobo-bswtt2395",
    "material": "Leather",
@@ -132316,7 +131613,7 @@
    "price": 99.0,
    "store": "Dooney & Bourke",
    "title": "Sweety Leather Crossbody Hobo",
-   "url": "https://www.dooney.com/products/sweety-leather-crossbody-hobo-bswtt2395?variant=51073757872427",
+   "url": "https://www.dooney.com/products/sweety-leather-crossbody-hobo-bswtt2395?variant=51156716585259",
    "was": 208.0
   },
   {
@@ -133551,76 +132848,6 @@
    "category": "Crossbody",
    "collection": "NFL",
    "colors": [
-    "French Blue"
-   ],
-   "first_seen": "2026-12-02",
-   "history": [
-    [
-     "2026-12-02",
-     119.0
-    ],
-    [
-     "2026-12-03",
-     119.0
-    ],
-    [
-     "2026-12-04",
-     119.0
-    ],
-    [
-     "2026-12-05",
-     119.0
-    ],
-    [
-     "2026-12-06",
-     119.0
-    ],
-    [
-     "2026-12-07",
-     119.0
-    ],
-    [
-     "2026-12-08",
-     119.0
-    ],
-    [
-     "2026-12-09",
-     119.0
-    ],
-    [
-     "2026-12-10",
-     119.0
-    ],
-    [
-     "2026-12-11",
-     119.0
-    ],
-    [
-     "2026-12-12",
-     119.0
-    ],
-    [
-     "2026-12-13",
-     119.0
-    ]
-   ],
-   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B2026G_5GFBPATNBILL.jpg?v=1792600876",
-   "in_stock": true,
-   "key": "www.dooney.com:nfl-bills-lola-pouchette-bhfbi2026",
-   "material": "Leather",
-   "new": false,
-   "pct_off": 52,
-   "price": 119.0,
-   "store": "Dooney & Bourke",
-   "title": "NFL Bills Lola Pouchette",
-   "url": "https://www.dooney.com/products/nfl-bills-lola-pouchette-bhfbi2026?variant=53364783612203",
-   "was": 248.0
-  },
-  {
-   "brand": "Dooney & Bourke",
-   "category": "Crossbody",
-   "collection": "NFL",
-   "colors": [
     "Fog"
    ],
    "first_seen": "2026-12-02",
@@ -133752,7 +132979,7 @@
    "pct_off": 52,
    "price": 119.0,
    "store": "Dooney & Bourke",
-   "title": "NFL 49ers Lola Pouchette",
+   "title": "NFL 49ERS Lola Pouchette",
    "url": "https://www.dooney.com/products/nfl-49ers-lola-pouchette-bhfft2026?variant=53364785742123",
    "was": 248.0
   },
@@ -140095,7 +139322,6 @@
     "Bone",
     "Brown Tmoro",
     "Caramel",
-    "Elephant",
     "Fog",
     "Glacier Blue",
     "Midnight Blue",
@@ -145193,7 +144419,6 @@
     "Bone",
     "Caramel",
     "Jeans",
-    "Olive",
     "Red",
     "Sand"
    ],
@@ -145248,7 +144473,7 @@
      99.0
     ]
    ],
-   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B2622G_AWOLPATN.jpg?v=1767755069",
+   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B2622G_AWSDPATN.jpg?v=1779131641",
    "in_stock": true,
    "key": "www.dooney.com:pebble-grain-barrel-crossbody-20-r2622",
    "material": "Leather",
@@ -145257,7 +144482,7 @@
    "price": 99.0,
    "store": "Dooney & Bourke",
    "title": "Pebble Grain Barrel Crossbody 20",
-   "url": "https://www.dooney.com/products/pebble-grain-barrel-crossbody-20-r2622?variant=51701793227051",
+   "url": "https://www.dooney.com/products/pebble-grain-barrel-crossbody-20-r2622?variant=53364823949611",
    "was": 198.0
   },
   {
@@ -148572,8 +147797,7 @@
    "category": "Crossbody",
    "collection": "",
    "colors": [
-    "Ecru",
-    "Navy"
+    "Ecru"
    ],
    "first_seen": "2026-11-30",
    "history": [
@@ -148634,7 +147858,7 @@
      149.0
     ]
    ],
-   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B1725D_SCNVSCNV.jpg?v=1753417801",
+   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B1725D_SCECSCEC.jpg?v=1753417806",
    "in_stock": true,
    "key": "www.dooney.com:florentine-letter-carrier-8l1725",
    "material": "Leather",
@@ -148643,7 +147867,7 @@
    "price": 149.0,
    "store": "Dooney & Bourke",
    "title": "Florentine Letter Carrier",
-   "url": "https://www.dooney.com/products/florentine-letter-carrier-8l1725?variant=51073732182315",
+   "url": "https://www.dooney.com/products/florentine-letter-carrier-8l1725?variant=51073732215083",
    "was": 298.0
   },
   {
@@ -150240,6 +149464,7 @@
     "Black",
     "Black Black",
     "Bone",
+    "Brown Tmoro",
     "Caramel",
     "Midnight Blue",
     "Olive",
@@ -150793,9 +150018,7 @@
     "Black",
     "Brown",
     "Coral",
-    "Cream",
-    "Slate",
-    "Smoke"
+    "Cream"
    ],
    "first_seen": "2026-11-30",
    "history": [
@@ -150874,7 +150097,6 @@
    "collection": "",
    "colors": [
     "Black Black",
-    "Navy",
     "Olive",
     "Wheat"
    ],
@@ -150957,9 +150179,7 @@
     "Black",
     "Brown",
     "Coral",
-    "Cream",
-    "Slate",
-    "Smoke"
+    "Cream"
    ],
    "first_seen": "2026-11-30",
    "history": [
@@ -160865,10 +160085,8 @@
    "category": "Wallet",
    "collection": "",
    "colors": [
-    "Bordeaux",
     "Charcoal",
     "Chestnut",
-    "Ivy",
     "Natural",
     "Navy",
     "Teal"
@@ -161035,7 +160253,6 @@
     "Black",
     "Black Black",
     "Bone",
-    "Brown Tmoro",
     "Caramel",
     "Jeans",
     "Midnight Blue",
@@ -161103,7 +160320,7 @@
      99.0
     ]
    ],
-   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/W0507G_AWBMPATN.jpg?v=1753420361",
+   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/W0507G_AWRDPATN.jpg?v=1753420357",
    "in_stock": true,
    "key": "www.dooney.com:pebble-grain-continental-clutch-zr507",
    "material": "Leather",
@@ -161112,7 +160329,7 @@
    "price": 99.0,
    "store": "Dooney & Bourke",
    "title": "Pebble Grain Continental Clutch",
-   "url": "https://www.dooney.com/products/pebble-grain-continental-clutch-zr507?variant=51073828127019",
+   "url": "https://www.dooney.com/products/pebble-grain-continental-clutch-zr507?variant=51073828094251",
    "was": 188.0
   },
   {
@@ -161302,87 +160519,6 @@
    "store": "Dooney & Bourke",
    "title": "Maple Leaf Continental Wallet",
    "url": "https://www.dooney.com/products/maple-leaf-continental-wallet-wmplf0342?variant=53364833943851",
-   "was": 188.0
-  },
-  {
-   "brand": "Dooney & Bourke",
-   "category": "Wallet",
-   "collection": "",
-   "colors": [
-    "Amber",
-    "Elephant",
-    "Forest",
-    "Fuchsia"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     99.0
-    ],
-    [
-     "2026-12-01",
-     99.0
-    ],
-    [
-     "2026-12-02",
-     99.0
-    ],
-    [
-     "2026-12-03",
-     99.0
-    ],
-    [
-     "2026-12-04",
-     99.0
-    ],
-    [
-     "2026-12-05",
-     99.0
-    ],
-    [
-     "2026-12-06",
-     99.0
-    ],
-    [
-     "2026-12-07",
-     99.0
-    ],
-    [
-     "2026-12-08",
-     99.0
-    ],
-    [
-     "2026-12-09",
-     99.0
-    ],
-    [
-     "2026-12-10",
-     99.0
-    ],
-    [
-     "2026-12-11",
-     99.0
-    ],
-    [
-     "2026-12-12",
-     99.0
-    ],
-    [
-     "2026-12-13",
-     99.0
-    ]
-   ],
-   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/W0507G_OTAROTAR.jpg?v=1776370822",
-   "in_stock": false,
-   "key": "www.dooney.com:ostrich-continental-clutch-wostl0507",
-   "material": "Leather",
-   "new": false,
-   "pct_off": 47,
-   "price": 99.0,
-   "store": "Dooney & Bourke",
-   "title": "Ostrich Continental Clutch",
-   "url": "https://www.dooney.com/products/ostrich-continental-clutch-wostl0507?variant=51073925021995",
    "was": 188.0
   },
   {
@@ -161615,76 +160751,6 @@
    "store": "Dooney & Bourke",
    "title": "Collegiate Texas A&M University Continental Clutch",
    "url": "https://www.dooney.com/products/collegiate-texas-a-m-university-continental-clutch-wasam0507?variant=53364792099115",
-   "was": 188.0
-  },
-  {
-   "brand": "Dooney & Bourke",
-   "category": "Wallet",
-   "collection": "Collegiate",
-   "colors": [
-    "Green"
-   ],
-   "first_seen": "2026-12-02",
-   "history": [
-    [
-     "2026-12-02",
-     99.0
-    ],
-    [
-     "2026-12-03",
-     99.0
-    ],
-    [
-     "2026-12-04",
-     99.0
-    ],
-    [
-     "2026-12-05",
-     99.0
-    ],
-    [
-     "2026-12-06",
-     99.0
-    ],
-    [
-     "2026-12-07",
-     99.0
-    ],
-    [
-     "2026-12-08",
-     99.0
-    ],
-    [
-     "2026-12-09",
-     99.0
-    ],
-    [
-     "2026-12-10",
-     99.0
-    ],
-    [
-     "2026-12-11",
-     99.0
-    ],
-    [
-     "2026-12-12",
-     99.0
-    ],
-    [
-     "2026-12-13",
-     99.0
-    ]
-   ],
-   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/W0507M_AAGRPATNMIA0.jpg?v=1753422292",
-   "in_stock": false,
-   "key": "www.dooney.com:collegiate-university-of-miami-continental-clutch-wasmm0507",
-   "material": "Fabric",
-   "new": false,
-   "pct_off": 47,
-   "price": 99.0,
-   "store": "Dooney & Bourke",
-   "title": "Collegiate University of Miami Continental Clutch",
-   "url": "https://www.dooney.com/products/collegiate-university-of-miami-continental-clutch-wasmm0507?variant=51073760592171",
    "was": 188.0
   },
   {
@@ -163840,68 +162906,6 @@
   },
   {
    "brand": "Dooney & Bourke",
-   "category": "Tote",
-   "collection": "",
-   "colors": [
-    "Chamois"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     199.0
-    ],
-    [
-     "2026-12-01",
-     199.0
-    ],
-    [
-     "2026-12-02",
-     199.0
-    ],
-    [
-     "2026-12-04",
-     199.0
-    ],
-    [
-     "2026-12-08",
-     199.0
-    ],
-    [
-     "2026-12-09",
-     199.0
-    ],
-    [
-     "2026-12-10",
-     199.0
-    ],
-    [
-     "2026-12-11",
-     199.0
-    ],
-    [
-     "2026-12-12",
-     199.0
-    ],
-    [
-     "2026-12-13",
-     199.0
-    ]
-   ],
-   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B1521G_SUCHPATN.jpg?v=1778741158",
-   "in_stock": true,
-   "key": "www.dooney.com:suede-tote-bsued1521",
-   "material": "Leather",
-   "new": false,
-   "pct_off": 47,
-   "price": 199.0,
-   "store": "Dooney & Bourke",
-   "title": "Suede Tote",
-   "url": "https://www.dooney.com/products/suede-tote-bsued1521?variant=53364837155115",
-   "was": 378.0
-  },
-  {
-   "brand": "Dooney & Bourke",
    "category": "Satchel",
    "collection": "",
    "colors": [
@@ -165340,6 +164344,84 @@
    "category": "Crossbody",
    "collection": "",
    "colors": [
+    "Light Blue"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     89.0
+    ],
+    [
+     "2026-12-01",
+     89.0
+    ],
+    [
+     "2026-12-02",
+     99.0
+    ],
+    [
+     "2026-12-03",
+     99.0
+    ],
+    [
+     "2026-12-04",
+     89.0
+    ],
+    [
+     "2026-12-05",
+     89.0
+    ],
+    [
+     "2026-12-06",
+     89.0
+    ],
+    [
+     "2026-12-07",
+     89.0
+    ],
+    [
+     "2026-12-08",
+     89.0
+    ],
+    [
+     "2026-12-09",
+     129.0
+    ],
+    [
+     "2026-12-10",
+     129.0
+    ],
+    [
+     "2026-12-11",
+     89.0
+    ],
+    [
+     "2026-12-12",
+     89.0
+    ],
+    [
+     "2026-12-13",
+     129.0
+    ]
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B2519G_INOYPATN.jpg?v=1753422710",
+   "in_stock": true,
+   "key": "www.dooney.com:nylon-small-kimberly-crossbody-in2519",
+   "material": "Fabric",
+   "new": false,
+   "pct_off": 46,
+   "price": 129.0,
+   "store": "Dooney & Bourke",
+   "title": "Nylon Small Kimberly Crossbody",
+   "url": "https://www.dooney.com/products/nylon-small-kimberly-crossbody-in2519?variant=51073822884139",
+   "was": 238.0
+  },
+  {
+   "brand": "Dooney & Bourke",
+   "category": "Crossbody",
+   "collection": "",
+   "colors": [
     "Azure",
     "Black",
     "Brown Tmoro",
@@ -165491,7 +164573,7 @@
    "pct_off": 46,
    "price": 139.0,
    "store": "ILoveDooney",
-   "title": "NFL 49ERS Suki Crossbody",
+   "title": "NFL 49ers Suki Crossbody",
    "url": "https://www.ilovedooney.com/products/nfl-49ers-suki-crossbody-bgfft1696?variant=53753967214883",
    "was": 258.0
   },
@@ -166556,76 +165638,6 @@
    "store": "Dooney & Bourke",
    "title": "MLB Yankees Front Zip Crossbody",
    "url": "https://www.dooney.com/products/mlb-yankees-front-zip-crossbody-bngyk2319?variant=51182399619371",
-   "was": 278.0
-  },
-  {
-   "brand": "Dooney & Bourke",
-   "category": "Crossbody",
-   "collection": "NFL",
-   "colors": [
-    "Green"
-   ],
-   "first_seen": "2026-12-02",
-   "history": [
-    [
-     "2026-12-02",
-     149.0
-    ],
-    [
-     "2026-12-03",
-     149.0
-    ],
-    [
-     "2026-12-04",
-     149.0
-    ],
-    [
-     "2026-12-05",
-     149.0
-    ],
-    [
-     "2026-12-06",
-     149.0
-    ],
-    [
-     "2026-12-07",
-     149.0
-    ],
-    [
-     "2026-12-08",
-     149.0
-    ],
-    [
-     "2026-12-09",
-     149.0
-    ],
-    [
-     "2026-12-10",
-     149.0
-    ],
-    [
-     "2026-12-11",
-     149.0
-    ],
-    [
-     "2026-12-12",
-     149.0
-    ],
-    [
-     "2026-12-13",
-     149.0
-    ]
-   ],
-   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B2319G_2QGRPATNEAGL.jpg?v=1780687290",
-   "in_stock": true,
-   "key": "www.dooney.com:nfl-eagles-front-zip-crossbody-bgfea2319",
-   "material": "Fabric",
-   "new": false,
-   "pct_off": 46,
-   "price": 149.0,
-   "store": "Dooney & Bourke",
-   "title": "NFL Eagles Front Zip Crossbody",
-   "url": "https://www.dooney.com/products/nfl-eagles-front-zip-crossbody-bgfea2319?variant=53364808352043",
    "was": 278.0
   },
   {
@@ -168572,8 +167584,7 @@
     "Chestnut",
     "Ecru",
     "Natural",
-    "Navy",
-    "Red"
+    "Navy"
    ],
    "first_seen": "2026-11-30",
    "history": [
@@ -169774,68 +168785,6 @@
    "title": "Nylon Zip Pocket Tote",
    "url": "https://www.dooney.com/products/nylon-zip-pocket-tote-in2521?variant=51073795883307",
    "was": 218.0
-  },
-  {
-   "brand": "Dooney & Bourke",
-   "category": "Shoulder & Hobo",
-   "collection": "",
-   "colors": [
-    "Chocolate"
-   ],
-   "first_seen": "2026-12-04",
-   "history": [
-    [
-     "2026-12-04",
-     125.0
-    ],
-    [
-     "2026-12-05",
-     125.0
-    ],
-    [
-     "2026-12-06",
-     125.0
-    ],
-    [
-     "2026-12-07",
-     125.0
-    ],
-    [
-     "2026-12-08",
-     125.0
-    ],
-    [
-     "2026-12-09",
-     125.0
-    ],
-    [
-     "2026-12-10",
-     125.0
-    ],
-    [
-     "2026-12-11",
-     125.0
-    ],
-    [
-     "2026-12-12",
-     125.0
-    ],
-    [
-     "2026-12-13",
-     125.0
-    ]
-   ],
-   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B2620G_SUCKPACM.jpg?v=1766593220",
-   "in_stock": true,
-   "key": "www.ilovedooney.com:suede-clara-25-bsued2620",
-   "material": "Leather",
-   "new": false,
-   "pct_off": 45,
-   "price": 125.0,
-   "store": "ILoveDooney",
-   "title": "Suede Clara 25",
-   "url": "https://www.ilovedooney.com/products/suede-clara-25-bsued2620?variant=54601411625251",
-   "was": 228.0
   },
   {
    "brand": "Dooney & Bourke",
@@ -176234,84 +175183,6 @@
    "category": "Wallet",
    "collection": "MLB",
    "colors": [
-    "Red"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     77.35
-    ],
-    [
-     "2026-12-01",
-     77.35
-    ],
-    [
-     "2026-12-02",
-     119.0
-    ],
-    [
-     "2026-12-03",
-     119.0
-    ],
-    [
-     "2026-12-04",
-     119.0
-    ],
-    [
-     "2026-12-05",
-     119.0
-    ],
-    [
-     "2026-12-06",
-     119.0
-    ],
-    [
-     "2026-12-07",
-     119.0
-    ],
-    [
-     "2026-12-08",
-     119.0
-    ],
-    [
-     "2026-12-09",
-     119.0
-    ],
-    [
-     "2026-12-10",
-     119.0
-    ],
-    [
-     "2026-12-11",
-     119.0
-    ],
-    [
-     "2026-12-12",
-     119.0
-    ],
-    [
-     "2026-12-13",
-     119.0
-    ]
-   ],
-   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/W0126G_QURDPATNRDSX.jpg?v=1771946818",
-   "in_stock": true,
-   "key": "www.ilovedooney.com:mlb-red-sox-large-zip-around-wristlet-wngrs0126",
-   "material": "Fabric",
-   "new": false,
-   "pct_off": 43,
-   "price": 119.0,
-   "store": "ILoveDooney",
-   "title": "MLB Red Sox Large Zip Around Wristlet",
-   "url": "https://www.ilovedooney.com/products/mlb-red-sox-large-zip-around-wristlet-wngrs0126?variant=53924622500131",
-   "was": 208.0
-  },
-  {
-   "brand": "Dooney & Bourke",
-   "category": "Wallet",
-   "collection": "MLB",
-   "colors": [
     "Blue"
    ],
    "first_seen": "2026-11-30",
@@ -176663,6 +175534,88 @@
    "store": "ILoveDooney",
    "title": "NFL Bengals Triple Zip Crossbody",
    "url": "https://www.ilovedooney.com/products/nfl-bengals-triple-zip-crossbody-bhfbg0298?variant=53753614926115",
+   "was": 218.0
+  },
+  {
+   "brand": "Dooney & Bourke",
+   "category": "Wallet",
+   "collection": "",
+   "colors": [
+    "Black Black",
+    "Chestnut",
+    "Ecru",
+    "Natural",
+    "Navy"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     70.85
+    ],
+    [
+     "2026-12-01",
+     70.85
+    ],
+    [
+     "2026-12-02",
+     69.0
+    ],
+    [
+     "2026-12-03",
+     69.0
+    ],
+    [
+     "2026-12-04",
+     69.0
+    ],
+    [
+     "2026-12-05",
+     69.0
+    ],
+    [
+     "2026-12-06",
+     69.0
+    ],
+    [
+     "2026-12-07",
+     69.0
+    ],
+    [
+     "2026-12-08",
+     69.0
+    ],
+    [
+     "2026-12-09",
+     69.0
+    ],
+    [
+     "2026-12-10",
+     69.0
+    ],
+    [
+     "2026-12-11",
+     69.0
+    ],
+    [
+     "2026-12-12",
+     69.0
+    ],
+    [
+     "2026-12-13",
+     125.0
+    ]
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/W0507D_SCNASCNA.jpg?v=1770916010",
+   "in_stock": true,
+   "key": "www.ilovedooney.com:florentine-continental-clutch-9y507",
+   "material": "Leather",
+   "new": false,
+   "pct_off": 43,
+   "price": 125.0,
+   "store": "ILoveDooney",
+   "title": "Florentine Continental Clutch",
+   "url": "https://www.ilovedooney.com/products/florentine-continental-clutch-9y507?variant=53753761661219",
    "was": 218.0
   },
   {
@@ -179804,84 +178757,6 @@
    "title": "Nylon Carry All",
    "url": "https://www.ilovedooney.com/products/nylon-carry-all-in3835?variant=53924584948003",
    "was": 528.0
-  },
-  {
-   "brand": "Tory Burch",
-   "category": "Wallet",
-   "collection": "",
-   "colors": [
-    "Gray"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     99.0
-    ],
-    [
-     "2026-12-01",
-     99.0
-    ],
-    [
-     "2026-12-02",
-     99.0
-    ],
-    [
-     "2026-12-03",
-     99.0
-    ],
-    [
-     "2026-12-04",
-     99.0
-    ],
-    [
-     "2026-12-05",
-     99.0
-    ],
-    [
-     "2026-12-06",
-     99.0
-    ],
-    [
-     "2026-12-07",
-     99.0
-    ],
-    [
-     "2026-12-08",
-     99.0
-    ],
-    [
-     "2026-12-09",
-     99.0
-    ],
-    [
-     "2026-12-10",
-     99.0
-    ],
-    [
-     "2026-12-11",
-     99.0
-    ],
-    [
-     "2026-12-12",
-     99.0
-    ],
-    [
-     "2026-12-13",
-     99.0
-    ]
-   ],
-   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/kira-diamond-quilt-charm-zip-card-case-angle.TB_178205_020_SLANG.grid-374x425.jpg",
-   "in_stock": true,
-   "key": "www.toryburch.com:178205",
-   "material": "Leather",
-   "new": false,
-   "pct_off": 42,
-   "price": 99.0,
-   "store": "Tory Burch",
-   "title": "Kira Diamond Quilt Charm Zip Card Case",
-   "url": "https://www.toryburch.com/en-us/wallets-card-cases/card-cases/kira-diamond-quilt-charm-zip-card-case/178205.html?color=020",
-   "was": 170.0
   },
   {
    "brand": "Dooney & Bourke",
@@ -184832,7 +183707,7 @@
    "pct_off": 42,
    "price": 149.0,
    "store": "Dooney & Bourke",
-   "title": "NFL 49ERS Suki Crossbody",
+   "title": "NFL 49ers Suki Crossbody",
    "url": "https://www.dooney.com/products/nfl-49ers-suki-crossbody-bgfft1696?variant=51073848312107",
    "was": 258.0
   },
@@ -189452,7 +188327,6 @@
    "collection": "",
    "colors": [
     "Black Black",
-    "Bordeaux",
     "Charcoal",
     "Chestnut",
     "Ecru",
@@ -190454,7 +189328,6 @@
    "colors": [
     "Brown Tmoro",
     "Cherry",
-    "Coffee",
     "Desert",
     "Moss",
     "Mushroom",
@@ -196735,7 +195608,7 @@
     ]
    ],
    "image": "https://cdn.shopify.com/s/files/1/0334/6579/4604/files/5400923444-V1.jpg?v=1776703890",
-   "in_stock": false,
+   "in_stock": true,
    "key": "verabradley.com:sullivan-crossbody-5400923444",
    "material": "",
    "new": false,
@@ -198053,7 +196926,7 @@
     ]
    ],
    "image": "https://cdn.shopify.com/s/files/1/0334/6579/4604/files/5448623458-V1.jpg?v=1776703886",
-   "in_stock": false,
+   "in_stock": true,
    "key": "verabradley.com:mini-hathaway-tote-5448623458",
    "material": "",
    "new": false,
@@ -201437,7 +200310,7 @@
     ]
    ],
    "image": "https://cdn.shopify.com/s/files/1/0334/6579/4604/files/5029922510-V1.jpg?v=1776745513",
-   "in_stock": true,
+   "in_stock": false,
    "key": "verabradley.com:hathaway-tote-bag-5029922510",
    "material": "",
    "new": false,
@@ -211070,84 +209943,6 @@
    "category": "Crossbody",
    "collection": "NFL",
    "colors": [
-    "Black"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     100.75
-    ],
-    [
-     "2026-12-01",
-     100.75
-    ],
-    [
-     "2026-12-02",
-     155.0
-    ],
-    [
-     "2026-12-03",
-     155.0
-    ],
-    [
-     "2026-12-04",
-     155.0
-    ],
-    [
-     "2026-12-05",
-     155.0
-    ],
-    [
-     "2026-12-06",
-     155.0
-    ],
-    [
-     "2026-12-07",
-     155.0
-    ],
-    [
-     "2026-12-08",
-     155.0
-    ],
-    [
-     "2026-12-09",
-     155.0
-    ],
-    [
-     "2026-12-10",
-     155.0
-    ],
-    [
-     "2026-12-11",
-     155.0
-    ],
-    [
-     "2026-12-12",
-     155.0
-    ],
-    [
-     "2026-12-13",
-     155.0
-    ]
-   ],
-   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B1696G_QWBLPATNSTLR.jpg?v=1750866923",
-   "in_stock": true,
-   "key": "www.ilovedooney.com:nfl-steelers-suki-crossbody-bgfst1696",
-   "material": "Fabric",
-   "new": false,
-   "pct_off": 40,
-   "price": 155.0,
-   "store": "ILoveDooney",
-   "title": "NFL Steelers Suki Crossbody",
-   "url": "https://www.ilovedooney.com/products/nfl-steelers-suki-crossbody-bgfst1696?variant=53755573535011",
-   "was": 258.0
-  },
-  {
-   "brand": "Dooney & Bourke",
-   "category": "Crossbody",
-   "collection": "NFL",
-   "colors": [
     "Blue"
    ],
    "first_seen": "2026-11-30",
@@ -214121,6 +212916,32 @@
   },
   {
    "brand": "Tory Burch",
+   "category": "Crossbody",
+   "collection": "",
+   "colors": [
+    "Wild Thistle"
+   ],
+   "first_seen": "2026-12-13",
+   "history": [
+    [
+     "2026-12-13",
+     599.0
+    ]
+   ],
+   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/lee-radziwill-double-bucket-angle.TB_137341_500_SLANG.grid-374x425.jpg",
+   "in_stock": true,
+   "key": "www.toryburch.com:137341",
+   "material": "Leather",
+   "new": true,
+   "pct_off": 40,
+   "price": 599.0,
+   "store": "Tory Burch",
+   "title": "Lee Radziwill Double Bucket",
+   "url": "https://www.toryburch.com/en-us/handbags/crossbody-bags/lee-radziwill-double-bucket/137341.html?color=500",
+   "was": 998.0
+  },
+  {
+   "brand": "Tory Burch",
    "category": "Wallet",
    "collection": "",
    "colors": [
@@ -215204,84 +214025,6 @@
    "category": "Wallet",
    "collection": "",
    "colors": [
-    "Gray"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     129.0
-    ],
-    [
-     "2026-12-01",
-     129.0
-    ],
-    [
-     "2026-12-02",
-     129.0
-    ],
-    [
-     "2026-12-03",
-     129.0
-    ],
-    [
-     "2026-12-04",
-     129.0
-    ],
-    [
-     "2026-12-05",
-     129.0
-    ],
-    [
-     "2026-12-06",
-     129.0
-    ],
-    [
-     "2026-12-07",
-     129.0
-    ],
-    [
-     "2026-12-08",
-     129.0
-    ],
-    [
-     "2026-12-09",
-     129.0
-    ],
-    [
-     "2026-12-10",
-     129.0
-    ],
-    [
-     "2026-12-11",
-     129.0
-    ],
-    [
-     "2026-12-12",
-     129.0
-    ],
-    [
-     "2026-12-13",
-     129.0
-    ]
-   ],
-   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/small-kira-diamond-quilt-charm-zip-around-wallet-angle.TB_178204_020_SLANG.grid-374x425.jpg",
-   "in_stock": true,
-   "key": "www.toryburch.com:178204",
-   "material": "Leather",
-   "new": false,
-   "pct_off": 39,
-   "price": 129.0,
-   "store": "Tory Burch",
-   "title": "Small Kira Diamond Quilt Charm Zip-Around Wallet",
-   "url": "https://www.toryburch.com/en-us/wallets-card-cases/wallets/small-kira-diamond-quilt-charm-zip-around-wallet/178204.html?color=020",
-   "was": 210.0
-  },
-  {
-   "brand": "Tory Burch",
-   "category": "Wallet",
-   "collection": "",
-   "colors": [
     "Silver"
    ],
    "first_seen": "2026-11-30",
@@ -215431,6 +214174,84 @@
    "store": "Tory Burch",
    "title": "Small Leather Envelope Wallet",
    "url": "https://www.toryburch.com/en-us/wallets-card-cases/wallets/leather-envelope-small-wallet/169534.html?color=500",
+   "was": 210.0
+  },
+  {
+   "brand": "Tory Burch",
+   "category": "Wallet",
+   "collection": "",
+   "colors": [
+    "Gray"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     129.0
+    ],
+    [
+     "2026-12-01",
+     129.0
+    ],
+    [
+     "2026-12-02",
+     129.0
+    ],
+    [
+     "2026-12-03",
+     129.0
+    ],
+    [
+     "2026-12-04",
+     129.0
+    ],
+    [
+     "2026-12-05",
+     129.0
+    ],
+    [
+     "2026-12-06",
+     129.0
+    ],
+    [
+     "2026-12-07",
+     129.0
+    ],
+    [
+     "2026-12-08",
+     129.0
+    ],
+    [
+     "2026-12-09",
+     129.0
+    ],
+    [
+     "2026-12-10",
+     129.0
+    ],
+    [
+     "2026-12-11",
+     129.0
+    ],
+    [
+     "2026-12-12",
+     129.0
+    ],
+    [
+     "2026-12-13",
+     129.0
+    ]
+   ],
+   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/small-kira-diamond-quilt-charm-zip-around-wallet-angle.TB_178204_020_SLANG.grid-374x425.jpg",
+   "in_stock": true,
+   "key": "www.toryburch.com:178204",
+   "material": "Leather",
+   "new": false,
+   "pct_off": 39,
+   "price": 129.0,
+   "store": "Tory Burch",
+   "title": "Small Kira Diamond Quilt Charm Zip-Around Wallet",
+   "url": "https://www.toryburch.com/en-us/wallets-card-cases/wallets/small-kira-diamond-quilt-charm-zip-around-wallet/178204.html?color=020",
    "was": 210.0
   },
   {
@@ -215677,7 +214498,6 @@
    "colors": [
     "Black",
     "Bordeaux",
-    "Brown Tmoro",
     "Forest",
     "Jeans",
     "Red",
@@ -215742,7 +214562,7 @@
      139.0
     ]
    ],
-   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B2585G_H1BMPATN.jpg?v=1763050930",
+   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B2585G_H1BLPATN.jpg?v=1763050930",
    "in_stock": true,
    "key": "www.dooney.com:heritage-domed-crossbody-18-bheri2585",
    "material": "Leather",
@@ -215751,7 +214571,7 @@
    "price": 139.0,
    "store": "Dooney & Bourke",
    "title": "Heritage Domed Crossbody 18",
-   "url": "https://www.dooney.com/products/heritage-domed-crossbody-18-bheri2585?variant=51493299552555",
+   "url": "https://www.dooney.com/products/heritage-domed-crossbody-18-bheri2585?variant=51493299519787",
    "was": 228.0
   },
   {
@@ -218891,7 +217711,6 @@
    "collection": "",
    "colors": [
     "Black",
-    "Grey",
     "Tan"
    ],
    "first_seen": "2026-11-30",
@@ -220286,7 +219105,6 @@
    "colors": [
     "Aged Tan",
     "Black",
-    "Dark Carmine",
     "Mysteria Blue"
    ],
    "first_seen": "2026-11-30",
@@ -220369,8 +219187,7 @@
     "Black Black",
     "Chestnut",
     "Elephant",
-    "Natural",
-    "Red"
+    "Natural"
    ],
    "first_seen": "2026-11-30",
    "history": [
@@ -221062,7 +219879,7 @@
     ]
    ],
    "image": "https://cdn.shopify.com/s/files/1/0334/6579/4604/files/5333323459-V1.jpg?v=1776703893",
-   "in_stock": false,
+   "in_stock": true,
    "key": "verabradley.com:original-zip-hipster-5333323459",
    "material": "",
    "new": false,
@@ -221602,6 +220419,56 @@
    "was": 160.0
   },
   {
+   "brand": "Tory Burch",
+   "category": "Wallet",
+   "collection": "",
+   "colors": [
+    "Light Granite"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     99.0
+    ],
+    [
+     "2026-12-01",
+     99.0
+    ],
+    [
+     "2026-12-04",
+     99.0
+    ],
+    [
+     "2026-12-06",
+     99.0
+    ],
+    [
+     "2026-12-10",
+     99.0
+    ],
+    [
+     "2026-12-12",
+     99.0
+    ],
+    [
+     "2026-12-13",
+     99.0
+    ]
+   ],
+   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/small-robinson-pebbled-wallet-angle.TB_165002_020_SLANG.grid-374x425.jpg",
+   "in_stock": true,
+   "key": "www.toryburch.com:165002",
+   "material": "Leather",
+   "new": false,
+   "pct_off": 38,
+   "price": 99.0,
+   "store": "Tory Burch",
+   "title": "Small Robinson Pebbled Wallet",
+   "url": "https://www.toryburch.com/en-us/wallets-card-cases/wallets/small-robinson-pebbled-wallet/165002.html?color=020",
+   "was": 160.0
+  },
+  {
    "brand": "Dooney & Bourke",
    "category": "Crossbody",
    "collection": "",
@@ -221927,7 +220794,6 @@
    "colors": [
     "Caramel",
     "Elephant",
-    "Kelly Green",
     "Marine"
    ],
    "first_seen": "2026-11-30",
@@ -225582,84 +224448,6 @@
    "title": "NFL Panthers Small Zip Crossbody",
    "url": "https://www.dooney.com/products/nfl-panthers-small-zip-crossbody-bsnpa1915?variant=51073895891243",
    "was": 258.0
-  },
-  {
-   "brand": "Dooney & Bourke",
-   "category": "Tote",
-   "collection": "",
-   "colors": [
-    "Fuchsia"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     107.25
-    ],
-    [
-     "2026-12-01",
-     107.25
-    ],
-    [
-     "2026-12-02",
-     165.0
-    ],
-    [
-     "2026-12-03",
-     165.0
-    ],
-    [
-     "2026-12-04",
-     165.0
-    ],
-    [
-     "2026-12-05",
-     165.0
-    ],
-    [
-     "2026-12-06",
-     165.0
-    ],
-    [
-     "2026-12-07",
-     165.0
-    ],
-    [
-     "2026-12-08",
-     165.0
-    ],
-    [
-     "2026-12-09",
-     165.0
-    ],
-    [
-     "2026-12-10",
-     165.0
-    ],
-    [
-     "2026-12-11",
-     165.0
-    ],
-    [
-     "2026-12-12",
-     165.0
-    ],
-    [
-     "2026-12-13",
-     165.0
-    ]
-   ],
-   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B1852G_RVFHPANA.jpg?v=1778740159",
-   "in_stock": true,
-   "key": "www.ilovedooney.com:db-retro-small-tote-bdbrt1852",
-   "material": "",
-   "new": false,
-   "pct_off": 38,
-   "price": 165.0,
-   "store": "ILoveDooney",
-   "title": "DB Retro Small Tote",
-   "url": "https://www.ilovedooney.com/products/db-retro-small-tote-bdbrt1852?variant=55082442948899",
-   "was": 268.0
   },
   {
    "brand": "Dooney & Bourke",
@@ -237570,6 +236358,7 @@
    "collection": "",
    "colors": [
     "Blue",
+    "Bone",
     "Clementine",
     "Fog",
     "Orchid",
@@ -243336,7 +242125,6 @@
    "colors": [
     "Black",
     "Dove Gray",
-    "Rose",
     "Tiramisu",
     "Wild Mushroom"
    ],
@@ -246431,6 +245219,85 @@
   },
   {
    "brand": "Tory Burch",
+   "category": "Tote",
+   "collection": "",
+   "colors": [
+    "Cassia",
+    "Wild Leaves"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     319.0
+    ],
+    [
+     "2026-12-01",
+     319.0
+    ],
+    [
+     "2026-12-02",
+     319.0
+    ],
+    [
+     "2026-12-03",
+     319.0
+    ],
+    [
+     "2026-12-04",
+     319.0
+    ],
+    [
+     "2026-12-05",
+     319.0
+    ],
+    [
+     "2026-12-06",
+     319.0
+    ],
+    [
+     "2026-12-07",
+     319.0
+    ],
+    [
+     "2026-12-08",
+     319.0
+    ],
+    [
+     "2026-12-09",
+     319.0
+    ],
+    [
+     "2026-12-10",
+     319.0
+    ],
+    [
+     "2026-12-11",
+     319.0
+    ],
+    [
+     "2026-12-12",
+     319.0
+    ],
+    [
+     "2026-12-13",
+     319.0
+    ]
+   ],
+   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/small-raffia-embroidered-tote-angle.TB_154878_708_SLANG.grid-374x425.jpg",
+   "in_stock": true,
+   "key": "www.toryburch.com:154878",
+   "material": "Fabric",
+   "new": false,
+   "pct_off": 36,
+   "price": 319.0,
+   "store": "Tory Burch",
+   "title": "Small Raffia Embroidered Tote",
+   "url": "https://www.toryburch.com/en-us/handbags/tote-bags/small-raffia-embroidered-tote/154878.html?color=708",
+   "was": 498.0
+  },
+  {
+   "brand": "Tory Burch",
    "category": "Shoulder & Hobo",
    "collection": "",
    "colors": [
@@ -246509,85 +245376,6 @@
    "title": "Leather Hobo Bag",
    "url": "https://www.toryburch.com/en-us/handbags/hobo-bags/romy-hobo-bag/170964.html?color=001",
    "was": 495.0
-  },
-  {
-   "brand": "Tory Burch",
-   "category": "Tote",
-   "collection": "",
-   "colors": [
-    "Cassia",
-    "Wild Leaves"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     319.0
-    ],
-    [
-     "2026-12-01",
-     319.0
-    ],
-    [
-     "2026-12-02",
-     319.0
-    ],
-    [
-     "2026-12-03",
-     319.0
-    ],
-    [
-     "2026-12-04",
-     319.0
-    ],
-    [
-     "2026-12-05",
-     319.0
-    ],
-    [
-     "2026-12-06",
-     319.0
-    ],
-    [
-     "2026-12-07",
-     319.0
-    ],
-    [
-     "2026-12-08",
-     319.0
-    ],
-    [
-     "2026-12-09",
-     319.0
-    ],
-    [
-     "2026-12-10",
-     319.0
-    ],
-    [
-     "2026-12-11",
-     319.0
-    ],
-    [
-     "2026-12-12",
-     319.0
-    ],
-    [
-     "2026-12-13",
-     319.0
-    ]
-   ],
-   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/small-raffia-embroidered-tote-angle.TB_154878_708_SLANG.grid-374x425.jpg",
-   "in_stock": true,
-   "key": "www.toryburch.com:154878",
-   "material": "Fabric",
-   "new": false,
-   "pct_off": 36,
-   "price": 319.0,
-   "store": "Tory Burch",
-   "title": "Small Raffia Embroidered Tote",
-   "url": "https://www.toryburch.com/en-us/handbags/tote-bags/small-raffia-embroidered-tote/154878.html?color=708",
-   "was": 498.0
   },
   {
    "brand": "Dooney & Bourke",
@@ -255034,8 +253822,69 @@
    "category": "Crossbody",
    "collection": "",
    "colors": [
+    "Black"
+   ],
+   "first_seen": "2026-12-04",
+   "history": [
+    [
+     "2026-12-04",
+     259.0
+    ],
+    [
+     "2026-12-05",
+     259.0
+    ],
+    [
+     "2026-12-06",
+     259.0
+    ],
+    [
+     "2026-12-07",
+     259.0
+    ],
+    [
+     "2026-12-08",
+     259.0
+    ],
+    [
+     "2026-12-09",
+     259.0
+    ],
+    [
+     "2026-12-10",
+     259.0
+    ],
+    [
+     "2026-12-11",
+     259.0
+    ],
+    [
+     "2026-12-12",
+     259.0
+    ],
+    [
+     "2026-12-13",
+     259.0
+    ]
+   ],
+   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/pebble-envelope-chain-wallet-angle.TB_174923_001_SLANG.grid-374x425.jpg",
+   "in_stock": true,
+   "key": "www.toryburch.com:174923",
+   "material": "Leather",
+   "new": false,
+   "pct_off": 35,
+   "price": 259.0,
+   "store": "Tory Burch",
+   "title": "Pebble Envelope Chain Wallet",
+   "url": "https://www.toryburch.com/en-us/handbags/mini-bags/pebble-envelope-chain-wallet/174923.html?color=001",
+   "was": 400.0
+  },
+  {
+   "brand": "Tory Burch",
+   "category": "Crossbody",
+   "collection": "",
+   "colors": [
     "Biscotti",
-    "Dark Kale",
     "Warm White"
    ],
    "first_seen": "2026-11-30",
@@ -255099,68 +253948,6 @@
    "store": "Tory Burch",
    "title": "Pebble Envelope Chain Wallet",
    "url": "https://www.toryburch.com/en-us/handbags/mini-bags/pebble-envelope-chain-wallet/169529.html?color=100",
-   "was": 400.0
-  },
-  {
-   "brand": "Tory Burch",
-   "category": "Crossbody",
-   "collection": "",
-   "colors": [
-    "Black"
-   ],
-   "first_seen": "2026-12-04",
-   "history": [
-    [
-     "2026-12-04",
-     259.0
-    ],
-    [
-     "2026-12-05",
-     259.0
-    ],
-    [
-     "2026-12-06",
-     259.0
-    ],
-    [
-     "2026-12-07",
-     259.0
-    ],
-    [
-     "2026-12-08",
-     259.0
-    ],
-    [
-     "2026-12-09",
-     259.0
-    ],
-    [
-     "2026-12-10",
-     259.0
-    ],
-    [
-     "2026-12-11",
-     259.0
-    ],
-    [
-     "2026-12-12",
-     259.0
-    ],
-    [
-     "2026-12-13",
-     259.0
-    ]
-   ],
-   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/pebble-envelope-chain-wallet-angle.TB_174923_001_SLANG.grid-374x425.jpg",
-   "in_stock": true,
-   "key": "www.toryburch.com:174923",
-   "material": "Leather",
-   "new": false,
-   "pct_off": 35,
-   "price": 259.0,
-   "store": "Tory Burch",
-   "title": "Pebble Envelope Chain Wallet",
-   "url": "https://www.toryburch.com/en-us/handbags/mini-bags/pebble-envelope-chain-wallet/174923.html?color=001",
    "was": 400.0
   },
   {
@@ -258514,86 +257301,6 @@
    "collection": "",
    "colors": [
     "Aged Tan",
-    "Black",
-    "Light Cream"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     279.0
-    ],
-    [
-     "2026-12-01",
-     279.0
-    ],
-    [
-     "2026-12-02",
-     279.0
-    ],
-    [
-     "2026-12-03",
-     279.0
-    ],
-    [
-     "2026-12-04",
-     279.0
-    ],
-    [
-     "2026-12-05",
-     279.0
-    ],
-    [
-     "2026-12-06",
-     279.0
-    ],
-    [
-     "2026-12-07",
-     279.0
-    ],
-    [
-     "2026-12-08",
-     279.0
-    ],
-    [
-     "2026-12-09",
-     279.0
-    ],
-    [
-     "2026-12-10",
-     279.0
-    ],
-    [
-     "2026-12-11",
-     279.0
-    ],
-    [
-     "2026-12-12",
-     279.0
-    ],
-    [
-     "2026-12-13",
-     279.0
-    ]
-   ],
-   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/robinson-satchel-angle.TB_183102_250_SLANG.grid-374x425.jpg",
-   "in_stock": true,
-   "key": "www.toryburch.com:183102",
-   "material": "Leather",
-   "new": false,
-   "pct_off": 34,
-   "price": 279.0,
-   "store": "Tory Burch",
-   "title": "Robinson Satchel",
-   "url": "https://www.toryburch.com/en-us/handbags/satchels/robinson-satchel/183102.html?color=250",
-   "was": 425.0
-  },
-  {
-   "brand": "Tory Burch",
-   "category": "Satchel",
-   "collection": "",
-   "colors": [
-    "Aged Tan",
     "Dark Carmine",
     "Steel Blue"
    ],
@@ -258666,6 +257373,85 @@
    "store": "Tory Burch",
    "title": "Robinson Satchel",
    "url": "https://www.toryburch.com/en-us/handbags/satchels/robinson-satchel/190047.html?color=200",
+   "was": 425.0
+  },
+  {
+   "brand": "Tory Burch",
+   "category": "Satchel",
+   "collection": "",
+   "colors": [
+    "Aged Tan",
+    "Black"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     279.0
+    ],
+    [
+     "2026-12-01",
+     279.0
+    ],
+    [
+     "2026-12-02",
+     279.0
+    ],
+    [
+     "2026-12-03",
+     279.0
+    ],
+    [
+     "2026-12-04",
+     279.0
+    ],
+    [
+     "2026-12-05",
+     279.0
+    ],
+    [
+     "2026-12-06",
+     279.0
+    ],
+    [
+     "2026-12-07",
+     279.0
+    ],
+    [
+     "2026-12-08",
+     279.0
+    ],
+    [
+     "2026-12-09",
+     279.0
+    ],
+    [
+     "2026-12-10",
+     279.0
+    ],
+    [
+     "2026-12-11",
+     279.0
+    ],
+    [
+     "2026-12-12",
+     279.0
+    ],
+    [
+     "2026-12-13",
+     279.0
+    ]
+   ],
+   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/robinson-satchel-angle.TB_183102_001_SLANG.grid-374x425.jpg",
+   "in_stock": true,
+   "key": "www.toryburch.com:183102",
+   "material": "Leather",
+   "new": false,
+   "pct_off": 34,
+   "price": 279.0,
+   "store": "Tory Burch",
+   "title": "Robinson Satchel",
+   "url": "https://www.toryburch.com/en-us/handbags/satchels/robinson-satchel/183102.html?color=001",
    "was": 425.0
   },
   {
@@ -270482,7 +269268,6 @@
    "collection": "",
    "colors": [
     "Black",
-    "Elephant",
     "Grass",
     "Marine",
     "Neon Yellow",
@@ -270539,7 +269324,7 @@
      119.0
     ]
    ],
-   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B0018G_6LEL6LEL.jpg?v=1757615893",
+   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B0018G_6LGS6LGS.jpg?v=1760553070",
    "in_stock": true,
    "key": "www.dooney.com:lucca-leather-ginger-crossbody-bluca0018",
    "material": "Leather",
@@ -270548,7 +269333,7 @@
    "price": 119.0,
    "store": "Dooney & Bourke",
    "title": "Lucca Leather Ginger Crossbody",
-   "url": "https://www.dooney.com/products/lucca-leather-ginger-crossbody-bluca0018?variant=51073961296171",
+   "url": "https://www.dooney.com/products/lucca-leather-ginger-crossbody-bluca0018?variant=51073961623851",
    "was": 178.0
   },
   {
@@ -277494,7 +276279,7 @@
    "pct_off": 33,
    "price": 219.0,
    "store": "ILoveDooney",
-   "title": "NFL 49ers Zip Tote",
+   "title": "NFL 49ERS Zip Tote",
    "url": "https://www.ilovedooney.com/products/nfl-49ers-zip-tote-bgfft1854?variant=53753626132771",
    "was": 328.0
   },
@@ -279250,7 +278035,6 @@
    "collection": "",
    "colors": [
     "Black",
-    "Brown Tmoro",
     "Caramel",
     "Desert",
     "Elephant",
@@ -279896,7 +278680,6 @@
    "category": "Satchel",
    "collection": "",
    "colors": [
-    "Brown Tmoro",
     "Desert"
    ],
    "first_seen": "2026-11-30",
@@ -280052,84 +278835,6 @@
    "was": 368.0
   },
   {
-   "brand": "Dooney & Bourke",
-   "category": "Satchel",
-   "collection": "",
-   "colors": [
-    "Pink"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     174.85
-    ],
-    [
-     "2026-12-01",
-     174.85
-    ],
-    [
-     "2026-12-02",
-     269.0
-    ],
-    [
-     "2026-12-03",
-     269.0
-    ],
-    [
-     "2026-12-04",
-     269.0
-    ],
-    [
-     "2026-12-05",
-     269.0
-    ],
-    [
-     "2026-12-06",
-     269.0
-    ],
-    [
-     "2026-12-07",
-     269.0
-    ],
-    [
-     "2026-12-08",
-     269.0
-    ],
-    [
-     "2026-12-09",
-     269.0
-    ],
-    [
-     "2026-12-10",
-     269.0
-    ],
-    [
-     "2026-12-11",
-     269.0
-    ],
-    [
-     "2026-12-12",
-     269.0
-    ],
-    [
-     "2026-12-13",
-     269.0
-    ]
-   ],
-   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B1930G_XDPKPANA.jpg?v=1764886716",
-   "in_stock": true,
-   "key": "www.ilovedooney.com:hydrangea-basketweave-zip-satchel-bhybw1930",
-   "material": "Fabric",
-   "new": false,
-   "pct_off": 32,
-   "price": 269.0,
-   "store": "ILoveDooney",
-   "title": "Hydrangea Basketweave Zip Satchel",
-   "url": "https://www.ilovedooney.com/products/hydrangea-basketweave-zip-satchel-bhybw1930?variant=53962141565219",
-   "was": 398.0
-  },
-  {
    "brand": "Tory Burch",
    "category": "Crossbody",
    "collection": "",
@@ -280206,62 +278911,6 @@
    "title": "Fleming Denim-Print Suede Phone Crossbody",
    "url": "https://www.toryburch.com/en-us/handbags/mini-bags/fleming-denim-print-suede-phone-crossbody/167746.html?color=426",
    "was": 440.0
-  },
-  {
-   "brand": "Dooney & Bourke",
-   "category": "Shoulder & Hobo",
-   "collection": "",
-   "colors": [
-    "Chestnut",
-    "Ivy",
-    "Red"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     379.0
-    ],
-    [
-     "2026-12-01",
-     379.0
-    ],
-    [
-     "2026-12-08",
-     379.0
-    ],
-    [
-     "2026-12-09",
-     379.0
-    ],
-    [
-     "2026-12-10",
-     379.0
-    ],
-    [
-     "2026-12-11",
-     379.0
-    ],
-    [
-     "2026-12-12",
-     379.0
-    ],
-    [
-     "2026-12-13",
-     379.0
-    ]
-   ],
-   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B1284D_SCCSPABM.jpg?v=1753417283",
-   "in_stock": false,
-   "key": "www.dooney.com:florentine-buckley-bag-8m284",
-   "material": "Leather",
-   "new": false,
-   "pct_off": 32,
-   "price": 379.0,
-   "store": "Dooney & Bourke",
-   "title": "Florentine Buckley Bag",
-   "url": "https://www.dooney.com/products/florentine-buckley-bag-8m284?variant=51073650753835",
-   "was": 558.0
   },
   {
    "brand": "Dooney & Bourke",
@@ -281618,84 +280267,6 @@
    "store": "ILoveDooney",
    "title": "Collegiate University of Alabama Continental Clutch",
    "url": "https://www.ilovedooney.com/products/collegiate-university-of-alabama-continental-clutch-wasal0507?variant=53924232364323",
-   "was": 188.0
-  },
-  {
-   "brand": "Dooney & Bourke",
-   "category": "Wallet",
-   "collection": "Collegiate",
-   "colors": [
-    "Green"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     83.85
-    ],
-    [
-     "2026-12-01",
-     83.85
-    ],
-    [
-     "2026-12-02",
-     129.0
-    ],
-    [
-     "2026-12-03",
-     129.0
-    ],
-    [
-     "2026-12-04",
-     129.0
-    ],
-    [
-     "2026-12-05",
-     129.0
-    ],
-    [
-     "2026-12-06",
-     129.0
-    ],
-    [
-     "2026-12-07",
-     129.0
-    ],
-    [
-     "2026-12-08",
-     129.0
-    ],
-    [
-     "2026-12-09",
-     129.0
-    ],
-    [
-     "2026-12-10",
-     129.0
-    ],
-    [
-     "2026-12-11",
-     129.0
-    ],
-    [
-     "2026-12-12",
-     129.0
-    ],
-    [
-     "2026-12-13",
-     129.0
-    ]
-   ],
-   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/W0507M_AAGRPATNMIA0.jpg?v=1750869679",
-   "in_stock": false,
-   "key": "www.ilovedooney.com:collegiate-university-of-miami-continental-clutch-wasmm0507",
-   "material": "Fabric",
-   "new": false,
-   "pct_off": 31,
-   "price": 129.0,
-   "store": "ILoveDooney",
-   "title": "Collegiate University of Miami Continental Clutch",
-   "url": "https://www.ilovedooney.com/products/collegiate-university-of-miami-continental-clutch-wasmm0507?variant=53924412326179",
    "was": 188.0
   },
   {
@@ -288521,7 +287092,6 @@
    "category": "Wallet",
    "collection": "",
    "colors": [
-    "Burgundy",
     "Geranium"
    ],
    "first_seen": "2026-11-30",
@@ -288583,7 +287153,7 @@
      89.0
     ]
    ],
-   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/W0346G_OTBGOTBG.jpg?v=1772196202",
+   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/W0346G_OTGEOTGE.jpg?v=1772196225",
    "in_stock": true,
    "key": "www.dooney.com:ostrich-zip-credit-card-wallet-14-wostr0346",
    "material": "Leather",
@@ -288592,7 +287162,7 @@
    "price": 89.0,
    "store": "Dooney & Bourke",
    "title": "Ostrich Zip Credit Card Wallet 14",
-   "url": "https://www.dooney.com/products/ostrich-zip-credit-card-wallet-14-wostr0346?variant=52343045259563",
+   "url": "https://www.dooney.com/products/ostrich-zip-credit-card-wallet-14-wostr0346?variant=52343045554475",
    "was": 128.0
   },
   {
@@ -291251,85 +289821,6 @@
    "was": 170.0
   },
   {
-   "brand": "Dooney & Bourke",
-   "category": "Crossbody",
-   "collection": "",
-   "colors": [
-    "Elephant"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     155.0
-    ],
-    [
-     "2026-12-01",
-     155.0
-    ],
-    [
-     "2026-12-02",
-     155.0
-    ],
-    [
-     "2026-12-03",
-     155.0
-    ],
-    [
-     "2026-12-04",
-     155.0
-    ],
-    [
-     "2026-12-05",
-     155.0
-    ],
-    [
-     "2026-12-06",
-     155.0
-    ],
-    [
-     "2026-12-07",
-     155.0
-    ],
-    [
-     "2026-12-08",
-     155.0
-    ],
-    [
-     "2026-12-09",
-     125.0
-    ],
-    [
-     "2026-12-10",
-     125.0
-    ],
-    [
-     "2026-12-11",
-     125.0
-    ],
-    [
-     "2026-12-12",
-     125.0
-    ],
-    [
-     "2026-12-13",
-     125.0
-    ]
-   ],
-   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B0018G_6LEL6LEL.jpg?v=1757616343",
-   "in_stock": true,
-   "key": "www.ilovedooney.com:lucca-leather-ginger-crossbody-bluca0018",
-   "lowest": true,
-   "material": "Leather",
-   "new": false,
-   "pct_off": 30,
-   "price": 125.0,
-   "store": "ILoveDooney",
-   "title": "Lucca Leather Ginger Crossbody",
-   "url": "https://www.ilovedooney.com/products/lucca-leather-ginger-crossbody-bluca0018?variant=53962141597987",
-   "was": 178.0
-  },
-  {
    "brand": "Vera Bradley",
    "category": "Travel",
    "collection": "",
@@ -293168,84 +291659,6 @@
    "colors": [
     "Caramel"
    ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     209.0
-    ],
-    [
-     "2026-12-01",
-     209.0
-    ],
-    [
-     "2026-12-02",
-     209.0
-    ],
-    [
-     "2026-12-03",
-     209.0
-    ],
-    [
-     "2026-12-04",
-     209.0
-    ],
-    [
-     "2026-12-05",
-     209.0
-    ],
-    [
-     "2026-12-06",
-     209.0
-    ],
-    [
-     "2026-12-07",
-     209.0
-    ],
-    [
-     "2026-12-08",
-     209.0
-    ],
-    [
-     "2026-12-09",
-     209.0
-    ],
-    [
-     "2026-12-10",
-     209.0
-    ],
-    [
-     "2026-12-11",
-     209.0
-    ],
-    [
-     "2026-12-12",
-     209.0
-    ],
-    [
-     "2026-12-13",
-     209.0
-    ]
-   ],
-   "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B2264G_1XCAPAKRBRVE.jpg?v=1781902559",
-   "in_stock": true,
-   "key": "www.dooney.com:mlb-braves-shoulder-bag-bmvbv2264",
-   "material": "",
-   "new": false,
-   "pct_off": 30,
-   "price": 209.0,
-   "store": "Dooney & Bourke",
-   "title": "MLB Braves Shoulder Bag",
-   "url": "https://www.dooney.com/products/mlb-braves-shoulder-bag-bmvbv2264?variant=53770639868203",
-   "was": 298.0
-  },
-  {
-   "brand": "Dooney & Bourke",
-   "category": "Shoulder & Hobo",
-   "collection": "MLB",
-   "colors": [
-    "Caramel"
-   ],
    "first_seen": "2026-12-08",
    "history": [
     [
@@ -293861,7 +292274,7 @@
    "pct_off": 30,
    "price": 229.0,
    "store": "Dooney & Bourke",
-   "title": "NFL 49ers Zip Tote",
+   "title": "NFL 49ERS Zip Tote",
    "url": "https://www.dooney.com/products/nfl-49ers-zip-tote-bgfft1854?variant=51073743126827",
    "was": 328.0
   },
@@ -294186,7 +292599,6 @@
     "Black",
     "Brown Tmoro",
     "Caramel",
-    "Cranberry",
     "Desert",
     "Elephant",
     "Marine",
@@ -294967,6 +293379,7 @@
    "category": "Satchel",
    "collection": "",
    "colors": [
+    "Azure",
     "Brown Tmoro"
    ],
    "first_seen": "2026-11-30",
@@ -295029,7 +293442,7 @@
     ]
    ],
    "image": "https://cdn.shopify.com/s/files/1/0917/1723/9083/files/B2507G_OTBMPATN.jpg?v=1782995501",
-   "in_stock": true,
+   "in_stock": false,
    "key": "www.dooney.com:ostrich-satchel-with-pocket-bostr2507",
    "material": "Leather",
    "new": false,
@@ -295123,36 +293536,6 @@
   },
   {
    "brand": "Tory Burch",
-   "category": "Crossbody",
-   "collection": "",
-   "colors": [
-    "Licorice"
-   ],
-   "first_seen": "2026-12-12",
-   "history": [
-    [
-     "2026-12-12",
-     349.0
-    ],
-    [
-     "2026-12-13",
-     349.0
-    ]
-   ],
-   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/mini-fleming-soft-suede-hobo-bag-angle.TB_166066_906_SLANG.grid-374x425.jpg",
-   "in_stock": true,
-   "key": "www.toryburch.com:166066",
-   "material": "Leather",
-   "new": false,
-   "pct_off": 30,
-   "price": 349.0,
-   "store": "Tory Burch",
-   "title": "Mini Fleming Soft Suede Hobo Bag",
-   "url": "https://www.toryburch.com/en-us/handbags/crossbody-bags/mini-fleming-soft-suede-hobo-bag/166066.html?color=906",
-   "was": 500.0
-  },
-  {
-   "brand": "Tory Burch",
    "category": "Backpack",
    "collection": "",
    "colors": [
@@ -295196,84 +293579,6 @@
    "title": "Fleming Nylon Backpack",
    "url": "https://www.toryburch.com/en-us/handbags/backpacks/fleming-nylon-backpack/176865.html?color=001",
    "was": 500.0
-  },
-  {
-   "brand": "Tory Burch",
-   "category": "Crossbody",
-   "collection": "",
-   "colors": [
-    "Blue"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     369.0
-    ],
-    [
-     "2026-12-01",
-     369.0
-    ],
-    [
-     "2026-12-02",
-     369.0
-    ],
-    [
-     "2026-12-03",
-     369.0
-    ],
-    [
-     "2026-12-04",
-     369.0
-    ],
-    [
-     "2026-12-05",
-     369.0
-    ],
-    [
-     "2026-12-06",
-     369.0
-    ],
-    [
-     "2026-12-07",
-     369.0
-    ],
-    [
-     "2026-12-08",
-     369.0
-    ],
-    [
-     "2026-12-09",
-     369.0
-    ],
-    [
-     "2026-12-10",
-     369.0
-    ],
-    [
-     "2026-12-11",
-     369.0
-    ],
-    [
-     "2026-12-12",
-     369.0
-    ],
-    [
-     "2026-12-13",
-     369.0
-    ]
-   ],
-   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/large-fleming-denim-soft-crossbody-bag-angle.TB_183833_400_SLANG.grid-374x425.jpg",
-   "in_stock": true,
-   "key": "www.toryburch.com:183833",
-   "material": "Fabric",
-   "new": false,
-   "pct_off": 30,
-   "price": 369.0,
-   "store": "Tory Burch",
-   "title": "Large Fleming Denim Soft Crossbody Bag",
-   "url": "https://www.toryburch.com/en-us/handbags/crossbody-bags/large-fleming-denim-soft-crossbody-bag/183833.html?color=400",
-   "was": 530.0
   },
   {
    "brand": "Tory Burch",
@@ -295351,6 +293656,84 @@
    "store": "Tory Burch",
    "title": "Fleming Soft Bell Crossbody Bag",
    "url": "https://www.toryburch.com/en-us/handbags/crossbody-bags/fleming-bell-crossbody-bag/178157.html?color=001",
+   "was": 530.0
+  },
+  {
+   "brand": "Tory Burch",
+   "category": "Crossbody",
+   "collection": "",
+   "colors": [
+    "Blue"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     369.0
+    ],
+    [
+     "2026-12-01",
+     369.0
+    ],
+    [
+     "2026-12-02",
+     369.0
+    ],
+    [
+     "2026-12-03",
+     369.0
+    ],
+    [
+     "2026-12-04",
+     369.0
+    ],
+    [
+     "2026-12-05",
+     369.0
+    ],
+    [
+     "2026-12-06",
+     369.0
+    ],
+    [
+     "2026-12-07",
+     369.0
+    ],
+    [
+     "2026-12-08",
+     369.0
+    ],
+    [
+     "2026-12-09",
+     369.0
+    ],
+    [
+     "2026-12-10",
+     369.0
+    ],
+    [
+     "2026-12-11",
+     369.0
+    ],
+    [
+     "2026-12-12",
+     369.0
+    ],
+    [
+     "2026-12-13",
+     369.0
+    ]
+   ],
+   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/large-fleming-denim-soft-crossbody-bag-angle.TB_183833_400_SLANG.grid-374x425.jpg",
+   "in_stock": true,
+   "key": "www.toryburch.com:183833",
+   "material": "Fabric",
+   "new": false,
+   "pct_off": 30,
+   "price": 369.0,
+   "store": "Tory Burch",
+   "title": "Large Fleming Denim Soft Crossbody Bag",
+   "url": "https://www.toryburch.com/en-us/handbags/crossbody-bags/large-fleming-denim-soft-crossbody-bag/183833.html?color=400",
    "was": 530.0
   },
   {
@@ -295517,7 +293900,7 @@
    "category": "Satchel",
    "collection": "",
    "colors": [
-    "Stone"
+    "BLACK"
    ],
    "first_seen": "2026-12-07",
    "history": [
@@ -295550,16 +293933,16 @@
      419.0
     ]
    ],
-   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/large-suede-bauletto-angle.TB_185087_250_SLANG.grid-374x425.jpg",
+   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/large-leather-bauletto-angle.TB_182847_001_SLANG.grid-374x425.jpg",
    "in_stock": true,
-   "key": "www.toryburch.com:185087",
+   "key": "www.toryburch.com:182847",
    "material": "Leather",
    "new": false,
    "pct_off": 30,
    "price": 419.0,
    "store": "Tory Burch",
-   "title": "Large Suede Bauletto",
-   "url": "https://www.toryburch.com/en-us/handbags/satchels/large-romy-suede-bauletto/185087.html?color=250",
+   "title": "Large Leather Bauletto",
+   "url": "https://www.toryburch.com/en-us/handbags/satchels/large-romy-bauletto/182847.html?color=001",
    "was": 595.0
   },
   {
@@ -295617,7 +294000,7 @@
    "category": "Satchel",
    "collection": "",
    "colors": [
-    "BLACK"
+    "Stone"
    ],
    "first_seen": "2026-12-07",
    "history": [
@@ -295650,46 +294033,16 @@
      419.0
     ]
    ],
-   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/large-leather-bauletto-angle.TB_182847_001_SLANG.grid-374x425.jpg",
+   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/large-suede-bauletto-angle.TB_185087_250_SLANG.grid-374x425.jpg",
    "in_stock": true,
-   "key": "www.toryburch.com:182847",
+   "key": "www.toryburch.com:185087",
    "material": "Leather",
    "new": false,
    "pct_off": 30,
    "price": 419.0,
    "store": "Tory Burch",
-   "title": "Large Leather Bauletto",
-   "url": "https://www.toryburch.com/en-us/handbags/satchels/large-romy-bauletto/182847.html?color=001",
-   "was": 595.0
-  },
-  {
-   "brand": "Tory Burch",
-   "category": "Satchel",
-   "collection": "",
-   "colors": [
-    "Black"
-   ],
-   "first_seen": "2026-12-12",
-   "history": [
-    [
-     "2026-12-12",
-     419.0
-    ],
-    [
-     "2026-12-13",
-     419.0
-    ]
-   ],
-   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/kira-chevron-top-handle-satchel-angle.TB_61674_001_SLANG.grid-374x425.jpg",
-   "in_stock": true,
-   "key": "www.toryburch.com:61674",
-   "material": "Fabric",
-   "new": false,
-   "pct_off": 30,
-   "price": 419.0,
-   "store": "Tory Burch",
-   "title": "Kira Chevron Top-Handle Satchel",
-   "url": "https://www.toryburch.com/en-us/handbags/satchels/kira-chevron-top-handle-satchel/61674.html?color=001",
+   "title": "Large Suede Bauletto",
+   "url": "https://www.toryburch.com/en-us/handbags/satchels/large-romy-suede-bauletto/185087.html?color=250",
    "was": 595.0
   },
   {
@@ -296212,68 +294565,6 @@
   },
   {
    "brand": "Tory Burch",
-   "category": "Tote",
-   "collection": "",
-   "colors": [
-    "Dark Cocoa"
-   ],
-   "first_seen": "2026-12-03",
-   "history": [
-    [
-     "2026-12-03",
-     559.0
-    ],
-    [
-     "2026-12-04",
-     559.0
-    ],
-    [
-     "2026-12-05",
-     559.0
-    ],
-    [
-     "2026-12-06",
-     559.0
-    ],
-    [
-     "2026-12-07",
-     559.0
-    ],
-    [
-     "2026-12-08",
-     559.0
-    ],
-    [
-     "2026-12-10",
-     559.0
-    ],
-    [
-     "2026-12-11",
-     559.0
-    ],
-    [
-     "2026-12-12",
-     559.0
-    ],
-    [
-     "2026-12-13",
-     559.0
-    ]
-   ],
-   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/large-fleming-suede-tote-angle.TB_182926_200_SLANG.grid-374x425.jpg",
-   "in_stock": true,
-   "key": "www.toryburch.com:182926",
-   "material": "Leather",
-   "new": false,
-   "pct_off": 30,
-   "price": 559.0,
-   "store": "Tory Burch",
-   "title": "Large Fleming Suede Tote",
-   "url": "https://www.toryburch.com/en-us/handbags/tote-bags/large-fleming-suede-tote/182926.html?color=200",
-   "was": 795.0
-  },
-  {
-   "brand": "Tory Burch",
    "category": "Shoulder & Hobo",
    "collection": "",
    "colors": [
@@ -296433,40 +294724,6 @@
    "category": "Tote",
    "collection": "",
    "colors": [
-    "Soft Yellow"
-   ],
-   "first_seen": "2026-12-03",
-   "history": [
-    [
-     "2026-12-03",
-     629.0
-    ],
-    [
-     "2026-12-12",
-     629.0
-    ],
-    [
-     "2026-12-13",
-     629.0
-    ]
-   ],
-   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/soft-lee-radziwill-bag-angle.TB_185633_700_SLANG.grid-374x425.jpg",
-   "in_stock": true,
-   "key": "www.toryburch.com:185633",
-   "material": "Leather",
-   "new": false,
-   "pct_off": 30,
-   "price": 629.0,
-   "store": "Tory Burch",
-   "title": "Soft Lee Radziwill Bag",
-   "url": "https://www.toryburch.com/en-us/handbags/tote-bags/soft-lee-radziwill-bag/185633.html?color=700",
-   "was": 895.0
-  },
-  {
-   "brand": "Tory Burch",
-   "category": "Tote",
-   "collection": "",
-   "colors": [
     "BLACK",
     "Natural"
    ],
@@ -296539,6 +294796,40 @@
    "store": "Tory Burch",
    "title": "Large Crocheted Tote",
    "url": "https://www.toryburch.com/en-us/handbags/tote-bags/large-crocheted-tote/185647.html?color=254",
+   "was": 895.0
+  },
+  {
+   "brand": "Tory Burch",
+   "category": "Tote",
+   "collection": "",
+   "colors": [
+    "Soft Yellow"
+   ],
+   "first_seen": "2026-12-03",
+   "history": [
+    [
+     "2026-12-03",
+     629.0
+    ],
+    [
+     "2026-12-12",
+     629.0
+    ],
+    [
+     "2026-12-13",
+     629.0
+    ]
+   ],
+   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/soft-lee-radziwill-bag-angle.TB_185633_700_SLANG.grid-374x425.jpg",
+   "in_stock": true,
+   "key": "www.toryburch.com:185633",
+   "material": "Leather",
+   "new": false,
+   "pct_off": 30,
+   "price": 629.0,
+   "store": "Tory Burch",
+   "title": "Soft Lee Radziwill Bag",
+   "url": "https://www.toryburch.com/en-us/handbags/tote-bags/soft-lee-radziwill-bag/185633.html?color=700",
    "was": 895.0
   },
   {
@@ -296651,13 +294942,33 @@
   },
   {
    "brand": "Tory Burch",
-   "category": "Shoulder & Hobo",
+   "category": "Satchel",
    "collection": "",
    "colors": [
-    "Blue Celadon"
+    "Toffee"
    ],
-   "first_seen": "2026-12-12",
+   "first_seen": "2026-12-07",
    "history": [
+    [
+     "2026-12-07",
+     629.0
+    ],
+    [
+     "2026-12-08",
+     629.0
+    ],
+    [
+     "2026-12-09",
+     629.0
+    ],
+    [
+     "2026-12-10",
+     629.0
+    ],
+    [
+     "2026-12-11",
+     629.0
+    ],
     [
      "2026-12-12",
      629.0
@@ -296667,17 +294978,17 @@
      629.0
     ]
    ],
-   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/lee-radziwill-croc-embossed-shoulder-bag-angle.TB_162446_400_SLANG.grid-374x425.jpg",
+   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/lock-suede-satchel-angle.TB_178718_200_SLANG.grid-374x425.jpg",
    "in_stock": true,
-   "key": "www.toryburch.com:162446",
+   "key": "www.toryburch.com:178718",
    "material": "Leather",
    "new": false,
    "pct_off": 30,
    "price": 629.0,
    "store": "Tory Burch",
-   "title": "Lee Radziwill Croc-Embossed Shoulder Bag",
-   "url": "https://www.toryburch.com/en-us/handbags/shoulder-bags/lee-radziwill-croc-embossed-shoulder-bag/162446.html?color=400",
-   "was": 898.0
+   "title": "Lock Suede Satchel",
+   "url": "https://www.toryburch.com/en-us/handbags/satchels/lock-suede-satchel/178718.html?color=200",
+   "was": 895.0
   },
   {
    "brand": "Tory Burch",
@@ -296728,56 +295039,6 @@
    "store": "Tory Burch",
    "title": "Lock Satchel",
    "url": "https://www.toryburch.com/en-us/handbags/satchels/lock-satchel/178716.html?color=251",
-   "was": 895.0
-  },
-  {
-   "brand": "Tory Burch",
-   "category": "Satchel",
-   "collection": "",
-   "colors": [
-    "Toffee"
-   ],
-   "first_seen": "2026-12-07",
-   "history": [
-    [
-     "2026-12-07",
-     629.0
-    ],
-    [
-     "2026-12-08",
-     629.0
-    ],
-    [
-     "2026-12-09",
-     629.0
-    ],
-    [
-     "2026-12-10",
-     629.0
-    ],
-    [
-     "2026-12-11",
-     629.0
-    ],
-    [
-     "2026-12-12",
-     629.0
-    ],
-    [
-     "2026-12-13",
-     629.0
-    ]
-   ],
-   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/lock-suede-satchel-angle.TB_178718_200_SLANG.grid-374x425.jpg",
-   "in_stock": true,
-   "key": "www.toryburch.com:178718",
-   "material": "Leather",
-   "new": false,
-   "pct_off": 30,
-   "price": 629.0,
-   "store": "Tory Burch",
-   "title": "Lock Suede Satchel",
-   "url": "https://www.toryburch.com/en-us/handbags/satchels/lock-suede-satchel/178718.html?color=200",
    "was": 895.0
   },
   {
@@ -296941,84 +295202,6 @@
    "category": "Shoulder & Hobo",
    "collection": "",
    "colors": [
-    "Citrus Green"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     739.0
-    ],
-    [
-     "2026-12-01",
-     739.0
-    ],
-    [
-     "2026-12-02",
-     739.0
-    ],
-    [
-     "2026-12-03",
-     739.0
-    ],
-    [
-     "2026-12-04",
-     739.0
-    ],
-    [
-     "2026-12-05",
-     739.0
-    ],
-    [
-     "2026-12-06",
-     739.0
-    ],
-    [
-     "2026-12-07",
-     739.0
-    ],
-    [
-     "2026-12-08",
-     739.0
-    ],
-    [
-     "2026-12-09",
-     739.0
-    ],
-    [
-     "2026-12-10",
-     739.0
-    ],
-    [
-     "2026-12-11",
-     739.0
-    ],
-    [
-     "2026-12-12",
-     739.0
-    ],
-    [
-     "2026-12-13",
-     739.0
-    ]
-   ],
-   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/soft-suede-bag-angle.TB_178658_300_SLANG.grid-374x425.jpg",
-   "in_stock": true,
-   "key": "www.toryburch.com:178658",
-   "material": "Leather",
-   "new": false,
-   "pct_off": 30,
-   "price": 739.0,
-   "store": "Tory Burch",
-   "title": "Soft Suede Bag",
-   "url": "https://www.toryburch.com/en-us/handbags/shoulder-bags/pierced-soft-suede-bag/178658.html?color=300",
-   "was": 1050.0
-  },
-  {
-   "brand": "Tory Burch",
-   "category": "Shoulder & Hobo",
-   "collection": "",
-   "colors": [
     "Deep Olive"
    ],
    "first_seen": "2026-11-30",
@@ -297094,33 +295277,81 @@
   },
   {
    "brand": "Tory Burch",
-   "category": "Tote",
+   "category": "Shoulder & Hobo",
    "collection": "",
    "colors": [
-    "Ginger Leaf"
+    "Citrus Green"
    ],
-   "first_seen": "2026-12-12",
+   "first_seen": "2026-11-30",
    "history": [
     [
+     "2026-11-30",
+     739.0
+    ],
+    [
+     "2026-12-01",
+     739.0
+    ],
+    [
+     "2026-12-02",
+     739.0
+    ],
+    [
+     "2026-12-03",
+     739.0
+    ],
+    [
+     "2026-12-04",
+     739.0
+    ],
+    [
+     "2026-12-05",
+     739.0
+    ],
+    [
+     "2026-12-06",
+     739.0
+    ],
+    [
+     "2026-12-07",
+     739.0
+    ],
+    [
+     "2026-12-08",
+     739.0
+    ],
+    [
+     "2026-12-09",
+     739.0
+    ],
+    [
+     "2026-12-10",
+     739.0
+    ],
+    [
+     "2026-12-11",
+     739.0
+    ],
+    [
      "2026-12-12",
-     769.0
+     739.0
     ],
     [
      "2026-12-13",
-     769.0
+     739.0
     ]
    ],
-   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/lee-radziwill-embossed-tote-angle.TB_176586_250_SLANG.grid-374x425.jpg",
+   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/soft-suede-bag-angle.TB_178658_300_SLANG.grid-374x425.jpg",
    "in_stock": true,
-   "key": "www.toryburch.com:176586",
+   "key": "www.toryburch.com:178658",
    "material": "Leather",
    "new": false,
    "pct_off": 30,
-   "price": 769.0,
+   "price": 739.0,
    "store": "Tory Burch",
-   "title": "Lee Radziwill Embossed Tote",
-   "url": "https://www.toryburch.com/en-us/handbags/tote-bags/lee-radziwill-embossed-tote/176586.html?color=250",
-   "was": 1100.0
+   "title": "Soft Suede Bag",
+   "url": "https://www.toryburch.com/en-us/handbags/shoulder-bags/pierced-soft-suede-bag/178658.html?color=300",
+   "was": 1050.0
   },
   {
    "brand": "Tory Burch",
@@ -298281,84 +296512,6 @@
    "category": "Tote",
    "collection": "",
    "colors": [
-    "Navy Circle"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     199.0
-    ],
-    [
-     "2026-12-01",
-     199.0
-    ],
-    [
-     "2026-12-02",
-     199.0
-    ],
-    [
-     "2026-12-03",
-     199.0
-    ],
-    [
-     "2026-12-04",
-     199.0
-    ],
-    [
-     "2026-12-05",
-     199.0
-    ],
-    [
-     "2026-12-06",
-     199.0
-    ],
-    [
-     "2026-12-07",
-     199.0
-    ],
-    [
-     "2026-12-08",
-     199.0
-    ],
-    [
-     "2026-12-09",
-     199.0
-    ],
-    [
-     "2026-12-10",
-     199.0
-    ],
-    [
-     "2026-12-11",
-     199.0
-    ],
-    [
-     "2026-12-12",
-     199.0
-    ],
-    [
-     "2026-12-13",
-     199.0
-    ]
-   ],
-   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/ella-printed-tote-angle.TB_183823_960_SLANG.grid-374x425.jpg",
-   "in_stock": true,
-   "key": "www.toryburch.com:183823",
-   "material": "Fabric",
-   "new": false,
-   "pct_off": 29,
-   "price": 199.0,
-   "store": "Tory Burch",
-   "title": "Ella Printed Tote",
-   "url": "https://www.toryburch.com/en-us/handbags/tote-bags/ella-printed-tote/183823.html?color=960",
-   "was": 280.0
-  },
-  {
-   "brand": "Tory Burch",
-   "category": "Tote",
-   "collection": "",
-   "colors": [
     "Floral Green/Brown"
    ],
    "first_seen": "2026-11-30",
@@ -298430,56 +296583,6 @@
    "store": "Tory Burch",
    "title": "Ella Printed Tote",
    "url": "https://www.toryburch.com/en-us/handbags/tote-bags/ella-nylon-printed-tote/186433.html?color=200",
-   "was": 280.0
-  },
-  {
-   "brand": "Tory Burch",
-   "category": "Tote",
-   "collection": "",
-   "colors": [
-    "The Pool Blue"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     199.0
-    ],
-    [
-     "2026-12-02",
-     199.0
-    ],
-    [
-     "2026-12-03",
-     199.0
-    ],
-    [
-     "2026-12-08",
-     199.0
-    ],
-    [
-     "2026-12-11",
-     199.0
-    ],
-    [
-     "2026-12-12",
-     199.0
-    ],
-    [
-     "2026-12-13",
-     199.0
-    ]
-   ],
-   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/ella-printed-tote-angle.TB_186599_400_SLANG.grid-374x425.jpg",
-   "in_stock": true,
-   "key": "www.toryburch.com:186599",
-   "material": "Fabric",
-   "new": false,
-   "pct_off": 29,
-   "price": 199.0,
-   "store": "Tory Burch",
-   "title": "Ella Printed Tote",
-   "url": "https://www.toryburch.com/en-us/handbags/tote-bags/ella-printed-nylon-tote/186599.html?color=400",
    "was": 280.0
   },
   {
@@ -298562,10 +296665,89 @@
   },
   {
    "brand": "Tory Burch",
+   "category": "Tote",
+   "collection": "",
+   "colors": [
+    "Navy Circle"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     199.0
+    ],
+    [
+     "2026-12-01",
+     199.0
+    ],
+    [
+     "2026-12-02",
+     199.0
+    ],
+    [
+     "2026-12-03",
+     199.0
+    ],
+    [
+     "2026-12-04",
+     199.0
+    ],
+    [
+     "2026-12-05",
+     199.0
+    ],
+    [
+     "2026-12-06",
+     199.0
+    ],
+    [
+     "2026-12-07",
+     199.0
+    ],
+    [
+     "2026-12-08",
+     199.0
+    ],
+    [
+     "2026-12-09",
+     199.0
+    ],
+    [
+     "2026-12-10",
+     199.0
+    ],
+    [
+     "2026-12-11",
+     199.0
+    ],
+    [
+     "2026-12-12",
+     199.0
+    ],
+    [
+     "2026-12-13",
+     199.0
+    ]
+   ],
+   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/ella-printed-tote-angle.TB_183823_960_SLANG.grid-374x425.jpg",
+   "in_stock": true,
+   "key": "www.toryburch.com:183823",
+   "material": "Fabric",
+   "new": false,
+   "pct_off": 29,
+   "price": 199.0,
+   "store": "Tory Burch",
+   "title": "Ella Printed Tote",
+   "url": "https://www.toryburch.com/en-us/handbags/tote-bags/ella-printed-tote/183823.html?color=960",
+   "was": 280.0
+  },
+  {
+   "brand": "Tory Burch",
    "category": "Wallet",
    "collection": "",
    "colors": [
-    "Black / GOLD"
+    "Navy Day",
+    "Toucan Red"
    ],
    "first_seen": "2026-11-30",
    "history": [
@@ -298626,16 +296808,16 @@
      209.0
     ]
    ],
-   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/lanyard-angle.TB_185641_001_SLANG.grid-374x425.jpg",
+   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/suede-lanyard-angle.TB_186905_400_SLANG.grid-374x425.jpg",
    "in_stock": true,
-   "key": "www.toryburch.com:185641",
-   "material": "",
+   "key": "www.toryburch.com:186905",
+   "material": "Leather",
    "new": false,
    "pct_off": 29,
    "price": 209.0,
    "store": "Tory Burch",
-   "title": "Lanyard",
-   "url": "https://www.toryburch.com/en-us/wallets-card-cases/wallets/lanyard/185641.html?color=001",
+   "title": "Suede Lanyard",
+   "url": "https://www.toryburch.com/en-us/wallets-card-cases/wallets/suede-lanyard/186905.html?color=400",
    "was": 295.0
   },
   {
@@ -298721,8 +296903,7 @@
    "category": "Wallet",
    "collection": "",
    "colors": [
-    "Navy Day",
-    "Toucan Red"
+    "Black / GOLD"
    ],
    "first_seen": "2026-11-30",
    "history": [
@@ -298783,63 +296964,17 @@
      209.0
     ]
    ],
-   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/suede-lanyard-angle.TB_186905_400_SLANG.grid-374x425.jpg",
+   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/lanyard-angle.TB_185641_001_SLANG.grid-374x425.jpg",
    "in_stock": true,
-   "key": "www.toryburch.com:186905",
-   "material": "Leather",
+   "key": "www.toryburch.com:185641",
+   "material": "",
    "new": false,
    "pct_off": 29,
    "price": 209.0,
    "store": "Tory Burch",
-   "title": "Suede Lanyard",
-   "url": "https://www.toryburch.com/en-us/wallets-card-cases/wallets/suede-lanyard/186905.html?color=400",
+   "title": "Lanyard",
+   "url": "https://www.toryburch.com/en-us/wallets-card-cases/wallets/lanyard/185641.html?color=001",
    "was": 295.0
-  },
-  {
-   "brand": "Tory Burch",
-   "category": "Tote",
-   "collection": "",
-   "colors": [
-    "Warm White"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     249.0
-    ],
-    [
-     "2026-12-01",
-     249.0
-    ],
-    [
-     "2026-12-08",
-     249.0
-    ],
-    [
-     "2026-12-11",
-     249.0
-    ],
-    [
-     "2026-12-12",
-     249.0
-    ],
-    [
-     "2026-12-13",
-     249.0
-    ]
-   ],
-   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/small-perry-zip-tote-angle.TB_177251_100_SLANG.grid-374x425.jpg",
-   "in_stock": true,
-   "key": "www.toryburch.com:177251",
-   "material": "Fabric",
-   "new": false,
-   "pct_off": 29,
-   "price": 249.0,
-   "store": "Tory Burch",
-   "title": "Small Perry Zip Tote",
-   "url": "https://www.toryburch.com/en-us/handbags/tote-bags/small-perry-zip-tote/177251.html?color=100",
-   "was": 350.0
   },
   {
    "brand": "Tory Burch",
@@ -299922,10 +298057,49 @@
   },
   {
    "brand": "Tory Burch",
+   "category": "Crossbody",
+   "collection": "",
+   "colors": [
+    "Soft Pink / Charms"
+   ],
+   "first_seen": "2026-12-09",
+   "history": [
+    [
+     "2026-12-09",
+     319.0
+    ],
+    [
+     "2026-12-10",
+     319.0
+    ],
+    [
+     "2026-12-11",
+     319.0
+    ],
+    [
+     "2026-12-13",
+     319.0
+    ]
+   ],
+   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/charlie-quilted-chain-crossbody-angle.TB_186042_650_SLANG.grid-374x425.jpg",
+   "in_stock": true,
+   "key": "www.toryburch.com:186042",
+   "material": "Fabric",
+   "new": false,
+   "pct_off": 29,
+   "price": 319.0,
+   "store": "Tory Burch",
+   "title": "Charlie Quilted Chain Crossbody",
+   "url": "https://www.toryburch.com/en-us/handbags/crossbody-bags/charlie-quilted-chain-wallet/186042.html?color=650",
+   "was": 450.0
+  },
+  {
+   "brand": "Tory Burch",
    "category": "Shoulder & Hobo",
    "collection": "",
    "colors": [
-    "Green Khaki"
+    "Green Khaki",
+    "Twilight"
    ],
    "first_seen": "2026-11-30",
    "history": [
@@ -299986,7 +298160,7 @@
      319.0
     ]
    ],
-   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/small-robinson-croc-embossed-shoulder-bag-angle.TB_182908_304_SLANG.grid-374x425.jpg",
+   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/small-robinson-croc-embossed-shoulder-bag-angle.TB_182908_400_SLANG.grid-374x425.jpg",
    "in_stock": true,
    "key": "www.toryburch.com:182908",
    "material": "Leather",
@@ -299995,7 +298169,7 @@
    "price": 319.0,
    "store": "Tory Burch",
    "title": "Small Robinson Croc-Embossed Shoulder Bag",
-   "url": "https://www.toryburch.com/en-us/handbags/shoulder-bags/small-robinson-embossed-croc-small-hobo-bag/182908.html?color=304",
+   "url": "https://www.toryburch.com/en-us/handbags/shoulder-bags/small-robinson-embossed-croc-small-hobo-bag/182908.html?color=400",
    "was": 450.0
   },
   {
@@ -300153,6 +298327,40 @@
    "title": "Robinson Spazzolato Hobo Bag",
    "url": "https://www.toryburch.com/en-us/handbags/hobo-bags/robinson-spazzolato-hobo-bag/174324.html?color=704",
    "was": 450.0
+  },
+  {
+   "brand": "Tory Burch",
+   "category": "Shoulder & Hobo",
+   "collection": "",
+   "colors": [
+    "Midnight"
+   ],
+   "first_seen": "2026-12-03",
+   "history": [
+    [
+     "2026-12-03",
+     349.0
+    ],
+    [
+     "2026-12-09",
+     349.0
+    ],
+    [
+     "2026-12-13",
+     349.0
+    ]
+   ],
+   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/charlie-denim-shoulder-bag-angle.TB_182839_426_SLANG.grid-374x425.jpg",
+   "in_stock": true,
+   "key": "www.toryburch.com:182839",
+   "material": "Fabric",
+   "new": false,
+   "pct_off": 29,
+   "price": 349.0,
+   "store": "Tory Burch",
+   "title": "Charlie Denim Shoulder Bag",
+   "url": "https://www.toryburch.com/en-us/handbags/shoulder-bags/charlie-denim-shoulder-bag/182839.html?color=426",
+   "was": 495.0
   },
   {
    "brand": "Tory Burch",
@@ -308803,7 +307011,6 @@
    "category": "Tote",
    "collection": "",
    "colors": [
-    "Basil",
     "Soft Turquoise"
    ],
    "first_seen": "2026-11-30",
@@ -320988,86 +319195,6 @@
    "store": "ILoveDooney",
    "title": "Windsor Large Zip Around Wristlet",
    "url": "https://www.ilovedooney.com/products/windsor-large-zip-around-wristlet-wwnds0126?variant=53924245799203",
-   "was": 188.0
-  },
-  {
-   "brand": "Dooney & Bourke",
-   "category": "Wallet",
-   "collection": "",
-   "colors": [
-    "Elephant",
-    "Forest",
-    "Fuchsia"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     139.0
-    ],
-    [
-     "2026-12-01",
-     139.0
-    ],
-    [
-     "2026-12-02",
-     139.0
-    ],
-    [
-     "2026-12-03",
-     139.0
-    ],
-    [
-     "2026-12-04",
-     139.0
-    ],
-    [
-     "2026-12-05",
-     139.0
-    ],
-    [
-     "2026-12-06",
-     139.0
-    ],
-    [
-     "2026-12-07",
-     139.0
-    ],
-    [
-     "2026-12-08",
-     139.0
-    ],
-    [
-     "2026-12-09",
-     139.0
-    ],
-    [
-     "2026-12-10",
-     139.0
-    ],
-    [
-     "2026-12-11",
-     139.0
-    ],
-    [
-     "2026-12-12",
-     139.0
-    ],
-    [
-     "2026-12-13",
-     139.0
-    ]
-   ],
-   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/W0507G_OTELOTEL.jpg?v=1771520480",
-   "in_stock": false,
-   "key": "www.ilovedooney.com:ostrich-continental-clutch-wostl0507",
-   "material": "Leather",
-   "new": false,
-   "pct_off": 26,
-   "price": 139.0,
-   "store": "ILoveDooney",
-   "title": "Ostrich Continental Clutch",
-   "url": "https://www.ilovedooney.com/products/ostrich-continental-clutch-wostl0507?variant=53924939170083",
    "was": 188.0
   },
   {
@@ -356968,84 +355095,6 @@
    "category": "Satchel",
    "collection": "",
    "colors": [
-    "Loutre"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     549.0
-    ],
-    [
-     "2026-12-01",
-     549.0
-    ],
-    [
-     "2026-12-02",
-     549.0
-    ],
-    [
-     "2026-12-03",
-     549.0
-    ],
-    [
-     "2026-12-04",
-     549.0
-    ],
-    [
-     "2026-12-05",
-     549.0
-    ],
-    [
-     "2026-12-06",
-     549.0
-    ],
-    [
-     "2026-12-07",
-     549.0
-    ],
-    [
-     "2026-12-08",
-     549.0
-    ],
-    [
-     "2026-12-09",
-     549.0
-    ],
-    [
-     "2026-12-10",
-     549.0
-    ],
-    [
-     "2026-12-11",
-     549.0
-    ],
-    [
-     "2026-12-12",
-     549.0
-    ],
-    [
-     "2026-12-13",
-     549.0
-    ]
-   ],
-   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/marshmallow-satchel-angle.TB_177295_020_SLANG.grid-374x425.jpg",
-   "in_stock": true,
-   "key": "www.toryburch.com:177295",
-   "material": "Leather",
-   "new": false,
-   "pct_off": 25,
-   "price": 549.0,
-   "store": "Tory Burch",
-   "title": "Marshmallow Satchel",
-   "url": "https://www.toryburch.com/en-us/handbags/satchels/marshmallow-satchel/177295.html?color=020",
-   "was": 730.0
-  },
-  {
-   "brand": "Tory Burch",
-   "category": "Satchel",
-   "collection": "",
-   "colors": [
     "CHICORY BROWN"
    ],
    "first_seen": "2026-11-30",
@@ -357117,6 +355166,84 @@
    "store": "Tory Burch",
    "title": "Marshmallow Suede Satchel",
    "url": "https://www.toryburch.com/en-us/handbags/satchels/marshmallow-suede-satchel/177296.html?color=200",
+   "was": 730.0
+  },
+  {
+   "brand": "Tory Burch",
+   "category": "Satchel",
+   "collection": "",
+   "colors": [
+    "Loutre"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     549.0
+    ],
+    [
+     "2026-12-01",
+     549.0
+    ],
+    [
+     "2026-12-02",
+     549.0
+    ],
+    [
+     "2026-12-03",
+     549.0
+    ],
+    [
+     "2026-12-04",
+     549.0
+    ],
+    [
+     "2026-12-05",
+     549.0
+    ],
+    [
+     "2026-12-06",
+     549.0
+    ],
+    [
+     "2026-12-07",
+     549.0
+    ],
+    [
+     "2026-12-08",
+     549.0
+    ],
+    [
+     "2026-12-09",
+     549.0
+    ],
+    [
+     "2026-12-10",
+     549.0
+    ],
+    [
+     "2026-12-11",
+     549.0
+    ],
+    [
+     "2026-12-12",
+     549.0
+    ],
+    [
+     "2026-12-13",
+     549.0
+    ]
+   ],
+   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/marshmallow-satchel-angle.TB_177295_020_SLANG.grid-374x425.jpg",
+   "in_stock": true,
+   "key": "www.toryburch.com:177295",
+   "material": "Leather",
+   "new": false,
+   "pct_off": 25,
+   "price": 549.0,
+   "store": "Tory Burch",
+   "title": "Marshmallow Satchel",
+   "url": "https://www.toryburch.com/en-us/handbags/satchels/marshmallow-satchel/177295.html?color=020",
    "was": 730.0
   },
   {
@@ -367613,6 +365740,7 @@
    "category": "Shoulder & Hobo",
    "collection": "",
    "colors": [
+    "Dark Carmine",
     "Light Mauve"
    ],
    "first_seen": "2026-11-30",
@@ -368291,8 +366419,7 @@
    "collection": "",
    "colors": [
     "Black",
-    "Elephant",
-    "Geranium"
+    "Elephant"
    ],
    "first_seen": "2026-11-30",
    "history": [
@@ -368353,7 +366480,7 @@
      295.0
     ]
    ],
-   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B2507G_OTGEOTGE.jpg?v=1752260822",
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B2507G_OTBLOTBL.jpg?v=1752260822",
    "in_stock": true,
    "key": "www.ilovedooney.com:ostrich-satchel-with-pocket-bostl2507",
    "material": "Leather",
@@ -368362,7 +366489,7 @@
    "price": 295.0,
    "store": "ILoveDooney",
    "title": "Ostrich Satchel With Pocket",
-   "url": "https://www.ilovedooney.com/products/ostrich-satchel-with-pocket-bostl2507?variant=53753580912931",
+   "url": "https://www.ilovedooney.com/products/ostrich-satchel-with-pocket-bostl2507?variant=53753581076771",
    "was": 378.0
   },
   {
@@ -368920,87 +367047,7 @@
    "category": "Tote",
    "collection": "",
    "colors": [
-    "Green Printed",
-    "Tan Printed"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     199.0
-    ],
-    [
-     "2026-12-01",
-     199.0
-    ],
-    [
-     "2026-12-02",
-     199.0
-    ],
-    [
-     "2026-12-03",
-     199.0
-    ],
-    [
-     "2026-12-04",
-     199.0
-    ],
-    [
-     "2026-12-05",
-     199.0
-    ],
-    [
-     "2026-12-06",
-     199.0
-    ],
-    [
-     "2026-12-07",
-     199.0
-    ],
-    [
-     "2026-12-08",
-     199.0
-    ],
-    [
-     "2026-12-09",
-     199.0
-    ],
-    [
-     "2026-12-10",
-     199.0
-    ],
-    [
-     "2026-12-11",
-     199.0
-    ],
-    [
-     "2026-12-12",
-     199.0
-    ],
-    [
-     "2026-12-13",
-     199.0
-    ]
-   ],
-   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/racer-tote-angle.TB_178726_240_SLANG.grid-374x425.jpg",
-   "in_stock": true,
-   "key": "www.toryburch.com:178726",
-   "material": "Fabric",
-   "new": false,
-   "pct_off": 20,
-   "price": 199.0,
-   "store": "Tory Burch",
-   "title": "Racer Tote",
-   "url": "https://www.toryburch.com/en-us/handbags/tote-bags/racer-tote/178726.html?color=240",
-   "was": 250.0
-  },
-  {
-   "brand": "Tory Burch",
-   "category": "Tote",
-   "collection": "",
-   "colors": [
     "Bianco",
-    "Black",
     "Rose"
    ],
    "first_seen": "2026-11-30",
@@ -369079,62 +367126,78 @@
    "category": "Tote",
    "collection": "",
    "colors": [
-    "The Pool Beige"
+    "Tan Printed"
    ],
    "first_seen": "2026-11-30",
    "history": [
     [
      "2026-11-30",
-     209.0
+     199.0
     ],
     [
      "2026-12-01",
-     209.0
+     199.0
+    ],
+    [
+     "2026-12-02",
+     199.0
+    ],
+    [
+     "2026-12-03",
+     199.0
+    ],
+    [
+     "2026-12-04",
+     199.0
     ],
     [
      "2026-12-05",
-     209.0
+     199.0
     ],
     [
      "2026-12-06",
-     209.0
+     199.0
+    ],
+    [
+     "2026-12-07",
+     199.0
     ],
     [
      "2026-12-08",
-     209.0
+     199.0
     ],
     [
      "2026-12-09",
-     209.0
+     199.0
     ],
     [
      "2026-12-10",
-     209.0
+     199.0
     ],
     [
      "2026-12-11",
-     209.0
+     199.0
     ],
     [
      "2026-12-12",
-     209.0
+     199.0
     ],
     [
      "2026-12-13",
-     209.0
+     199.0
     ]
    ],
-   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/small-ella-printed-tote-angle.TB_186600_250_SLANG.grid-374x425.jpg",
+   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/racer-tote-angle.TB_178726_240_SLANG.grid-374x425.jpg",
    "in_stock": true,
-   "key": "www.toryburch.com:186600",
+   "key": "www.toryburch.com:178726",
    "material": "Fabric",
    "new": false,
    "pct_off": 20,
-   "price": 209.0,
+   "price": 199.0,
    "store": "Tory Burch",
-   "title": "Small Ella Printed Tote",
-   "url": "https://www.toryburch.com/en-us/handbags/tote-bags/small-ella-printed-nylon-tote/186600.html?color=250",
-   "was": 260.0
+   "title": "Racer Tote",
+   "url": "https://www.toryburch.com/en-us/handbags/tote-bags/racer-tote/178726.html?color=240",
+   "was": 250.0
   },
   {
    "brand": "Tory Burch",
@@ -369212,6 +367275,68 @@
    "store": "Tory Burch",
    "title": "Small Ella Printed Tote",
    "url": "https://www.toryburch.com/en-us/handbags/tote-bags/small-ella-printed-tote/185455.html?color=200",
+   "was": 260.0
+  },
+  {
+   "brand": "Tory Burch",
+   "category": "Tote",
+   "collection": "",
+   "colors": [
+    "The Pool Beige"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     209.0
+    ],
+    [
+     "2026-12-01",
+     209.0
+    ],
+    [
+     "2026-12-05",
+     209.0
+    ],
+    [
+     "2026-12-06",
+     209.0
+    ],
+    [
+     "2026-12-08",
+     209.0
+    ],
+    [
+     "2026-12-09",
+     209.0
+    ],
+    [
+     "2026-12-10",
+     209.0
+    ],
+    [
+     "2026-12-11",
+     209.0
+    ],
+    [
+     "2026-12-12",
+     209.0
+    ],
+    [
+     "2026-12-13",
+     209.0
+    ]
+   ],
+   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/small-ella-printed-tote-angle.TB_186600_250_SLANG.grid-374x425.jpg",
+   "in_stock": true,
+   "key": "www.toryburch.com:186600",
+   "material": "Fabric",
+   "new": false,
+   "pct_off": 20,
+   "price": 209.0,
+   "store": "Tory Burch",
+   "title": "Small Ella Printed Tote",
+   "url": "https://www.toryburch.com/en-us/handbags/tote-bags/small-ella-printed-nylon-tote/186600.html?color=250",
    "was": 260.0
   },
   {
@@ -369377,7 +367502,6 @@
    "category": "Crossbody",
    "collection": "",
    "colors": [
-    "Dark Kale",
     "Orange Jam",
     "Warm White"
    ],
@@ -369758,44 +367882,6 @@
   },
   {
    "brand": "Tory Burch",
-   "category": "Tote",
-   "collection": "",
-   "colors": [
-    "Autumn Brown"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     279.0
-    ],
-    [
-     "2026-12-05",
-     279.0
-    ],
-    [
-     "2026-12-12",
-     279.0
-    ],
-    [
-     "2026-12-13",
-     279.0
-    ]
-   ],
-   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/small-perry-zip-tote-angle.TB_177252_200_SLANG.grid-374x425.jpg",
-   "in_stock": true,
-   "key": "www.toryburch.com:177252",
-   "material": "Leather",
-   "new": false,
-   "pct_off": 20,
-   "price": 279.0,
-   "store": "Tory Burch",
-   "title": "Small Perry Zip Tote",
-   "url": "https://www.toryburch.com/en-us/handbags/tote-bags/small-perry-zip-tote/177252.html?color=200",
-   "was": 350.0
-  },
-  {
-   "brand": "Tory Burch",
    "category": "Crossbody",
    "collection": "",
    "colors": [
@@ -369877,10 +367963,58 @@
    "category": "Crossbody",
    "collection": "",
    "colors": [
-    "Black"
+    "Midnight"
    ],
-   "first_seen": "2026-12-12",
+   "first_seen": "2026-11-30",
    "history": [
+    [
+     "2026-11-30",
+     299.0
+    ],
+    [
+     "2026-12-01",
+     299.0
+    ],
+    [
+     "2026-12-02",
+     299.0
+    ],
+    [
+     "2026-12-03",
+     299.0
+    ],
+    [
+     "2026-12-04",
+     299.0
+    ],
+    [
+     "2026-12-05",
+     299.0
+    ],
+    [
+     "2026-12-06",
+     299.0
+    ],
+    [
+     "2026-12-07",
+     299.0
+    ],
+    [
+     "2026-12-08",
+     299.0
+    ],
+    [
+     "2026-12-09",
+     299.0
+    ],
+    [
+     "2026-12-10",
+     299.0
+    ],
+    [
+     "2026-12-11",
+     299.0
+    ],
     [
      "2026-12-12",
      299.0
@@ -369890,16 +368024,16 @@
      299.0
     ]
    ],
-   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/fleming-soft-suede-crossbody-bag-angle.TB_182076_001_SLANG.grid-374x425.jpg",
+   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/charlie-denim-wallet-crossbody-angle.TB_183023_400_SLANG.grid-374x425.jpg",
    "in_stock": true,
-   "key": "www.toryburch.com:182076",
-   "material": "Leather",
+   "key": "www.toryburch.com:183023",
+   "material": "Fabric",
    "new": false,
    "pct_off": 20,
    "price": 299.0,
    "store": "Tory Burch",
-   "title": "Fleming Soft Suede Crossbody Bag",
-   "url": "https://www.toryburch.com/en-us/handbags/crossbody-bags/fleming-soft-suede-crossbody-bag/182076.html?color=001",
+   "title": "Charlie Denim Wallet Crossbody",
+   "url": "https://www.toryburch.com/en-us/handbags/crossbody-bags/charlie-denim-wallet-crossbody/183023.html?color=400",
    "was": 375.0
   },
   {
@@ -369978,84 +368112,6 @@
    "store": "Tory Burch",
    "title": "Fleming Suede Soft Crossbody Bag",
    "url": "https://www.toryburch.com/en-us/handbags/crossbody-bags/fleming-suede-soft-crossbody-bag/178180.html?color=906",
-   "was": 375.0
-  },
-  {
-   "brand": "Tory Burch",
-   "category": "Crossbody",
-   "collection": "",
-   "colors": [
-    "Midnight"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     299.0
-    ],
-    [
-     "2026-12-01",
-     299.0
-    ],
-    [
-     "2026-12-02",
-     299.0
-    ],
-    [
-     "2026-12-03",
-     299.0
-    ],
-    [
-     "2026-12-04",
-     299.0
-    ],
-    [
-     "2026-12-05",
-     299.0
-    ],
-    [
-     "2026-12-06",
-     299.0
-    ],
-    [
-     "2026-12-07",
-     299.0
-    ],
-    [
-     "2026-12-08",
-     299.0
-    ],
-    [
-     "2026-12-09",
-     299.0
-    ],
-    [
-     "2026-12-10",
-     299.0
-    ],
-    [
-     "2026-12-11",
-     299.0
-    ],
-    [
-     "2026-12-12",
-     299.0
-    ],
-    [
-     "2026-12-13",
-     299.0
-    ]
-   ],
-   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/charlie-denim-wallet-crossbody-angle.TB_183023_400_SLANG.grid-374x425.jpg",
-   "in_stock": true,
-   "key": "www.toryburch.com:183023",
-   "material": "Fabric",
-   "new": false,
-   "pct_off": 20,
-   "price": 299.0,
-   "store": "Tory Burch",
-   "title": "Charlie Denim Wallet Crossbody",
-   "url": "https://www.toryburch.com/en-us/handbags/crossbody-bags/charlie-denim-wallet-crossbody/183023.html?color=400",
    "was": 375.0
   },
   {
@@ -370495,11 +368551,60 @@
   },
   {
    "brand": "Tory Burch",
+   "category": "Crossbody",
+   "collection": "",
+   "colors": [
+    "Light Stone"
+   ],
+   "first_seen": "2026-12-07",
+   "history": [
+    [
+     "2026-12-07",
+     239.0
+    ],
+    [
+     "2026-12-08",
+     239.0
+    ],
+    [
+     "2026-12-09",
+     239.0
+    ],
+    [
+     "2026-12-10",
+     239.0
+    ],
+    [
+     "2026-12-11",
+     239.0
+    ],
+    [
+     "2026-12-12",
+     239.0
+    ],
+    [
+     "2026-12-13",
+     239.0
+    ]
+   ],
+   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/mini-miller-natuura-crossbody-bag-angle.TB_184601_250_SLANG.grid-374x425.jpg",
+   "in_stock": true,
+   "key": "www.toryburch.com:184601",
+   "material": "Fabric",
+   "new": false,
+   "pct_off": 19,
+   "price": 239.0,
+   "store": "Tory Burch",
+   "title": "Mini Miller natuura\u2122 Crossbody Bag",
+   "url": "https://www.toryburch.com/en-us/handbags/crossbody-bags/mini-miller-natuura-crossbody-bag/184601.html?color=250",
+   "was": 295.0
+  },
+  {
+   "brand": "Tory Burch",
    "category": "Tote",
    "collection": "",
    "colors": [
-    "Bianco",
-    "Black"
+    "Bianco"
    ],
    "first_seen": "2026-12-03",
    "history": [
@@ -370565,56 +368670,6 @@
    "category": "Crossbody",
    "collection": "",
    "colors": [
-    "Light Stone"
-   ],
-   "first_seen": "2026-12-07",
-   "history": [
-    [
-     "2026-12-07",
-     239.0
-    ],
-    [
-     "2026-12-08",
-     239.0
-    ],
-    [
-     "2026-12-09",
-     239.0
-    ],
-    [
-     "2026-12-10",
-     239.0
-    ],
-    [
-     "2026-12-11",
-     239.0
-    ],
-    [
-     "2026-12-12",
-     239.0
-    ],
-    [
-     "2026-12-13",
-     239.0
-    ]
-   ],
-   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/mini-miller-natuura-crossbody-bag-angle.TB_184601_250_SLANG.grid-374x425.jpg",
-   "in_stock": true,
-   "key": "www.toryburch.com:184601",
-   "material": "Fabric",
-   "new": false,
-   "pct_off": 19,
-   "price": 239.0,
-   "store": "Tory Burch",
-   "title": "Mini Miller natuura\u2122 Crossbody Bag",
-   "url": "https://www.toryburch.com/en-us/handbags/crossbody-bags/mini-miller-natuura-crossbody-bag/184601.html?color=250",
-   "was": 295.0
-  },
-  {
-   "brand": "Tory Burch",
-   "category": "Crossbody",
-   "collection": "",
-   "colors": [
     "NEW NAVY"
    ],
    "first_seen": "2026-12-07",
@@ -370658,84 +368713,6 @@
    "store": "Tory Burch",
    "title": "Mini Miller natuura\u2122 Crossbody Bag",
    "url": "https://www.toryburch.com/en-us/handbags/crossbody-bags/mini-miller-natuura-crossbody-bag/184806.html?color=400",
-   "was": 295.0
-  },
-  {
-   "brand": "Tory Burch",
-   "category": "Crossbody",
-   "collection": "",
-   "colors": [
-    "Dark Olive"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     239.0
-    ],
-    [
-     "2026-12-01",
-     239.0
-    ],
-    [
-     "2026-12-02",
-     239.0
-    ],
-    [
-     "2026-12-03",
-     239.0
-    ],
-    [
-     "2026-12-04",
-     239.0
-    ],
-    [
-     "2026-12-05",
-     239.0
-    ],
-    [
-     "2026-12-06",
-     239.0
-    ],
-    [
-     "2026-12-07",
-     239.0
-    ],
-    [
-     "2026-12-08",
-     239.0
-    ],
-    [
-     "2026-12-09",
-     239.0
-    ],
-    [
-     "2026-12-10",
-     239.0
-    ],
-    [
-     "2026-12-11",
-     239.0
-    ],
-    [
-     "2026-12-12",
-     239.0
-    ],
-    [
-     "2026-12-13",
-     239.0
-    ]
-   ],
-   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/mini-miller-natuura-crossbody-bag-angle.TB_183182_304_SLANG.grid-374x425.jpg",
-   "in_stock": true,
-   "key": "www.toryburch.com:183182",
-   "material": "Fabric",
-   "new": false,
-   "pct_off": 19,
-   "price": 239.0,
-   "store": "Tory Burch",
-   "title": "Mini Miller natuura\u2122 Crossbody Bag",
-   "url": "https://www.toryburch.com/en-us/handbags/crossbody-bags/mini-miller-natuura-crossbody-bag/183182.html?color=304",
    "was": 295.0
   },
   {
@@ -370821,10 +368798,38 @@
    "category": "Crossbody",
    "collection": "",
    "colors": [
-    "Bianco"
+    "Dark Olive"
    ],
-   "first_seen": "2026-12-07",
+   "first_seen": "2026-11-30",
    "history": [
+    [
+     "2026-11-30",
+     239.0
+    ],
+    [
+     "2026-12-01",
+     239.0
+    ],
+    [
+     "2026-12-02",
+     239.0
+    ],
+    [
+     "2026-12-03",
+     239.0
+    ],
+    [
+     "2026-12-04",
+     239.0
+    ],
+    [
+     "2026-12-05",
+     239.0
+    ],
+    [
+     "2026-12-06",
+     239.0
+    ],
     [
      "2026-12-07",
      239.0
@@ -370854,16 +368859,16 @@
      239.0
     ]
    ],
-   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/mini-miller-natuura-crossbody-bag-angle.TB_183742_100_SLANG.grid-374x425.jpg",
+   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/mini-miller-natuura-crossbody-bag-angle.TB_183182_304_SLANG.grid-374x425.jpg",
    "in_stock": true,
-   "key": "www.toryburch.com:183742",
+   "key": "www.toryburch.com:183182",
    "material": "Fabric",
    "new": false,
    "pct_off": 19,
    "price": 239.0,
    "store": "Tory Burch",
    "title": "Mini Miller natuura\u2122 Crossbody Bag",
-   "url": "https://www.toryburch.com/en-us/handbags/crossbody-bags/mini-miller-natuura-crossbody-bag/183742.html?color=100",
+   "url": "https://www.toryburch.com/en-us/handbags/crossbody-bags/mini-miller-natuura-crossbody-bag/183182.html?color=304",
    "was": 295.0
   },
   {
@@ -370918,6 +368923,56 @@
    "store": "Tory Burch",
    "title": "Perry Patent Voyager Crossbody Bag",
    "url": "https://www.toryburch.com/en-us/handbags/crossbody-bags/perry-patent-voyager/179993.html?color=600",
+   "was": 295.0
+  },
+  {
+   "brand": "Tory Burch",
+   "category": "Crossbody",
+   "collection": "",
+   "colors": [
+    "Bianco"
+   ],
+   "first_seen": "2026-12-07",
+   "history": [
+    [
+     "2026-12-07",
+     239.0
+    ],
+    [
+     "2026-12-08",
+     239.0
+    ],
+    [
+     "2026-12-09",
+     239.0
+    ],
+    [
+     "2026-12-10",
+     239.0
+    ],
+    [
+     "2026-12-11",
+     239.0
+    ],
+    [
+     "2026-12-12",
+     239.0
+    ],
+    [
+     "2026-12-13",
+     239.0
+    ]
+   ],
+   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/mini-miller-natuura-crossbody-bag-angle.TB_183742_100_SLANG.grid-374x425.jpg",
+   "in_stock": true,
+   "key": "www.toryburch.com:183742",
+   "material": "Fabric",
+   "new": false,
+   "pct_off": 19,
+   "price": 239.0,
+   "store": "Tory Burch",
+   "title": "Mini Miller natuura\u2122 Crossbody Bag",
+   "url": "https://www.toryburch.com/en-us/handbags/crossbody-bags/mini-miller-natuura-crossbody-bag/183742.html?color=100",
    "was": 295.0
   },
   {
@@ -371385,10 +369440,36 @@
   },
   {
    "brand": "Tory Burch",
-   "category": "Crossbody",
+   "category": "Tote",
    "collection": "",
    "colors": [
-    "Multi"
+    "Wild Grape"
+   ],
+   "first_seen": "2026-12-13",
+   "history": [
+    [
+     "2026-12-13",
+     319.0
+    ]
+   ],
+   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/perry-tote-angle.TB_169476_504_SLANG.grid-374x425.jpg",
+   "in_stock": true,
+   "key": "www.toryburch.com:169476",
+   "material": "Leather",
+   "new": true,
+   "pct_off": 19,
+   "price": 319.0,
+   "store": "Tory Burch",
+   "title": "Perry Tote",
+   "url": "https://www.toryburch.com/en-us/handbags/tote-bags/perry-tote/169476.html?color=504",
+   "was": 395.0
+  },
+  {
+   "brand": "Tory Burch",
+   "category": "Tote",
+   "collection": "",
+   "colors": [
+    "Gray"
    ],
    "first_seen": "2026-11-30",
    "history": [
@@ -371449,16 +369530,16 @@
      319.0
     ]
    ],
-   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/mini-miller-leopard-print-crossbody-bag-angle.TB_178232_960_SLANG.grid-374x425.jpg",
+   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/small-ella-hand-crocheted-popcorn-tote-angle.TB_179274_500_SLANG.grid-374x425.jpg",
    "in_stock": true,
-   "key": "www.toryburch.com:178232",
-   "material": "Fabric",
+   "key": "www.toryburch.com:179274",
+   "material": "Leather",
    "new": false,
    "pct_off": 19,
    "price": 319.0,
    "store": "Tory Burch",
-   "title": "Mini Miller Leopard-Print Crossbody Bag",
-   "url": "https://www.toryburch.com/en-us/handbags/crossbody-bags/miller-leopard-mini-crossbody-bag/178232.html?color=960",
+   "title": "Small Ella Hand-Crocheted Popcorn Tote",
+   "url": "https://www.toryburch.com/en-us/handbags/tote-bags/small-ella-hand-crocheted-popcorn-tote/179274.html?color=500",
    "was": 395.0
   },
   {
@@ -371579,10 +369660,81 @@
   },
   {
    "brand": "Tory Burch",
-   "category": "Tote",
+   "category": "Crossbody",
    "collection": "",
    "colors": [
-    "Gray"
+    "Red",
+    "Wild Mushroom"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     319.0
+    ],
+    [
+     "2026-12-01",
+     319.0
+    ],
+    [
+     "2026-12-02",
+     319.0
+    ],
+    [
+     "2026-12-03",
+     319.0
+    ],
+    [
+     "2026-12-04",
+     319.0
+    ],
+    [
+     "2026-12-05",
+     319.0
+    ],
+    [
+     "2026-12-06",
+     319.0
+    ],
+    [
+     "2026-12-08",
+     319.0
+    ],
+    [
+     "2026-12-10",
+     319.0
+    ],
+    [
+     "2026-12-11",
+     319.0
+    ],
+    [
+     "2026-12-12",
+     319.0
+    ],
+    [
+     "2026-12-13",
+     319.0
+    ]
+   ],
+   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/leather-convertible-crossbody-bag-angle.TB_190409_600_SLANG.grid-374x425.jpg",
+   "in_stock": true,
+   "key": "www.toryburch.com:190409",
+   "material": "Leather",
+   "new": false,
+   "pct_off": 19,
+   "price": 319.0,
+   "store": "Tory Burch",
+   "title": "Leather Convertible Crossbody Bag",
+   "url": "https://www.toryburch.com/en-us/handbags/crossbody-bags/pebbled-leather-crossbody-bag/190409.html?color=600",
+   "was": 395.0
+  },
+  {
+   "brand": "Tory Burch",
+   "category": "Crossbody",
+   "collection": "",
+   "colors": [
+    "Multi"
    ],
    "first_seen": "2026-11-30",
    "history": [
@@ -371643,16 +369795,16 @@
      319.0
     ]
    ],
-   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/small-ella-hand-crocheted-popcorn-tote-angle.TB_179274_500_SLANG.grid-374x425.jpg",
+   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/mini-miller-leopard-print-crossbody-bag-angle.TB_178232_960_SLANG.grid-374x425.jpg",
    "in_stock": true,
-   "key": "www.toryburch.com:179274",
-   "material": "Leather",
+   "key": "www.toryburch.com:178232",
+   "material": "Fabric",
    "new": false,
    "pct_off": 19,
    "price": 319.0,
    "store": "Tory Burch",
-   "title": "Small Ella Hand-Crocheted Popcorn Tote",
-   "url": "https://www.toryburch.com/en-us/handbags/tote-bags/small-ella-hand-crocheted-popcorn-tote/179274.html?color=500",
+   "title": "Mini Miller Leopard-Print Crossbody Bag",
+   "url": "https://www.toryburch.com/en-us/handbags/crossbody-bags/miller-leopard-mini-crossbody-bag/178232.html?color=960",
    "was": 395.0
   },
   {
@@ -371731,127 +369883,6 @@
    "store": "Tory Burch",
    "title": "Fleming Crochet Pochette",
    "url": "https://www.toryburch.com/en-us/handbags/crossbody-bags/fleming-crochet-pochette/183001.html?color=254",
-   "was": 395.0
-  },
-  {
-   "brand": "Tory Burch",
-   "category": "Crossbody",
-   "collection": "",
-   "colors": [
-    "Red",
-    "Wild Mushroom"
-   ],
-   "first_seen": "2026-11-30",
-   "history": [
-    [
-     "2026-11-30",
-     319.0
-    ],
-    [
-     "2026-12-01",
-     319.0
-    ],
-    [
-     "2026-12-02",
-     319.0
-    ],
-    [
-     "2026-12-03",
-     319.0
-    ],
-    [
-     "2026-12-04",
-     319.0
-    ],
-    [
-     "2026-12-05",
-     319.0
-    ],
-    [
-     "2026-12-06",
-     319.0
-    ],
-    [
-     "2026-12-08",
-     319.0
-    ],
-    [
-     "2026-12-10",
-     319.0
-    ],
-    [
-     "2026-12-11",
-     319.0
-    ],
-    [
-     "2026-12-12",
-     319.0
-    ],
-    [
-     "2026-12-13",
-     319.0
-    ]
-   ],
-   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/leather-convertible-crossbody-bag-angle.TB_190409_600_SLANG.grid-374x425.jpg",
-   "in_stock": true,
-   "key": "www.toryburch.com:190409",
-   "material": "Leather",
-   "new": false,
-   "pct_off": 19,
-   "price": 319.0,
-   "store": "Tory Burch",
-   "title": "Leather Convertible Crossbody Bag",
-   "url": "https://www.toryburch.com/en-us/handbags/crossbody-bags/pebbled-leather-crossbody-bag/190409.html?color=600",
-   "was": 395.0
-  },
-  {
-   "brand": "Tory Burch",
-   "category": "Shoulder & Hobo",
-   "collection": "",
-   "colors": [
-    "Midnight"
-   ],
-   "first_seen": "2026-12-03",
-   "history": [
-    [
-     "2026-12-03",
-     319.0
-    ],
-    [
-     "2026-12-04",
-     319.0
-    ],
-    [
-     "2026-12-05",
-     319.0
-    ],
-    [
-     "2026-12-09",
-     319.0
-    ],
-    [
-     "2026-12-10",
-     319.0
-    ],
-    [
-     "2026-12-12",
-     319.0
-    ],
-    [
-     "2026-12-13",
-     319.0
-    ]
-   ],
-   "image": "https://s7.toryburch.com/is/image/ToryBurch/style/small-charlie-denim-shoulder-bag-angle.TB_182844_426_SLANG.grid-374x425.jpg",
-   "in_stock": true,
-   "key": "www.toryburch.com:182844",
-   "material": "Fabric",
-   "new": false,
-   "pct_off": 19,
-   "price": 319.0,
-   "store": "Tory Burch",
-   "title": "Small Charlie Denim Shoulder Bag",
-   "url": "https://www.toryburch.com/en-us/handbags/shoulder-bags/small-charlie-denim-shoulder-bag/182844.html?color=426",
    "was": 395.0
   },
   {
@@ -372389,7 +370420,6 @@
    "category": "Satchel",
    "collection": "",
    "colors": [
-    "Black",
     "Caramel",
     "Jeans",
     "Red"
@@ -372453,7 +370483,7 @@
      348.0
     ]
    ],
-   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B1955G_9PBLPAKR.jpg?v=1752260818",
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B1955G_9PRDPAKR.jpg?v=1765476707",
    "in_stock": true,
    "key": "www.ilovedooney.com:pebble-grain-large-domed-satchel-bpebc1955",
    "material": "Leather",
@@ -372462,7 +370492,7 @@
    "price": 348.0,
    "store": "ILoveDooney",
    "title": "Pebble Grain Large Domed Satchel",
-   "url": "https://www.ilovedooney.com/products/pebble-grain-large-domed-satchel-bpebc1955?variant=53753688097059",
+   "url": "https://www.ilovedooney.com/products/pebble-grain-large-domed-satchel-bpebc1955?variant=53753688555811",
    "was": 408.0
   },
   {
@@ -372623,6 +370653,87 @@
    "title": "Pebble Grain Large Sac",
    "url": "https://www.ilovedooney.com/products/pebble-grain-large-sac-bpebc1967?variant=53753440305443",
    "was": 368.0
+  },
+  {
+   "brand": "Dooney & Bourke",
+   "category": "Crossbody",
+   "collection": "",
+   "colors": [
+    "Black",
+    "Grass",
+    "Marine",
+    "Red"
+   ],
+   "first_seen": "2026-11-30",
+   "history": [
+    [
+     "2026-11-30",
+     155.0
+    ],
+    [
+     "2026-12-01",
+     155.0
+    ],
+    [
+     "2026-12-02",
+     155.0
+    ],
+    [
+     "2026-12-03",
+     155.0
+    ],
+    [
+     "2026-12-04",
+     155.0
+    ],
+    [
+     "2026-12-05",
+     155.0
+    ],
+    [
+     "2026-12-06",
+     155.0
+    ],
+    [
+     "2026-12-07",
+     155.0
+    ],
+    [
+     "2026-12-08",
+     155.0
+    ],
+    [
+     "2026-12-09",
+     125.0
+    ],
+    [
+     "2026-12-10",
+     125.0
+    ],
+    [
+     "2026-12-11",
+     125.0
+    ],
+    [
+     "2026-12-12",
+     125.0
+    ],
+    [
+     "2026-12-13",
+     155.0
+    ]
+   ],
+   "image": "https://cdn.shopify.com/s/files/1/0922/7318/0963/files/B0018G_6LGS6LGS.jpg?v=1760471065",
+   "in_stock": true,
+   "key": "www.ilovedooney.com:lucca-leather-ginger-crossbody-bluca0018",
+   "material": "Leather",
+   "new": false,
+   "pct_off": 13,
+   "price": 155.0,
+   "store": "ILoveDooney",
+   "title": "Lucca Leather Ginger Crossbody",
+   "url": "https://www.ilovedooney.com/products/lucca-leather-ginger-crossbody-bluca0018?variant=53962141925667",
+   "was": 178.0
   },
   {
    "brand": "Dooney & Bourke",
@@ -373184,7 +371295,6 @@
    "collection": "",
    "colors": [
     "Black Black",
-    "Chestnut",
     "Natural"
    ],
    "first_seen": "2026-11-30",
