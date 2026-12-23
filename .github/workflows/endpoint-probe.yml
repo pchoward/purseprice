@@ -1,0 +1,28 @@
+name: Stores - Endpoint Feasibility
+
+# One-off feasibility checks of specific store URLs (discovery/endpoints.json),
+# from GitHub's network as PursePriceBot: terms, then robots.txt, then at
+# most one request per endpoint. Reports only; builds no scraper.
+on:
+  workflow_dispatch:
+  push:
+    branches: [endpoint-probe]
+  pull_request:
+    paths:
+      - 'discovery/endpoints*'
+      - '.github/workflows/endpoint-probe.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Probe endpoints
+        run: python -m discovery.endpoints
