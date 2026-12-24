@@ -93,7 +93,9 @@ def render(result, run_health):
 </main>
 <footer class="wrap footer">
   <p>Prices come from each store's own listings and can change at any time; check the store before you buy.
-  "Was" prices are the store's own regular price. PursePrice isn't affiliated with any brand or store.</p>
+  "Was" prices are the store's own regular price. PursePrice is independent and isn't owned or endorsed by any brand or store.
+  We may earn a commission when you buy through our links, at no extra cost to you (<a href="disclosure.html">affiliate disclosure</a>).</p>
+  <nav class="footer-nav"><a href="about.html">About</a><a href="privacy.html">Privacy</a><a href="disclosure.html">Affiliate disclosure</a><a href="bot.html">PursePriceBot</a></nav>
 </footer>
 <script id="data" type="application/json">{_embed(payload)}</script>
 <script>{js}</script>

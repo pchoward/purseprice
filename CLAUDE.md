@@ -40,6 +40,11 @@ PursePrice (purseprice.com) lists **new** handbags marked down at the stores tha
 ## Other retailers
 See `docs/retailer-inventory.md`, regenerated monthly by `store-probe.yml` from GitHub Actions: each retailer's verdict (scraping / candidate / excluded / needs review), endpoints tried, product counts, pricing data, and the reason for any exclusion.
 
+## Affiliate feeds and permission (owner, 2026-12-01)
+- The terms of Dooney, ILoveDooney, Vera Bradley and Brahmin prohibit automated access; Tory Burch's full terms weren't found (`docs/endpoint-feasibility.md`). **They stay live for now** (owner, 2026-12-01) while the owner asks permission (email drafts kept outside the public repo) and applies to affiliate networks (`docs/affiliate-programs.md`). Don't remove them without the owner's go-ahead, and don't add new stores whose terms prohibit automated access.
+- Affiliate product feeds are the preferred source once approved; a feed becomes a store module like any other.
+- `about.html`, `privacy.html`, `disclosure.html` (styles in `info.css`) are what networks check. Keep the privacy page true: the site sets no cookies and runs no analytics; update it before adding either.
+
 ## Ideas, not started
 - More stores: the inventory's candidates.
 - Matching the same bag across Dooney and ILoveDooney ("cheapest at").

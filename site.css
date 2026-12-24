@@ -96,6 +96,8 @@ a { color: inherit; }
 .spark { display: block; margin-top: 2px; }
 .more { display: block; margin: 22px auto 0; padding: 10px 22px; border-radius: 999px; border: 1px solid var(--accent); background: var(--surface); color: var(--accent); font: inherit; font-weight: 600; cursor: pointer; }
 .empty { grid-column: 1 / -1; text-align: center; color: var(--muted); padding: 40px 0; }
+.footer-nav a { margin-right: 14px; display: inline-block; }
+.footer a { color: var(--accent); }
 .footer { color: var(--muted); font-size: 13px; padding-bottom: 32px; border-top: 1px solid var(--line); padding-top: 16px; }
 
 @media (max-width: 800px) {
